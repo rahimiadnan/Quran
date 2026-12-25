@@ -39,6 +39,16 @@ describe('recipe engine', () => {
     expect(count({ ...singular, includeCompounds: false, allowSuffixPronouns: false, allowPrefixes: [] })).toBe(233)
   })
 
+  it('combines the pronoun and compound toggles independently (yawm, singular)', () => {
+    // 445 singular yawm = 365 plain + 70 يومئذ compounds + 10 with pronoun suffixes
+    const grid = (pronouns: boolean, compounds: boolean) =>
+      count({ ...singular, allowSuffixPronouns: pronouns, includeCompounds: compounds })
+    expect(grid(false, false)).toBe(365)
+    expect(grid(false, true)).toBe(435)
+    expect(grid(true, false)).toBe(375)
+    expect(grid(true, true)).toBe(445)
+  })
+
   it('filters by grammatical number', () => {
     expect(count({ target: YAWM, number: ['P'] })).toBe(27)
     expect(count({ target: YAWM, number: ['D', 'P'] })).toBe(30)

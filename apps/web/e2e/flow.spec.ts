@@ -10,10 +10,13 @@ test('learning path, then a claim: change the recipe and reproduce it from the p
   await page.getByTestId('learn-next').click()
 
   // Step 2: produce three different counts to unlock the next step.
+  // The yawm claim recipe excludes both pronoun suffixes and يومئذ compounds (365).
   const count = page.getByTestId('learn-count')
   await expect(count).toHaveAttribute('data-value', '365')
+  // + يومئذ compounds (70), pronoun suffixes still excluded
   await page.locator('label', { hasText: 'يومئذ' }).click()
-  await expect(count).toHaveAttribute('data-value', '375')
+  await expect(count).toHaveAttribute('data-value', '435')
+  // + pronoun suffixes (10): every singular form
   await page.locator('label', { hasText: 'يومهم' }).click()
   await expect(count).toHaveAttribute('data-value', '445')
   await page.getByTestId('learn-next').click()
@@ -29,16 +32,16 @@ test('learning path, then a claim: change the recipe and reproduce it from the p
   await expect(live).toHaveAttribute('data-value', '365')
   await expect(page.getByTestId('verdict')).toHaveAttribute('data-verdict', 'recipe_dependent')
 
-  // Change the recipe: include يومئذ compounds.
+  // Change the recipe: include يومئذ compounds (pronoun suffixes stay excluded) → 365 + 70.
   await page.locator('label', { hasText: 'يومئذ' }).click()
-  await expect(live).toHaveAttribute('data-value', '375')
+  await expect(live).toHaveAttribute('data-value', '435')
 
   // The permalink reproduces the same count in a fresh page.
   const url = await page.getByTestId('permalink').inputValue()
   expect(url).toContain('?r=')
   const fresh = await page.context().newPage()
   await fresh.goto(url)
-  await expect(fresh.getByTestId('live-count')).toHaveAttribute('data-value', '375')
+  await expect(fresh.getByTestId('live-count')).toHaveAttribute('data-value', '435')
 })
 
 test('evidence rows open the verbatim verse with a translation', async ({ page }) => {
