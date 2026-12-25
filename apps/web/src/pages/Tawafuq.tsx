@@ -6,11 +6,12 @@ import { useCorpus, useLoad } from '../lib/data'
 import { fmt, loc, useLang } from '../lib/format'
 import { replaceQuery, useRoute } from '../lib/router'
 import { TYPES, type AlignType } from '../tawafuq/align'
+import { AtlasView } from '../tawafuq/AtlasView'
 import { getLayoutIndex, loadMap, type MapData } from '../tawafuq/data'
 import { SpreadView } from '../tawafuq/SpreadView'
 import { StatsView } from '../tawafuq/StatsView'
 
-const VIEWS = ['spread', 'stats'] as const
+const VIEWS = ['atlas', 'spread', 'stats'] as const
 type View = (typeof VIEWS)[number]
 
 interface MapState {
@@ -132,6 +133,11 @@ function Hub({ map }: { map: MapData }) {
       {state.view === 'spread' && corpus.status === 'ready' && (
         <Card>
           <SpreadPanel corpus={corpus.data} map={map} state={state} set={set} />
+        </Card>
+      )}
+      {state.view === 'atlas' && (
+        <Card>
+          <AtlasView word={map.words[state.word]} tolPct={Math.round(map.defaultTolerance * 100)} onOpen={(page) => set({ view: 'spread', page })} />
         </Card>
       )}
       {state.view === 'stats' && <StatsView map={map} wordIndex={state.word} tolIndex={tolIndex} onWord={(word) => set({ word })} />}

@@ -273,7 +273,7 @@
     "presets": "Contoh yang dibincangkan oleh Hussain (2023)",
     "spread": "Halaman {{a}}–{{b}}",
     "leafNote": "Garis putus-putus menandakan pasangan pada halaman lain (belakang helaian atau jarum).",
-    "atlasLegend": "Setiap petak ialah satu halaman (kanan ke kiri, 20 halaman sebaris). Warna menunjukkan bilangan kemunculan yang mempunyai pasangan sejajar pada toleransi {{t}}%. Ketik petak untuk membuka halaman.",
+    "atlasLegend": "Setiap petak ialah satu halaman (kanan ke kiri). Warna menunjukkan bilangan kemunculan yang mempunyai pasangan sejajar pada toleransi {{t}}%. Ketik petak untuk membuka halaman.",
     "atlasCell": "Halaman {{p}}: {{n}} kemunculan, {{a}} sejajar",
     "stackLead": "Halaman disusun seperti mushaf tertutup. Pilih satu kemunculan; jarum menembusi {{n}} halaman di setiap sisi pada kedudukan fizikal yang sama.",
     "stackPick": "Kemunculan pada halaman {{p}}",

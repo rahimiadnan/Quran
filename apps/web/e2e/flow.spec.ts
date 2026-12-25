@@ -51,7 +51,13 @@ test('evidence rows open the verbatim verse with a translation', async ({ page }
   await expect(page.getByText(/Terjemahan/)).toBeVisible()
 })
 
-test('tawafuq map: statistics with the multiple-comparison summary, and any page spread', async ({ page }) => {
+test('tawafuq map: atlas opens a page, statistics show the multiple-comparison summary, any spread', async ({ page }) => {
+  await page.goto('/#/tawafuq')
+  const cells = page.getByTestId('atlas').getByRole('button')
+  await expect(cells).toHaveCount(604)
+  await page.locator('[data-page="353"]').click()
+  await expect(page.getByTestId('map-spread')).toContainText('353–354')
+
   await page.goto('/#/tawafuq?v=stats')
   await expect(page.getByTestId('tawafuq-stats').locator('tbody tr')).toHaveCount(4)
   await expect(page.getByTestId('tawafuq-summary')).toContainText('168')

@@ -273,7 +273,7 @@
     "presets": "Examples discussed by Hussain (2023)",
     "spread": "Pages {{a}}–{{b}}",
     "leafNote": "Dashed rings mark partners on other pages (back of the leaf or needle).",
-    "atlasLegend": "Each cell is one page (right to left, 20 pages per row). Colour shows how many occurrences have an aligned partner at {{t}}% tolerance. Tap a cell to open the page.",
+    "atlasLegend": "Each cell is one page (right to left). Colour shows how many occurrences have an aligned partner at {{t}}% tolerance. Tap a cell to open the page.",
     "atlasCell": "Page {{p}}: {{n}} occurrences, {{a}} aligned",
     "stackLead": "Pages are stacked like a closed mushaf. Pick an occurrence; the needle passes through {{n}} pages on each side at the same physical position.",
     "stackPick": "Occurrences on page {{p}}",
