@@ -1,6 +1,16 @@
 # Changelog
 
 ## Unreleased
+### Phase 3 — Learning Path, screens and Tawafuq teaser (#4)
+- Hash-routed app (`#/learn`, `#/claims`, `#/claim/<id>?r=…`, `#/lab`, `#/kursi`, `#/timeline`, `#/tawafuq`), Malay first with English and Arabic (RTL).
+- Laluan Pembelajaran: tap-to-count Basmala (19 letters), live yawm recipe demo on real data (3 different answers to continue), chance simulator; Skip on every step; Penjelajah badge.
+- Claims Wall with source/verdict/flag/category filters; Claim Detail with recipe toggles, animated live count, 114-surah barcode, balance scale for word pairs, evidence list that opens the verbatim Tanzil verse with the Malay/English translation, checks, variants, Chance Meter and a permalink encoding the recipe.
+- Surah 112 letter ribbon (hija'i/Abjad), Ayat al-Kursi ring (curated segmentation), Formula Lab (G exponent and Surah 2 verse count; QC_Light), Golden Age timeline (article content, external check tagged).
+- Tawafuq teaser: Layout B spreads for passages discussed by Hussain (2023) with alignment lines and tolerance slider; observed vs. seeded random baseline (`scripts/tawafuq-stats.mjs`), computed at build time.
+- `scripts/copy-data.mjs` (runs before dev/build, also on Cloudflare) copies `data/build` into `apps/web/public/data` and derives `meta.json` and `tawafuq_teaser.json`.
+- Charts are hand-written SVG (no D3 dependency).
+- Tests: permalink, router and Tanzil/QAC token mapping; Playwright flow (Learning Path → yawm claim → toggle → permalink reproduces the count), evidence, Tawafuq stats and 360 px checks on every screen.
+
 ### Phase 2 — Recipe engine and claim registry (#3)
 - `apps/web/src/engine/`: recipe engine (lemma/root/stem/surface; number, gender, prefix, pronoun-suffix, compound, Basmala 1:1 and scope toggles) with per-word inclusion reasons; typed checks; safe arithmetic parser (no `eval`); G and ℏ formulas recomputed from the data; verdict and flag logic; Chance Meter (divisibility, word-pair control set, recipe spread, G sensitivity).
 - `data/claims.json`: 39 claims from the article, MATH and TWF, with exact quotes, recipes, variants, declared reasons and Malay/English titles.

@@ -4,17 +4,45 @@
     "tagline": "Lihat, sahkan dan terokai corak dalam Al-Quran — setiap kiraan ditunjukkan."
   },
   "nav": {
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "main": "Navigasi utama",
+    "home": "Utama",
+    "learn": "Belajar",
+    "claims": "Dakwaan",
+    "lab": "Makmal Formula",
+    "kursi": "Ayat Kursi",
+    "timeline": "Sejarah",
+    "tawafuq": "Tawafuq"
   },
   "languages": {
     "ms": "Bahasa Melayu",
     "en": "English",
     "ar": "العربية"
   },
+  "common": {
+    "loading": "Memuatkan data Al-Quran…",
+    "error": "Data tidak dapat dimuatkan.",
+    "showMore": "Tunjuk lagi",
+    "next": "Seterusnya",
+    "back": "Kembali",
+    "open": "Buka",
+    "notFound": "Halaman tidak dijumpai.",
+    "sourcePage": "hlm. {{page}}",
+    "externalCheck": "[NEEDS EXTERNAL CHECK]",
+    "notStated": "Tidak dinyatakan dalam sumber"
+  },
+  "sources": {
+    "ART": "Artikel",
+    "MATH": "Al-Faqih (2024)",
+    "TWF": "Hussain (2023)"
+  },
   "home": {
     "title": "Tunjukkan kiraannya.",
     "lead": "Setiap nombor dikira daripada data, dengan resipi kiraan yang jelas dan senarai bukti yang boleh anda semak sendiri.",
+    "start": "Mula belajar (5 minit)",
+    "browse": "Lihat semua dakwaan",
     "comingSoon": "Akan datang",
+    "stats": "{{claims}} dakwaan · {{words}} perkataan · {{ayahs}} ayat",
     "entries": {
       "verify": {
         "title": "Sahkan",
@@ -30,8 +58,214 @@
       }
     }
   },
+  "learn": {
+    "title": "Laluan Pembelajaran",
+    "step": "Langkah {{n}} daripada 3",
+    "skip": "Langkau",
+    "finish": "Selesai",
+    "badge": "Penjelajah",
+    "badgeEarned": "Anda telah memperoleh lencana Penjelajah. Semua dakwaan kini menanti anda.",
+    "s1": {
+      "title": "Apa itu dakwaan?",
+      "intro": "Dakwaan: \"Basmalah mempunyai 19 huruf.\" Jangan percaya terus — kira sendiri. Ketik setiap huruf.",
+      "progress": "{{n}} huruf dikira",
+      "done": "Betul: 19 huruf. Dakwaan ini disahkan oleh kiraan anda sendiri.",
+      "reset": "Kira semula"
+    },
+    "s2": {
+      "title": "Resipi kiraan mengubah jawapan",
+      "intro": "Dakwaan: \"Yawm (hari), dalam bentuk tunggal, disebut 365 kali.\" Ubah resipi dan lihat jawapan berubah.",
+      "goal": "Hasilkan 3 jawapan berbeza untuk meneruskan ({{n}}/3).",
+      "message": "Teks sama, peraturan berbeza, jawapan berbeza."
+    },
+    "s3": {
+      "title": "Kenapa kebetulan penting",
+      "intro": "Kira-kira 1 daripada 19 nombor rawak boleh dibahagi dengan 19. Cuba sendiri.",
+      "roll": "Jana 1,000 nombor rawak",
+      "share": "{{share}}% boleh dibahagi dengan 19 (jangkaan: 5.26%)",
+      "researchers": "Jika seorang penyelidik mencuba {{k}} nombor berbeza:",
+      "chanceAny": "Peluang sekurang-kurangnya satu boleh dibahagi 19: {{p}}%",
+      "message": "Padanan hanya menarik apabila ia mengatasi kebetulan."
+    }
+  },
+  "claims": {
+    "title": "Dinding Dakwaan",
+    "lead": "Setiap dakwaan dipetik tepat daripada sumbernya dan dikira semula daripada data.",
+    "filters": {
+      "source": "Sumber",
+      "verdict": "Keputusan",
+      "flag": "Bendera",
+      "category": "Kategori",
+      "all": "Semua"
+    },
+    "count": "{{n}} dakwaan",
+    "none": "Tiada dakwaan sepadan dengan penapis."
+  },
+  "claim": {
+    "quote": "Dakwaan",
+    "verdict": "Keputusan",
+    "recipe": "Resipi Kiraan",
+    "recipeHelp": "Ubah peraturan; kiraan dikemas kini serta-merta.",
+    "yourCount": "Kiraan anda",
+    "claimed": "Didakwa",
+    "evidence": "Bukti",
+    "evidenceHelp": "Setiap perkataan calon, sama ada dikira atau tidak, dengan sebabnya.",
+    "included": "Dikira",
+    "excluded": "Tidak dikira",
+    "variants": "Resipi lain",
+    "checks": "Semakan",
+    "chance": "Meter Kebarangkalian",
+    "permalink": "Pautan kekal",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "reset": "Set semula resipi",
+    "value": "Nilai",
+    "expected": "Dijangka",
+    "pass": "Sepadan",
+    "fail": "Tidak sepadan",
+    "info": "Maklumat",
+    "note": "Nota",
+    "reason": "Sebab",
+    "translation": "Terjemahan",
+    "openLab": "Buka Makmal Formula",
+    "openKursi": "Lihat struktur cincin",
+    "official": "Keputusan rasmi menggunakan resipi dakwaan. Perubahan anda hanya menjejaskan kiraan langsung."
+  },
+  "recipe": {
+    "number": "Bilangan",
+    "numberAny": "Semua",
+    "S": "Tunggal",
+    "D": "Dual",
+    "P": "Jamak",
+    "prefixes": "Awalan",
+    "prefixAny": "Semua",
+    "prefixArticle": "Hanya \"al-\"",
+    "prefixNone": "Tiada",
+    "pronouns": "Akhiran ganti nama (cth. يومهم)",
+    "compounds": "Kata majmuk إذ (cth. يومئذ)",
+    "basmala11": "Basmalah 1:1"
+  },
+  "reasons": {
+    "pos": "jenis kata",
+    "number": "bilangan",
+    "gender": "jantina",
+    "prefix": "awalan",
+    "suffix_pronoun": "akhiran ganti nama",
+    "compound": "kata majmuk",
+    "basmala_1_1": "Basmalah 1:1",
+    "scope": "luar skop"
+  },
+  "verdict": {
+    "reproduced": "Disahkan",
+    "recipe_dependent": "Bergantung pada kaedah kiraan",
+    "not_reproduced": "Tidak dapat disahkan",
+    "source_conflict": "Sumber bercanggah",
+    "needs_external_check": "Perlu semakan luar",
+    "pending": "Akan diuji dalam Fasa 4"
+  },
+  "flag": {
+    "overstated_precision": "Ketepatan dilebih-lebihkan",
+    "label_error": "Kesilapan label",
+    "data_typo": "Kesilapan taip data",
+    "free_parameter": "Pilihan bebas",
+    "auto": "dikesan automatik"
+  },
+  "category": {
+    "number19": "Nombor 19",
+    "word_count": "Kiraan perkataan",
+    "word_pair": "Pasangan perkataan",
+    "surah112": "Surah Al-Ikhlas",
+    "history": "Sejarah",
+    "structure": "Struktur",
+    "golden_ratio": "Nisbah emas",
+    "constants": "Pemalar fizik",
+    "tawafuq": "Tawafuq"
+  },
+  "check": {
+    "count": "Kiraan perkataan",
+    "corpus_total": "Jumlah korpus",
+    "global_ayah": "Ayat mengikut nombor global",
+    "sum_ayah_numbers": "Jumlah nombor ayat",
+    "is_prime": "Nombor perdana",
+    "divisible": "Boleh dibahagi",
+    "expr": "Aritmetik",
+    "range_count": "Bilangan dalam julat",
+    "basmala_occurrences": "Kemunculan Basmalah",
+    "surah_symmetry": "Simetri surah",
+    "letter_position": "Kedudukan huruf",
+    "surah_letters": "Huruf surah",
+    "formula_g": "Formula G",
+    "formula_h": "Formula ℏ",
+    "sig_figs": "Angka bererti yang sepadan",
+    "ayah_stats": "Perkataan / huruf ayat"
+  },
+  "chance": {
+    "divisible": "Sebarang nombor rawak mempunyai peluang 1 dalam {{by}} ({{p}}%) untuk boleh dibahagi dengan {{by}}.",
+    "attempts": "Dengan {{k}} percubaan, peluang sekurang-kurangnya satu padanan: {{p}}%.",
+    "pair": "Dalam set kawalan {{total}} pasangan perkataan berlawanan, {{balanced}} ({{share}}%) mempunyai kiraan yang sama.",
+    "spread": "Resipi munasabah memberi {{n}} jawapan berbeza: {{values}}.",
+    "sensitivity": "Kepekaan G apabila satu input berubah sedikit:",
+    "none": "Tiada ujian kebetulan"
+  },
+  "barcode": {
+    "title": "Taburan merentas 114 surah",
+    "aria": "Bilangan kiraan bagi setiap surah, surah 1 di kiri hingga surah 114 di kanan"
+  },
+  "balance": {
+    "title": "Neraca"
+  },
+  "ribbon": {
+    "title": "Pita huruf Surah 112",
+    "order": "Susunan abjad",
+    "hijaai": "Hija'i (moden)",
+    "abjad": "Abjad",
+    "position": "ل ialah huruf ke-{{n}}",
+    "around": "{{before}} huruf sebelum · {{after}} huruf selepas"
+  },
+  "lab": {
+    "title": "Makmal Formula",
+    "lead": "Formula daripada Al-Faqih (2024) dikira semula daripada data. Ubah input untuk melihat betapa pekanya hasil.",
+    "gTitle": "Pemalar graviti G (persamaan 31)",
+    "exponent": "Kuasa (pengarang: 28)",
+    "surah2": "Bilangan ayat Surah 2 (sebenar: 286)",
+    "result": "Hasil",
+    "reference": "Rujukan dalam sumber",
+    "sigfigs": "{{n}} angka bererti sepadan (didakwa: {{claimed}})",
+    "cTitle": "Kelajuan cahaya (persamaan 34)",
+    "qc": "QC_Light (pengarang: 70.45657)",
+    "cResult": "QC · ln(QC) = {{v}} (sasaran 299.792458 m/µs)",
+    "cNote": "Nilai QC_Light dipilih supaya sepadan; ia tidak diterbitkan daripada teks."
+  },
+  "kursi": {
+    "title": "Struktur cincin Ayat Kursi (2:255)",
+    "lead": "Artikel menyatakan 9 ayat kecil tersusun seperti cermin. Ketik satu bahagian untuk melihat pasangannya.",
+    "center": "Pusat",
+    "segmentation": "Sempadan ayat kecil dipilih oleh projek ini berdasarkan huraian artikel."
+  },
+  "timeline": {
+    "title": "Ahli matematik Zaman Keemasan",
+    "lead": "Ringkasan daripada artikel. Tarikh dan pencapaian belum disahkan dengan sumber lain."
+  },
+  "tawafuq": {
+    "title": "Tawafuq: pratonton",
+    "lead": "Tawafuq ialah penjajaran visual perkataan dalam mushaf. Di sini kami menunjukkan halaman yang sama yang dibincangkan oleh Hussain (2023), dalam susun atur Madani 15 baris.",
+    "caption": "Layout B (Madani 15 baris). Nombor halaman mungkin berbeza daripada mushaf Hayrat.",
+    "spread": "Halaman {{a}}–{{b}}",
+    "highlight": "Serlahkan",
+    "tolerance": "Toleransi penjajaran: {{t}}% lebar baris",
+    "lines": "{{n}} garis penjajaran",
+    "statsTitle": "Adakah ini melebihi kebetulan?",
+    "statsLead": "Bagi {{n}} kemunculan \"Allah\" dalam Layout B, kami membandingkan kadar penjajaran dengan perkataan rawak pada halaman yang sama ({{trials}} percubaan).",
+    "vertical": "Menegak (halaman sama)",
+    "facing": "Bertentangan (halaman berhadapan)",
+    "observed": "Diperhati",
+    "random": "Rawak (purata, julat 95%)",
+    "verdict": "Dalam Layout B, penjajaran \"Allah\" berada dalam julat kebetulan. Dakwaan Hussain merujuk mushaf Hayrat, yang belum diuji (Fasa 4).",
+    "line": "baris"
+  },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 0: kerangka projek"
+    "phase": "Fasa 3: laluan pembelajaran dan visualisasi",
+    "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   }
 }

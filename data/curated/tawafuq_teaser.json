@@ -1,0 +1,13 @@
+{
+  "$comment": "Tawafuq teaser: Layout B spreads for passages that TWF (Hussain 2023) discusses. Page numbers are Layout B (Madani 15-line), not the Hayrat mushaf. Highlights are exact QAC lemmas.",
+  "spreads": [
+    { "pages": [1, 2], "label": { "ms": "Al-Fatihah dan awal Al-Baqarah", "en": "Al-Fatiha and the opening of Al-Baqarah", "ar": "الفاتحة وأول البقرة" }, "twf": { "ms": "TWF ms. 742: \"petunjuk\" sejajar di awal Al-Baqarah.", "en": "TWF p. 742: \"guidance\" aligned at the opening of Al-Baqarah.", "ar": "TWF ص 742: توافق «هدى» في أول البقرة." } },
+    { "pages": [353, 354], "label": { "ms": "Surah An-Nur", "en": "Surah An-Nur", "ar": "سورة النور" }, "twf": { "ms": "TWF ms. 739: nama Allah sejajar dalam An-Nur (halaman Hayrat 351–354).", "en": "TWF p. 739: the name Allah aligned in An-Nur (Hayrat pages 351–354).", "ar": "TWF ص 739: توافق اسم الله في سورة النور (صفحات حيرات 351–354)." } },
+    { "pages": [541, 542], "label": { "ms": "Akhir Al-Hadid dan awal Al-Mujadilah", "en": "End of Al-Hadid and start of Al-Mujadila", "ar": "آخر الحديد وأول المجادلة" }, "twf": { "ms": "TWF ms. 740: penjajaran merentas dua surah.", "en": "TWF p. 740: alignments across two surahs.", "ar": "TWF ص 740: توافقات عبر سورتين." } }
+  ],
+  "highlights": [
+    { "lemma": "اللَّه", "label": { "ms": "Allah", "en": "Allah", "ar": "الله" } },
+    { "lemma": "هُدًى", "label": { "ms": "petunjuk", "en": "guidance", "ar": "هدى" } }
+  ],
+  "baseline": { "lemma": "اللَّه", "tolerances": [0.02, 0.04, 0.06], "trials": 200, "seed": 1 }
+}

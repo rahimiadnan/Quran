@@ -1,0 +1,14 @@
+{
+  "$comment": "Ring structure of Ayat al-Kursi (2:255) as described in the article (ART). Sentence boundaries are Tanzil token indices (0-based, start inclusive) curated by this project; the article gives the pairing but not the exact boundaries. Scholarly basis: the article cites Raymond Farrin and Neal Robinson [NEEDS EXTERNAL CHECK].",
+  "surah": 2,
+  "ayah": 255,
+  "starts": [0, 7, 12, 19, 26, 32, 40, 44, 47],
+  "quote": "Ayat al-Kursi (Quran 2:255): This famous verse has 9 sentences arranged in a mirror structure. The 1st sentence matches the 9th (God's self-subsistence), the 2nd matches the 8th (God never tires), the 3rd matches the 7th (God's absolute ownership/power), and the 4th matches the 6th (intercession and knowledge), all framing the 5th sentence at the exact center, which focuses on God's complete knowledge of the past and future.",
+  "pairs": [
+    { "a": 1, "b": 9, "theme": { "ms": "Allah Yang Hidup, Berdiri Sendiri", "en": "God's self-subsistence", "ar": "قيّومية الله" } },
+    { "a": 2, "b": 8, "theme": { "ms": "Allah tidak pernah letih", "en": "God never tires", "ar": "لا يعتريه تعب" } },
+    { "a": 3, "b": 7, "theme": { "ms": "Pemilikan dan kuasa mutlak", "en": "Absolute ownership and power", "ar": "الملك والقدرة المطلقة" } },
+    { "a": 4, "b": 6, "theme": { "ms": "Syafaat dan ilmu", "en": "Intercession and knowledge", "ar": "الشفاعة والعلم" } }
+  ],
+  "center": { "n": 5, "theme": { "ms": "Ilmu Allah tentang masa lalu dan masa depan", "en": "God's knowledge of past and future", "ar": "علم الله بالماضي والمستقبل" } }
+}

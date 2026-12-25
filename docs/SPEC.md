@@ -140,8 +140,8 @@ Tone: write "Kiraan ini tidak menghasilkan 365 menggunakan resipi yang dinyataka
 - Phase 6: Discover — antonym scanner, verse-ending rhyme map, ring detector, adjacent-surah similarity, prophet-name alignment, Muqaṭṭaʿāt frequencies.
 
 ## 10. Tech stack
-- React + Vite + TypeScript, Tailwind CSS, D3.js; Three.js or CSS 3D (Phase 4).
-- sql.js or DuckDB-WASM for in-browser queries.
+- React + Vite + TypeScript, Tailwind CSS; charts are hand-written SVG (D3 not needed so far); Three.js or CSS 3D (Phase 4).
+- The engine runs directly over JSON in the browser (no SQL engine needed so far); `scripts/copy-data.mjs` serves `data/build` from `public/data`.
 - i18next; locales `ms` (default), `en`, `ar` (RTL).
 - Vitest and Playwright for tests; Lighthouse accessibility ≥ 90.
 - Cloudflare Pages, deployed from GitHub Actions.

@@ -4,17 +4,45 @@
     "tagline": "See, verify and explore patterns in the Quran — with every count shown."
   },
   "nav": {
-    "language": "Language"
+    "language": "Language",
+    "main": "Main navigation",
+    "home": "Home",
+    "learn": "Learn",
+    "claims": "Claims",
+    "lab": "Formula Lab",
+    "kursi": "Ayat al-Kursi",
+    "timeline": "History",
+    "tawafuq": "Tawafuq"
   },
   "languages": {
     "ms": "Bahasa Melayu",
     "en": "English",
     "ar": "العربية"
   },
+  "common": {
+    "loading": "Loading Quran data…",
+    "error": "The data could not be loaded.",
+    "showMore": "Show more",
+    "next": "Next",
+    "back": "Back",
+    "open": "Open",
+    "notFound": "Page not found.",
+    "sourcePage": "p. {{page}}",
+    "externalCheck": "[NEEDS EXTERNAL CHECK]",
+    "notStated": "Not stated in source"
+  },
+  "sources": {
+    "ART": "Article",
+    "MATH": "Al-Faqih (2024)",
+    "TWF": "Hussain (2023)"
+  },
   "home": {
     "title": "Show the count.",
     "lead": "Every number is computed from the data, with an explicit counting recipe and an evidence list you can check yourself.",
+    "start": "Start learning (5 minutes)",
+    "browse": "See all claims",
     "comingSoon": "Coming soon",
+    "stats": "{{claims}} claims · {{words}} words · {{ayahs}} verses",
     "entries": {
       "verify": {
         "title": "Verify",
@@ -30,8 +58,214 @@
       }
     }
   },
+  "learn": {
+    "title": "Learning Path",
+    "step": "Step {{n}} of 3",
+    "skip": "Skip",
+    "finish": "Finish",
+    "badge": "Explorer",
+    "badgeEarned": "You have earned the Explorer badge. All claims are waiting for you.",
+    "s1": {
+      "title": "What is a claim?",
+      "intro": "Claim: \"The Basmala has 19 letters.\" Don't take it on trust — count it yourself. Tap each letter.",
+      "progress": "{{n}} letters counted",
+      "done": "Correct: 19 letters. Your own count confirms this claim.",
+      "reset": "Count again"
+    },
+    "s2": {
+      "title": "The counting recipe changes the answer",
+      "intro": "Claim: \"Yawm (day), in the singular, is mentioned 365 times.\" Change the recipe and watch the answer change.",
+      "goal": "Produce 3 different answers to continue ({{n}}/3).",
+      "message": "Same text, different rules, different answer."
+    },
+    "s3": {
+      "title": "Why chance matters",
+      "intro": "About 1 in 19 random numbers is divisible by 19. Try it yourself.",
+      "roll": "Generate 1,000 random numbers",
+      "share": "{{share}}% are divisible by 19 (expected: 5.26%)",
+      "researchers": "If a researcher tries {{k}} different numbers:",
+      "chanceAny": "Chance that at least one is divisible by 19: {{p}}%",
+      "message": "A match only becomes interesting when it beats chance."
+    }
+  },
+  "claims": {
+    "title": "Claims Wall",
+    "lead": "Every claim is quoted exactly from its source and recomputed from the data.",
+    "filters": {
+      "source": "Source",
+      "verdict": "Verdict",
+      "flag": "Flag",
+      "category": "Category",
+      "all": "All"
+    },
+    "count": "{{n}} claims",
+    "none": "No claims match the filters."
+  },
+  "claim": {
+    "quote": "Claim",
+    "verdict": "Verdict",
+    "recipe": "Counting Recipe",
+    "recipeHelp": "Change the rules; the count updates instantly.",
+    "yourCount": "Your count",
+    "claimed": "Claimed",
+    "evidence": "Evidence",
+    "evidenceHelp": "Every candidate word, counted or not, with the reason.",
+    "included": "Counted",
+    "excluded": "Not counted",
+    "variants": "Other recipes",
+    "checks": "Checks",
+    "chance": "Chance Meter",
+    "permalink": "Permalink",
+    "copy": "Copy",
+    "copied": "Copied",
+    "reset": "Reset recipe",
+    "value": "Value",
+    "expected": "Expected",
+    "pass": "Matches",
+    "fail": "Does not match",
+    "info": "Info",
+    "note": "Note",
+    "reason": "Reason",
+    "translation": "Translation",
+    "openLab": "Open the Formula Lab",
+    "openKursi": "See the ring structure",
+    "official": "The official verdict uses the claim's recipe. Your changes only affect the live count."
+  },
+  "recipe": {
+    "number": "Number",
+    "numberAny": "All",
+    "S": "Singular",
+    "D": "Dual",
+    "P": "Plural",
+    "prefixes": "Prefixes",
+    "prefixAny": "All",
+    "prefixArticle": "Only \"al-\"",
+    "prefixNone": "None",
+    "pronouns": "Pronoun suffixes (e.g. يومهم)",
+    "compounds": "إذ compounds (e.g. يومئذ)",
+    "basmala11": "Basmala 1:1"
+  },
+  "reasons": {
+    "pos": "part of speech",
+    "number": "number",
+    "gender": "gender",
+    "prefix": "prefix",
+    "suffix_pronoun": "pronoun suffix",
+    "compound": "compound",
+    "basmala_1_1": "Basmala 1:1",
+    "scope": "out of scope"
+  },
+  "verdict": {
+    "reproduced": "Reproduced",
+    "recipe_dependent": "Recipe-dependent",
+    "not_reproduced": "Not reproduced",
+    "source_conflict": "Source conflict",
+    "needs_external_check": "Needs external check",
+    "pending": "To be tested in Phase 4"
+  },
+  "flag": {
+    "overstated_precision": "Overstated precision",
+    "label_error": "Labelling error",
+    "data_typo": "Data typo",
+    "free_parameter": "Free parameter",
+    "auto": "detected automatically"
+  },
+  "category": {
+    "number19": "Number 19",
+    "word_count": "Word counts",
+    "word_pair": "Word pairs",
+    "surah112": "Surah Al-Ikhlas",
+    "history": "History",
+    "structure": "Structure",
+    "golden_ratio": "Golden ratio",
+    "constants": "Physical constants",
+    "tawafuq": "Tawafuq"
+  },
+  "check": {
+    "count": "Word count",
+    "corpus_total": "Corpus total",
+    "global_ayah": "Verse by global number",
+    "sum_ayah_numbers": "Sum of verse numbers",
+    "is_prime": "Prime number",
+    "divisible": "Divisible",
+    "expr": "Arithmetic",
+    "range_count": "Count in range",
+    "basmala_occurrences": "Basmala occurrences",
+    "surah_symmetry": "Surah symmetry",
+    "letter_position": "Letter position",
+    "surah_letters": "Surah letters",
+    "formula_g": "G formula",
+    "formula_h": "ℏ formula",
+    "sig_figs": "Matching significant figures",
+    "ayah_stats": "Verse words / letters"
+  },
+  "chance": {
+    "divisible": "Any random number has a 1 in {{by}} ({{p}}%) chance of being divisible by {{by}}.",
+    "attempts": "With {{k}} attempts, the chance of at least one match: {{p}}%.",
+    "pair": "In a control set of {{total}} opposite word pairs, {{balanced}} ({{share}}%) have equal counts.",
+    "spread": "Reasonable recipes give {{n}} different answers: {{values}}.",
+    "sensitivity": "How G responds when one input changes slightly:",
+    "none": "No chance test"
+  },
+  "barcode": {
+    "title": "Spread across 114 surahs",
+    "aria": "Count per surah, surah 1 on the left to surah 114 on the right"
+  },
+  "balance": {
+    "title": "Balance"
+  },
+  "ribbon": {
+    "title": "Surah 112 letter ribbon",
+    "order": "Alphabet order",
+    "hijaai": "Hija'i (modern)",
+    "abjad": "Abjad",
+    "position": "ل is letter number {{n}}",
+    "around": "{{before}} letters before · {{after}} letters after"
+  },
+  "lab": {
+    "title": "Formula Lab",
+    "lead": "Formulas from Al-Faqih (2024), recomputed from the data. Change the inputs to see how sensitive the results are.",
+    "gTitle": "Gravitational constant G (equation 31)",
+    "exponent": "Exponent (author: 28)",
+    "surah2": "Verses in Surah 2 (actual: 286)",
+    "result": "Result",
+    "reference": "Reference in the source",
+    "sigfigs": "{{n}} significant figures match (claimed: {{claimed}})",
+    "cTitle": "Speed of light (equation 34)",
+    "qc": "QC_Light (author: 70.45657)",
+    "cResult": "QC · ln(QC) = {{v}} (target 299.792458 m/µs)",
+    "cNote": "QC_Light is chosen to fit; it is not derived from the text."
+  },
+  "kursi": {
+    "title": "Ring structure of Ayat al-Kursi (2:255)",
+    "lead": "The article describes 9 sentences arranged like a mirror. Tap a part to see its pair.",
+    "center": "Centre",
+    "segmentation": "Sentence boundaries were chosen by this project from the article's description."
+  },
+  "timeline": {
+    "title": "Golden Age mathematicians",
+    "lead": "A summary from the article. Dates and achievements have not been verified against other sources."
+  },
+  "tawafuq": {
+    "title": "Tawafuq: preview",
+    "lead": "Tawafuq is the visual alignment of words in the mushaf. Here we show the same passages that Hussain (2023) discusses, in the Madani 15-line layout.",
+    "caption": "Layout B (Madani 15-line). Page numbers may differ from the Hayrat mushaf.",
+    "spread": "Pages {{a}}–{{b}}",
+    "highlight": "Highlight",
+    "tolerance": "Alignment tolerance: {{t}}% of line width",
+    "lines": "{{n}} alignment lines",
+    "statsTitle": "Is this more than chance?",
+    "statsLead": "For the {{n}} occurrences of \"Allah\" in Layout B, we compare the alignment rate with random words on the same pages ({{trials}} trials).",
+    "vertical": "Vertical (same page)",
+    "facing": "Facing (opposite pages)",
+    "observed": "Observed",
+    "random": "Random (mean, 95% range)",
+    "verdict": "In Layout B, the alignment of \"Allah\" is within the range of chance. Hussain's claim refers to the Hayrat mushaf, which is not yet tested (Phase 4).",
+    "line": "line"
+  },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 0: project scaffold"
+    "phase": "Phase 3: learning path and visualisations",
+    "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   }
 }

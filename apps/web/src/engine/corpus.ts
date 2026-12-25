@@ -10,6 +10,8 @@ export interface BuildFiles {
   ayah: Table
   word: Table
   layout_b?: Table
+  /** Page count of Layout B when the full layout table is not loaded (browser). */
+  layoutPages?: number
 }
 
 function rows(t: Table): Record<string, unknown>[] {
@@ -49,6 +51,8 @@ export function corpusFromBuild(files: BuildFiles): Corpus {
     suffixTags: w.suffix_tags as string[],
   }))
   const pageCol = files.layout_b?.columns.indexOf('page') ?? -1
-  const layoutPages = files.layout_b ? new Set(files.layout_b.rows.map((r) => r[pageCol])).size : 0
+  const layoutPages = files.layout_b
+    ? new Set(files.layout_b.rows.map((r) => r[pageCol])).size
+    : (files.layoutPages ?? 0)
   return { surahs, ayahs, words, layoutPages }
 }

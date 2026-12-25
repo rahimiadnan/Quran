@@ -1,0 +1,50 @@
+{
+  "$comment": "Golden Age mathematicians as described in the article (ART). Dates and achievements are the article's statements and have not been verified against other sources [NEEDS EXTERNAL CHECK].",
+  "people": [
+    {
+      "name": { "ms": "Muhammad ibn Musa al-Khwarizmi", "en": "Muhammad ibn Musa al-Khwarizmi", "ar": "محمد بن موسى الخوارزمي" },
+      "period": "c. 780–850",
+      "sort": 800,
+      "points": [
+        { "ms": "Mempromosikan sistem angka Hindu-Arab (0–9).", "en": "Advocated the Hindu-Arabic numeral system (0–9).", "ar": "روّج لنظام الأرقام الهندية العربية (0–9)." },
+        { "ms": "Kitab Hisab al-Jabr wa'l-Muqabalah memperkenalkan kaedah sistematik menyelesaikan persamaan; nama \"algebra\" berasal daripada al-jabr.", "en": "Hisab al-Jabr wa'l-Muqabalah introduced systematic methods for solving equations; \"algebra\" comes from al-jabr.", "ar": "قدّم كتاب حساب الجبر والمقابلة طرقًا منهجية لحل المعادلات، ومنه اشتُقّت كلمة «الجبر»." }
+      ]
+    },
+    {
+      "name": { "ms": "Muhammad al-Karaji", "en": "Muhammad al-Karaji", "ar": "محمد الكرجي" },
+      "period": "10th century",
+      "sort": 980,
+      "points": [
+        { "ms": "Membebaskan algebra daripada asas geometri.", "en": "Freed algebra from its geometrical heritage.", "ar": "حرّر الجبر من إرثه الهندسي." },
+        { "ms": "Menggunakan aruhan matematik untuk membuktikan teorem binomial.", "en": "Used mathematical induction to prove the binomial theorem.", "ar": "استخدم الاستقراء الرياضي لإثبات مبرهنة ذات الحدين." }
+      ]
+    },
+    {
+      "name": { "ms": "Omar Khayyam", "en": "Omar Khayyam", "ar": "عمر الخيام" },
+      "period": "1048–1131",
+      "sort": 1090,
+      "points": [
+        { "ms": "Menyelesaikan persamaan kubik menggunakan keratan kon.", "en": "Solved cubic equations using conic sections.", "ar": "حلّ المعادلات التكعيبية باستخدام القطوع المخروطية." },
+        { "ms": "Mengkaji postulat selari Euclid.", "en": "Studied Euclid's parallel postulate.", "ar": "درس مسلّمة التوازي لإقليدس." }
+      ]
+    },
+    {
+      "name": { "ms": "Nasir al-Din al-Tusi", "en": "Nasir al-Din al-Tusi", "ar": "نصير الدين الطوسي" },
+      "period": "13th century",
+      "sort": 1250,
+      "points": [
+        { "ms": "Menjadikan trigonometri satu disiplin berasingan daripada astronomi.", "en": "Treated trigonometry as a discipline separate from astronomy.", "ar": "عامل علم المثلثات علمًا مستقلًا عن الفلك." },
+        { "ms": "Menghuraikan trigonometri sfera dan hukum sinus.", "en": "Expounded spherical trigonometry and the law of sines.", "ar": "شرح حساب المثلثات الكروي وقانون الجيوب." }
+      ]
+    },
+    {
+      "name": { "ms": "Ghiyath al-Din al-Kashi", "en": "Ghiyath al-Din al-Kashi", "ar": "غياث الدين الكاشي" },
+      "period": "1424",
+      "sort": 1424,
+      "points": [
+        { "ms": "Mengira 2π hingga 16 tempat perpuluhan menggunakan poligon 805,306,368 sisi.", "en": "Computed 2π to 16 decimal places using an 805,306,368-sided polygon.", "ar": "حسب 2π حتى 16 منزلة عشرية باستخدام مضلع ذي 805,306,368 ضلعًا." },
+        { "ms": "Kitab Miftah al-Hisab (Kunci Pengira).", "en": "Wrote Miftah al-Hisab (The Calculator's Key).", "ar": "ألّف كتاب مفتاح الحساب." }
+      ]
+    }
+  ]
+}

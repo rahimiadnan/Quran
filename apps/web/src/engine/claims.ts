@@ -20,7 +20,7 @@ export interface ClaimResult {
   chance: ChanceResult
 }
 
-function applyOverride(checks: Check[], override: VariantOverride): Check[] {
+export function applyOverride(checks: Check[], override: VariantOverride): Check[] {
   let countIndex = -1
   return checks.map((check) => {
     if (check.type === 'count') {
@@ -40,7 +40,12 @@ function passes(results: CheckResult[]): boolean {
 
 const values = (results: CheckResult[]) => results.map((r) => r.value)
 
-export function evaluateClaim(corpus: Corpus, claim: Claim, pairs: ControlPair[] = []): ClaimResult {
+export function evaluateClaim(
+  corpus: Corpus,
+  claim: Claim,
+  pairs: ControlPair[] = [],
+  opts: { chance?: boolean } = {},
+): ClaimResult {
   const checks = claim.checks.map((c) => runCheck(corpus, c))
   const variants = (claim.variants ?? []).map((v) => {
     const results = applyOverride(claim.checks, v.override as VariantOverride).map((c) => runCheck(corpus, c))
@@ -63,5 +68,9 @@ export function evaluateClaim(corpus: Corpus, claim: Claim, pairs: ControlPair[]
   const spread = [checks, ...variants.map((v) => v.checks)]
     .map((rs) => rs.find((r) => r.type === 'count')?.value)
     .filter((v): v is number => typeof v === 'number')
-  return { id: claim.id, verdict, flags, checks, variants, chance: computeChance(corpus, claim.chance, pairs, spread) }
+  const chance: ChanceResult =
+    opts.chance === false
+      ? { type: 'none', reason: { ms: '', en: '' } }
+      : computeChance(corpus, claim.chance, pairs, spread)
+  return { id: claim.id, verdict, flags, checks, variants, chance }
 }
