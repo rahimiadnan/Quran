@@ -82,7 +82,7 @@ export interface CountResult {
   occurrences: Occurrence[]
 }
 
-export type Localized = { ms: string; en: string }
+export type Localized = { ms: string; en: string; ar?: string }
 
 export type CorpusTotal =
   | 'surahs'

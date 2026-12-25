@@ -1,6 +1,11 @@
 # Changelog
 
 ## Unreleased
+### Polish
+- CI: GitHub Actions moved to v7 (Node 24 runtime); removes the Node.js 20 deprecation warning.
+- Arabic (`ar`) added to every claim title, note, reason and variant label in `data/claims.json`, and to the control-pair labels; a test enforces MS/EN/AR completeness. The ℏ claim's outdated "Phase 3" note was corrected.
+- Accessibility: header cells for the Tawafuq stats and claim checks tables (Lighthouse accessibility 100 on home, claim, learn and Tawafuq pages).
+
 ### Phase 3 — Learning Path, screens and Tawafuq teaser (#4)
 - Hash-routed app (`#/learn`, `#/claims`, `#/claim/<id>?r=…`, `#/lab`, `#/kursi`, `#/timeline`, `#/tawafuq`), Malay first with English and Arabic (RTL).
 - Laluan Pembelajaran: tap-to-count Basmala (19 letters), live yawm recipe demo on real data (3 different answers to continue), chance simulator; Skip on every step; Penjelajah badge.

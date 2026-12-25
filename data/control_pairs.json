@@ -1,29 +1,221 @@
 {
   "$comment": "Control set for the Chance Meter on word-pair balance claims: common opposite/complementary pairs chosen by this project (not taken from the article). Lemma spellings are exact QAC lemmas. Counts use the same recipe as the claim being tested.",
   "pairs": [
-    { "a": "لَيْل", "b": "نَهار", "label": { "ms": "malam / siang", "en": "night / day" } },
-    { "a": "شَمْس", "b": "قَمَر", "label": { "ms": "matahari / bulan", "en": "sun / moon" } },
-    { "a": "سَماء", "b": "أَرْض", "label": { "ms": "langit / bumi", "en": "heaven / earth" } },
-    { "a": "جَنَّة", "b": "نار", "label": { "ms": "syurga / neraka", "en": "garden / fire" } },
-    { "a": "نُور", "b": "ظُلُمَة", "label": { "ms": "cahaya / kegelapan", "en": "light / darkness" } },
-    { "a": "حَقّ", "b": "باطِل", "label": { "ms": "benar / batil", "en": "truth / falsehood" } },
-    { "a": "خَيْر", "b": "شَرّ", "label": { "ms": "baik / buruk", "en": "good / evil" } },
-    { "a": "بَرّ", "b": "بَحْر", "label": { "ms": "darat / laut", "en": "land / sea" } },
-    { "a": "ذَكَر", "b": "أُنثَى", "label": { "ms": "lelaki / perempuan", "en": "male / female" } },
-    { "a": "إِيمان", "b": "كُفْر", "label": { "ms": "iman / kufur", "en": "faith / disbelief" } },
-    { "a": "مُؤْمِن", "b": "كافِر", "label": { "ms": "mukmin / kafir", "en": "believer / disbeliever" } },
-    { "a": "هُدًى", "b": "ضَلال", "label": { "ms": "petunjuk / sesat", "en": "guidance / error" } },
-    { "a": "رَحْمَة", "b": "عَذاب", "label": { "ms": "rahmat / azab", "en": "mercy / punishment" } },
-    { "a": "عُسْر", "b": "يُسْر", "label": { "ms": "susah / senang", "en": "hardship / ease" } },
-    { "a": "مَشْرِق", "b": "مَغْرِب", "label": { "ms": "timur / barat", "en": "east / west" } },
-    { "a": "حَسَنَة", "b": "سَيِّئَة", "label": { "ms": "kebaikan / keburukan", "en": "good deed / bad deed" } },
-    { "a": "غَنِيّ", "b": "فَقِير", "label": { "ms": "kaya / fakir", "en": "rich / poor" } },
-    { "a": "صابِر", "b": "شاكِر", "label": { "ms": "sabar / syukur", "en": "patient / grateful" } },
-    { "a": "ظاهِر", "b": "باطِن", "label": { "ms": "zahir / batin", "en": "outward / inward" } },
-    { "a": "صَيْف", "b": "شِتاء", "label": { "ms": "musim panas / musim sejuk", "en": "summer / winter" } },
-    { "a": "سَلام", "b": "حَرْب", "label": { "ms": "damai / perang", "en": "peace / war" } },
-    { "a": "نَفْع", "b": "ضُرّ", "label": { "ms": "manfaat / mudarat", "en": "benefit / harm" } },
-    { "a": "قَلِيل", "b": "كَثِير", "label": { "ms": "sedikit / banyak", "en": "few / many" } },
-    { "a": "عَدُوّ", "b": "وَلِيّ", "label": { "ms": "musuh / wali", "en": "enemy / ally" } }
+    {
+      "a": "لَيْل",
+      "b": "نَهار",
+      "label": {
+        "ms": "malam / siang",
+        "en": "night / day",
+        "ar": "الليل / النهار"
+      }
+    },
+    {
+      "a": "شَمْس",
+      "b": "قَمَر",
+      "label": {
+        "ms": "matahari / bulan",
+        "en": "sun / moon",
+        "ar": "الشمس / القمر"
+      }
+    },
+    {
+      "a": "سَماء",
+      "b": "أَرْض",
+      "label": {
+        "ms": "langit / bumi",
+        "en": "heaven / earth",
+        "ar": "السماء / الأرض"
+      }
+    },
+    {
+      "a": "جَنَّة",
+      "b": "نار",
+      "label": {
+        "ms": "syurga / neraka",
+        "en": "garden / fire",
+        "ar": "الجنة / النار"
+      }
+    },
+    {
+      "a": "نُور",
+      "b": "ظُلُمَة",
+      "label": {
+        "ms": "cahaya / kegelapan",
+        "en": "light / darkness",
+        "ar": "النور / الظلمة"
+      }
+    },
+    {
+      "a": "حَقّ",
+      "b": "باطِل",
+      "label": {
+        "ms": "benar / batil",
+        "en": "truth / falsehood",
+        "ar": "الحق / الباطل"
+      }
+    },
+    {
+      "a": "خَيْر",
+      "b": "شَرّ",
+      "label": {
+        "ms": "baik / buruk",
+        "en": "good / evil",
+        "ar": "الخير / الشر"
+      }
+    },
+    {
+      "a": "بَرّ",
+      "b": "بَحْر",
+      "label": {
+        "ms": "darat / laut",
+        "en": "land / sea",
+        "ar": "البر / البحر"
+      }
+    },
+    {
+      "a": "ذَكَر",
+      "b": "أُنثَى",
+      "label": {
+        "ms": "lelaki / perempuan",
+        "en": "male / female",
+        "ar": "الذكر / الأنثى"
+      }
+    },
+    {
+      "a": "إِيمان",
+      "b": "كُفْر",
+      "label": {
+        "ms": "iman / kufur",
+        "en": "faith / disbelief",
+        "ar": "الإيمان / الكفر"
+      }
+    },
+    {
+      "a": "مُؤْمِن",
+      "b": "كافِر",
+      "label": {
+        "ms": "mukmin / kafir",
+        "en": "believer / disbeliever",
+        "ar": "المؤمن / الكافر"
+      }
+    },
+    {
+      "a": "هُدًى",
+      "b": "ضَلال",
+      "label": {
+        "ms": "petunjuk / sesat",
+        "en": "guidance / error",
+        "ar": "الهدى / الضلال"
+      }
+    },
+    {
+      "a": "رَحْمَة",
+      "b": "عَذاب",
+      "label": {
+        "ms": "rahmat / azab",
+        "en": "mercy / punishment",
+        "ar": "الرحمة / العذاب"
+      }
+    },
+    {
+      "a": "عُسْر",
+      "b": "يُسْر",
+      "label": {
+        "ms": "susah / senang",
+        "en": "hardship / ease",
+        "ar": "العسر / اليسر"
+      }
+    },
+    {
+      "a": "مَشْرِق",
+      "b": "مَغْرِب",
+      "label": {
+        "ms": "timur / barat",
+        "en": "east / west",
+        "ar": "المشرق / المغرب"
+      }
+    },
+    {
+      "a": "حَسَنَة",
+      "b": "سَيِّئَة",
+      "label": {
+        "ms": "kebaikan / keburukan",
+        "en": "good deed / bad deed",
+        "ar": "الحسنة / السيئة"
+      }
+    },
+    {
+      "a": "غَنِيّ",
+      "b": "فَقِير",
+      "label": {
+        "ms": "kaya / fakir",
+        "en": "rich / poor",
+        "ar": "الغني / الفقير"
+      }
+    },
+    {
+      "a": "صابِر",
+      "b": "شاكِر",
+      "label": {
+        "ms": "sabar / syukur",
+        "en": "patient / grateful",
+        "ar": "الصابر / الشاكر"
+      }
+    },
+    {
+      "a": "ظاهِر",
+      "b": "باطِن",
+      "label": {
+        "ms": "zahir / batin",
+        "en": "outward / inward",
+        "ar": "الظاهر / الباطن"
+      }
+    },
+    {
+      "a": "صَيْف",
+      "b": "شِتاء",
+      "label": {
+        "ms": "musim panas / musim sejuk",
+        "en": "summer / winter",
+        "ar": "الصيف / الشتاء"
+      }
+    },
+    {
+      "a": "سَلام",
+      "b": "حَرْب",
+      "label": {
+        "ms": "damai / perang",
+        "en": "peace / war",
+        "ar": "السلام / الحرب"
+      }
+    },
+    {
+      "a": "نَفْع",
+      "b": "ضُرّ",
+      "label": {
+        "ms": "manfaat / mudarat",
+        "en": "benefit / harm",
+        "ar": "النفع / الضر"
+      }
+    },
+    {
+      "a": "قَلِيل",
+      "b": "كَثِير",
+      "label": {
+        "ms": "sedikit / banyak",
+        "en": "few / many",
+        "ar": "القليل / الكثير"
+      }
+    },
+    {
+      "a": "عَدُوّ",
+      "b": "وَلِيّ",
+      "label": {
+        "ms": "musuh / wali",
+        "en": "enemy / ally",
+        "ar": "العدو / الولي"
+      }
+    }
   ]
 }

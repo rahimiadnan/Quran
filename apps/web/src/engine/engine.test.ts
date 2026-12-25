@@ -171,6 +171,22 @@ describe('claim registry', () => {
     expect([...ids].sort()).toEqual(Object.keys(expected).sort())
   })
 
+  it('has Malay, English and Arabic for every localized string', () => {
+    const missing: string[] = []
+    const walk = (o: unknown, path: string) => {
+      if (Array.isArray(o)) o.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (o && typeof o === 'object') {
+        const r = o as Record<string, unknown>
+        if (typeof r.en === 'string' && 'ms' in r) {
+          if (!r.ms || !r.ar) missing.push(path)
+        } else Object.entries(r).forEach(([k, v]) => walk(v, `${path}.${k}`))
+      }
+    }
+    walk(claims, 'claims')
+    walk(pairs, 'pairs')
+    expect(missing).toEqual([])
+  })
+
   it.each(claims.map((c) => [c.id, c] as const))('%s produces its verdict and evidence', (id, claim) => {
     const r = evaluateClaim(corpus, claim, pairs)
     expect(r.verdict).toBe(expected[id])
