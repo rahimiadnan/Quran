@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+/* Design tokens from docs/SPEC.md §11 (Tailwind v4 configures tokens in CSS). */
+@theme {
+  --color-navy: #0b1026;
+  --color-navy-2: #141b3d;
+  --color-gold: #e8b04b;
+  --color-teal: #2ec4b6;
+  --color-rose: #ff6b8b;
+  --color-parchment: #f6f1e7;
+  --color-muted: #9aa3c7;
+
+  --font-sans: Inter, 'Segoe UI', system-ui, sans-serif;
+  --font-arabic: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+}
+
+html[dir='rtl'] body {
+  font-family: var(--font-arabic);
+}
+
+.pattern-bg {
+  background-image:
+    radial-gradient(circle at 12% 0%, rgb(46 196 182 / 0.16), transparent 42%),
+    radial-gradient(circle at 92% 18%, rgb(232 176 75 / 0.13), transparent 40%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23E8B04B' stroke-opacity='.07'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='7'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.logo {
+  background: conic-gradient(from 45deg, var(--color-gold), var(--color-teal), var(--color-gold));
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-gold), var(--color-teal));
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

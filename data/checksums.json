@@ -1,0 +1,4 @@
+{
+  "$comment": "SHA-256 of every source data file (path relative to repo root). CI fails if any file is missing or changed. Phase 1 registers the Quran text sources here.",
+  "files": {}
+}

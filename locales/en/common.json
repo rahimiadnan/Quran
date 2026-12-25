@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "Quran Pattern Explorer",
+    "tagline": "See, verify and explore patterns in the Quran — with every count shown."
+  },
+  "nav": {
+    "language": "Language"
+  },
+  "languages": {
+    "ms": "Bahasa Melayu",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "home": {
+    "title": "Show the count.",
+    "lead": "Every number is computed from the data, with an explicit counting recipe and an evidence list you can check yourself.",
+    "comingSoon": "Coming soon",
+    "entries": {
+      "verify": {
+        "title": "Verify",
+        "desc": "Check claims using explicit counting recipes."
+      },
+      "map": {
+        "title": "Map",
+        "desc": "Explore Tawafuq alignments across the mushaf."
+      },
+      "ask": {
+        "title": "Ask",
+        "desc": "Build your own counting question."
+      }
+    }
+  },
+  "footer": {
+    "nonCommercial": "Non-commercial project.",
+    "phase": "Phase 0: project scaffold"
+  }
+}

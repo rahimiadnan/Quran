@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "Penjelajah Corak Al-Quran",
+    "tagline": "Lihat, sahkan dan terokai corak dalam Al-Quran — setiap kiraan ditunjukkan."
+  },
+  "nav": {
+    "language": "Bahasa"
+  },
+  "languages": {
+    "ms": "Bahasa Melayu",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "home": {
+    "title": "Tunjukkan kiraannya.",
+    "lead": "Setiap nombor dikira daripada data, dengan resipi kiraan yang jelas dan senarai bukti yang boleh anda semak sendiri.",
+    "comingSoon": "Akan datang",
+    "entries": {
+      "verify": {
+        "title": "Sahkan",
+        "desc": "Semak dakwaan menggunakan resipi kiraan yang jelas."
+      },
+      "map": {
+        "title": "Peta",
+        "desc": "Terokai penjajaran Tawafuq dalam mushaf."
+      },
+      "ask": {
+        "title": "Tanya",
+        "desc": "Bina soalan kiraan anda sendiri."
+      }
+    }
+  },
+  "footer": {
+    "nonCommercial": "Projek bukan komersial.",
+    "phase": "Fasa 0: kerangka projek"
+  }
+}
