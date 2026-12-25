@@ -69,7 +69,13 @@ test('tawafuq map: atlas opens a page, statistics show the multiple-comparison s
   await expect(page.getByTestId('map-spread')).toContainText('1–2')
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'learn/2']) {
+test('tawafuq 3D stack lists occurrences and reports where the needle passes', async ({ page }) => {
+  await page.goto('/#/tawafuq?v=stack&p=2')
+  await expect(page.getByTestId('stack-summary')).toBeVisible()
+  await expect(page.getByTestId('stack-page')).toHaveValue('2')
+})
+
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

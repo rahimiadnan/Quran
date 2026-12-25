@@ -1,4 +1,4 @@
-import { useCallback } from 'react'
+import { useCallback, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Card, ErrorNote, Loading, PageHeader } from '../components/ui'
 import type { Corpus } from '../engine'
@@ -7,11 +7,12 @@ import { fmt, loc, useLang } from '../lib/format'
 import { replaceQuery, useRoute } from '../lib/router'
 import { TYPES, type AlignType } from '../tawafuq/align'
 import { AtlasView } from '../tawafuq/AtlasView'
-import { getLayoutIndex, loadMap, type MapData } from '../tawafuq/data'
+import { getLayoutIndex, loadMap, type LayoutIndex, type MapData } from '../tawafuq/data'
 import { SpreadView } from '../tawafuq/SpreadView'
+import { StackView } from '../tawafuq/StackView'
 import { StatsView } from '../tawafuq/StatsView'
 
-const VIEWS = ['atlas', 'spread', 'stats'] as const
+const VIEWS = ['atlas', 'spread', 'stack', 'stats'] as const
 type View = (typeof VIEWS)[number]
 
 interface MapState {
@@ -39,22 +40,30 @@ function toQuery(s: MapState): Record<string, string> {
   return { v: s.view, w: String(s.word), p: String(s.page), t: String(s.tolPct), ty: s.types.join(',') }
 }
 
-function SpreadPanel({ corpus, map, state, set }: { corpus: Corpus; map: MapData; state: MapState; set: (p: Partial<MapState>) => void }) {
+function IndexPanel({ corpus, children }: { corpus: Corpus; children: (index: LayoutIndex) => ReactNode }) {
   const loader = useCallback(() => getLayoutIndex(corpus), [corpus])
   const index = useLoad(loader, 'layout-index')
   if (index.status === 'loading') return <Loading />
   if (index.status === 'error') return <ErrorNote error={index.error} />
+  return <>{children(index.data)}</>
+}
+
+function SpreadPanel({ corpus, map, state, set }: { corpus: Corpus; map: MapData; state: MapState; set: (p: Partial<MapState>) => void }) {
   return (
-    <SpreadView
-      index={index.data}
-      map={map}
-      lemma={map.words[state.word].lemma}
-      page={state.page}
-      tol={state.tolPct / 100}
-      types={state.types}
-      onPage={(page) => set({ page })}
-      onToggleType={(ty) => set({ types: state.types.includes(ty) ? state.types.filter((x) => x !== ty) : [...state.types, ty] })}
-    />
+    <IndexPanel corpus={corpus}>
+      {(index) => (
+        <SpreadView
+          index={index}
+          map={map}
+          lemma={map.words[state.word].lemma}
+          page={state.page}
+          tol={state.tolPct / 100}
+          types={state.types}
+          onPage={(page) => set({ page })}
+          onToggleType={(ty) => set({ types: state.types.includes(ty) ? state.types.filter((x) => x !== ty) : [...state.types, ty] })}
+        />
+      )}
+    </IndexPanel>
   )
 }
 
@@ -66,7 +75,7 @@ function Hub({ map }: { map: MapData }) {
   const state = readState(route.query, map)
   const set = (patch: Partial<MapState>) => replaceQuery('tawafuq', toQuery({ ...state, ...patch }))
   const tolIndex = Math.max(0, map.tolerances.indexOf(state.tolPct / 100))
-  const needsCorpus = state.view === 'spread'
+  const needsCorpus = state.view === 'spread' || state.view === 'stack'
 
   return (
     <div className="space-y-5">
@@ -133,6 +142,27 @@ function Hub({ map }: { map: MapData }) {
       {state.view === 'spread' && corpus.status === 'ready' && (
         <Card>
           <SpreadPanel corpus={corpus.data} map={map} state={state} set={set} />
+        </Card>
+      )}
+      {state.view === 'stack' && corpus.status === 'ready' && (
+        <Card>
+          <div className="mb-4 flex flex-wrap items-center gap-2 text-sm">
+            <label className="flex items-center gap-2">
+              {t('tawafuq.page')}
+              <input
+                type="number"
+                min={1}
+                max={map.pages}
+                value={state.page}
+                data-testid="stack-page"
+                onChange={(e) => set({ page: Math.max(1, Math.min(map.pages, Number(e.target.value) || 1)) })}
+                className="w-20 rounded-lg border border-white/15 bg-navy-2 px-2 py-1"
+              />
+            </label>
+          </div>
+          <IndexPanel corpus={corpus.data}>
+            {(index) => <StackView key={`${state.word}-${state.page}`} index={index} lemma={map.words[state.word].lemma} page={state.page} tol={state.tolPct / 100} />}
+          </IndexPanel>
         </Card>
       )}
       {state.view === 'atlas' && (
