@@ -12,7 +12,7 @@
     "lab": "Makmal Formula",
     "kursi": "Ayat Kursi",
     "timeline": "Sejarah",
-    "tawafuq": "Tawafuq"
+    "tawafuq": "Peta Tawafuq"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -247,27 +247,57 @@
     "lead": "Ringkasan daripada artikel. Tarikh dan pencapaian belum disahkan dengan sumber lain."
   },
   "tawafuq": {
-    "title": "Tawafuq: pratonton",
-    "lead": "Tawafuq ialah penjajaran visual perkataan dalam mushaf. Di sini kami menunjukkan halaman yang sama yang dibincangkan oleh Hussain (2023), dalam susun atur Madani 15 baris.",
+    "title": "Peta Tawafuq",
+    "lead": "Tawafuq ialah penjajaran visual perkataan dalam mushaf. Peta ini mengukur penjajaran merentas semua 604 halaman Layout B dan membandingkannya dengan perkataan rawak.",
     "caption": "Layout B (Madani 15 baris). Nombor halaman mungkin berbeza daripada mushaf Hayrat.",
-    "spread": "Halaman {{a}}–{{b}}",
-    "highlight": "Serlahkan",
+    "hayrat": "Dakwaan Hussain (2023) merujuk mushaf Hayrat. Data susun atur Hayrat belum tersedia, jadi dakwaan itu sendiri belum dapat diuji. [NEEDS EXTERNAL CHECK]",
+    "tabs": {
+      "atlas": "Atlas",
+      "spread": "Halaman",
+      "stack": "Timbunan 3D",
+      "stats": "Statistik"
+    },
+    "word": "Perkataan",
+    "count": "{{n}} kemunculan",
     "tolerance": "Toleransi penjajaran: {{t}}% lebar baris",
+    "types": {
+      "vertical": "Menegak (halaman sama)",
+      "facing": "Bertentangan (halaman berhadapan)",
+      "backToBack": "Belakang-ke-belakang (helaian sama)",
+      "needle": "Jarum (hingga {{n}} halaman)"
+    },
     "lines": "{{n}} garis penjajaran",
+    "page": "Halaman",
+    "prev": "Sebelum",
+    "next": "Seterusnya",
+    "presets": "Contoh yang dibincangkan oleh Hussain (2023)",
+    "spread": "Halaman {{a}}–{{b}}",
+    "leafNote": "Garis putus-putus menandakan pasangan pada halaman lain (belakang helaian atau jarum).",
+    "atlasLegend": "Setiap petak ialah satu halaman (kanan ke kiri, 20 halaman sebaris). Warna menunjukkan bilangan kemunculan yang mempunyai pasangan sejajar pada toleransi {{t}}%. Ketik petak untuk membuka halaman.",
+    "atlasCell": "Halaman {{p}}: {{n}} kemunculan, {{a}} sejajar",
+    "stackLead": "Halaman disusun seperti mushaf tertutup. Pilih satu kemunculan; jarum menembusi {{n}} halaman di setiap sisi pada kedudukan fizikal yang sama.",
+    "stackPick": "Kemunculan pada halaman {{p}}",
+    "stackNone": "Tiada kemunculan perkataan ini pada halaman ini.",
+    "stackHits": "Jarum melalui kemunculan pada halaman: {{pages}}",
+    "stackNoHits": "Tiada kemunculan lain pada kedudukan jarum dalam ±{{n}} halaman.",
+    "stackDrag": "Seret untuk memutar, tatal untuk zum.",
+    "webgl": "Paparan 3D memerlukan WebGL, yang tidak tersedia dalam pelayar ini.",
     "statsTitle": "Adakah ini melebihi kebetulan?",
-    "statsLead": "Bagi {{n}} kemunculan \"Allah\" dalam Layout B, kami membandingkan kadar penjajaran dengan perkataan rawak pada halaman yang sama ({{trials}} percubaan).",
-    "vertical": "Menegak (halaman sama)",
-    "facing": "Bertentangan (halaman berhadapan)",
-    "kind": "Jenis penjajaran",
-    "tol": "Toleransi",
+    "statsLead": "Bagi setiap perkataan, kadar penjajaran dibandingkan dengan perkataan rawak pada halaman yang sama ({{trials}} percubaan; julat 95%).",
     "observed": "Diperhati",
     "random": "Rawak (purata, julat 95%)",
-    "verdict": "Dalam Layout B, penjajaran \"Allah\" berada dalam julat kebetulan. Dakwaan Hussain merujuk mushaf Hayrat, yang belum diuji (Fasa 4).",
-    "line": "baris"
+    "above": "di atas julat",
+    "below": "di bawah julat",
+    "within": "dalam julat",
+    "summary": "{{above}} daripada {{total}} perbandingan berada di atas julat rawak dan {{below}} di bawahnya. Dengan {{total}} perbandingan, kira-kira {{expected}} dijangka berada di luar julat 95% secara kebetulan sahaja.",
+    "control": "قال (berkata) ialah perkataan kawalan. Jika ia juga melebihi julat, struktur teks (contohnya frasa tetap di hujung baris) mungkin menjadi punca, bukan perkataan itu sendiri. Ini hipotesis, belum diuji.",
+    "line": "baris",
+    "kind": "Jenis penjajaran",
+    "tol": "Toleransi"
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 3: laluan pembelajaran dan visualisasi",
+    "phase": "Fasa 4: Peta Tawafuq",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   }
 }

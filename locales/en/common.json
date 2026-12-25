@@ -12,7 +12,7 @@
     "lab": "Formula Lab",
     "kursi": "Ayat al-Kursi",
     "timeline": "History",
-    "tawafuq": "Tawafuq"
+    "tawafuq": "Tawafuq Map"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -247,27 +247,57 @@
     "lead": "A summary from the article. Dates and achievements have not been verified against other sources."
   },
   "tawafuq": {
-    "title": "Tawafuq: preview",
-    "lead": "Tawafuq is the visual alignment of words in the mushaf. Here we show the same passages that Hussain (2023) discusses, in the Madani 15-line layout.",
+    "title": "Tawafuq Map",
+    "lead": "Tawafuq is the visual alignment of words in the mushaf. This map measures alignment across all 604 pages of Layout B and compares it with random words.",
     "caption": "Layout B (Madani 15-line). Page numbers may differ from the Hayrat mushaf.",
-    "spread": "Pages {{a}}–{{b}}",
-    "highlight": "Highlight",
+    "hayrat": "Hussain's (2023) claim refers to the Hayrat mushaf. Hayrat layout data is not yet available, so that claim itself cannot be tested yet. [NEEDS EXTERNAL CHECK]",
+    "tabs": {
+      "atlas": "Atlas",
+      "spread": "Pages",
+      "stack": "3D stack",
+      "stats": "Statistics"
+    },
+    "word": "Word",
+    "count": "{{n}} occurrences",
     "tolerance": "Alignment tolerance: {{t}}% of line width",
+    "types": {
+      "vertical": "Vertical (same page)",
+      "facing": "Facing (opposite pages)",
+      "backToBack": "Back-to-back (same leaf)",
+      "needle": "Needle (up to {{n}} pages)"
+    },
     "lines": "{{n}} alignment lines",
+    "page": "Page",
+    "prev": "Previous",
+    "next": "Next",
+    "presets": "Examples discussed by Hussain (2023)",
+    "spread": "Pages {{a}}–{{b}}",
+    "leafNote": "Dashed rings mark partners on other pages (back of the leaf or needle).",
+    "atlasLegend": "Each cell is one page (right to left, 20 pages per row). Colour shows how many occurrences have an aligned partner at {{t}}% tolerance. Tap a cell to open the page.",
+    "atlasCell": "Page {{p}}: {{n}} occurrences, {{a}} aligned",
+    "stackLead": "Pages are stacked like a closed mushaf. Pick an occurrence; the needle passes through {{n}} pages on each side at the same physical position.",
+    "stackPick": "Occurrences on page {{p}}",
+    "stackNone": "This word does not occur on this page.",
+    "stackHits": "The needle passes through occurrences on pages: {{pages}}",
+    "stackNoHits": "No other occurrence at the needle position within ±{{n}} pages.",
+    "stackDrag": "Drag to rotate, scroll to zoom.",
+    "webgl": "The 3D view needs WebGL, which is not available in this browser.",
     "statsTitle": "Is this more than chance?",
-    "statsLead": "For the {{n}} occurrences of \"Allah\" in Layout B, we compare the alignment rate with random words on the same pages ({{trials}} trials).",
-    "vertical": "Vertical (same page)",
-    "facing": "Facing (opposite pages)",
-    "kind": "Alignment type",
-    "tol": "Tolerance",
+    "statsLead": "For each word, the alignment rate is compared with random words on the same pages ({{trials}} trials; 95% range).",
     "observed": "Observed",
     "random": "Random (mean, 95% range)",
-    "verdict": "In Layout B, the alignment of \"Allah\" is within the range of chance. Hussain's claim refers to the Hayrat mushaf, which is not yet tested (Phase 4).",
-    "line": "line"
+    "above": "above range",
+    "below": "below range",
+    "within": "within range",
+    "summary": "{{above}} of {{total}} comparisons are above the random range and {{below}} below it. With {{total}} comparisons, about {{expected}} are expected outside a 95% range by chance alone.",
+    "control": "قال (said) is a control word. If it also exceeds the range, text structure (for example fixed phrases at line ends) may be the cause rather than the word itself. This is a hypothesis, not yet tested.",
+    "line": "line",
+    "kind": "Alignment type",
+    "tol": "Tolerance"
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 3: learning path and visualisations",
+    "phase": "Phase 4: Tawafuq Map",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   }
 }

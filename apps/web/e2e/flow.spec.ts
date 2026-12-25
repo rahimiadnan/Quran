@@ -51,13 +51,19 @@ test('evidence rows open the verbatim verse with a translation', async ({ page }
   await expect(page.getByText(/Terjemahan/)).toBeVisible()
 })
 
-test('tawafuq teaser shows Layout B and the chance comparison', async ({ page }) => {
-  await page.goto('/#/tawafuq')
+test('tawafuq map: statistics with the multiple-comparison summary, and any page spread', async ({ page }) => {
+  await page.goto('/#/tawafuq?v=stats')
+  await expect(page.getByTestId('tawafuq-stats').locator('tbody tr')).toHaveCount(4)
+  await expect(page.getByTestId('tawafuq-summary')).toContainText('168')
+
+  await page.goto('/#/tawafuq?v=spread&p=354')
+  await expect(page.getByTestId('map-spread')).toContainText('353–354')
   await expect(page.getByText(/Layout B \(Madani/)).toBeVisible()
-  await expect(page.getByTestId('tawafuq-stats').locator('tbody tr')).toHaveCount(6)
+  await page.getByTestId('map-page').fill('1')
+  await expect(page.getByTestId('map-spread')).toContainText('1–2')
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'lab', 'kursi', 'timeline', 'tawafuq', 'learn/2']) {
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

@@ -1,9 +1,10 @@
-// Copies runtime data into apps/web/public/data (git-ignored) and derives small files for the app.
+// Copies runtime data into apps/web/public/data (git-ignored) and derives files for the app.
 // Runs before `vite dev` and `vite build` (also on Cloudflare Pages).
-import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { baseline, facingShare, verticalShare } from './tawafuq-stats.mjs'
+import { baseline, NEEDLE_DEPTH, pageDensity, share, TYPES } from './tawafuq-stats.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const BUILD = resolve(ROOT, 'data/build')
@@ -12,46 +13,75 @@ const read = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const write = (name, obj) => writeFileSync(resolve(OUT, name), JSON.stringify(obj))
 
 mkdirSync(OUT, { recursive: true })
-for (const f of ['surah', 'ayah', 'word', 'translation_ms', 'translation_en']) copyFileSync(resolve(BUILD, `${f}.json`), resolve(OUT, `${f}.json`))
-
-const word = read(resolve(BUILD, 'word.json'))
-const layout = read(resolve(BUILD, 'layout_b.json'))
-const col = (t, name) => t.columns.indexOf(name)
-const W = { s: col(word, 'surah'), a: col(word, 'ayah'), w: col(word, 'word'), form: col(word, 'form'), lemma: col(word, 'lemma') }
-const L = Object.fromEntries(layout.columns.map((c, i) => [c, i]))
-const wordByRef = new Map(word.rows.map((r) => [`${r[W.s]}:${r[W.a]}:${r[W.w]}`, r]))
-const layoutRows = layout.rows.map((r) => ({
-  page: r[L.page], line: r[L.line], x: r[L.x], width: r[L.width], ref: `${r[L.surah]}:${r[L.ayah]}:${r[L.word]}`, part: r[L.part],
-}))
-const pages = new Set(layoutRows.map((r) => r.page))
-write('meta.json', { layoutPages: pages.size })
-
-const teaser = read(resolve(ROOT, 'data/curated/tawafuq_teaser.json'))
-const wanted = new Set(teaser.spreads.flatMap((s) => s.pages))
-const lemmaKey = (s) => (s ?? '').normalize('NFD')
-const base = lemmaKey(teaser.baseline.lemma)
-const allByPage = new Map()
-const points = []
-for (const r of layoutRows) {
-  if (!allByPage.has(r.page)) allByPage.set(r.page, [])
-  allByPage.get(r.page).push(r)
-  if (r.part === 1 && lemmaKey(wordByRef.get(r.ref)?.[W.lemma]) === base) points.push(r)
+for (const f of ['surah', 'ayah', 'word', 'translation_ms', 'translation_en', 'layout_b']) {
+  copyFileSync(resolve(BUILD, `${f}.json`), resolve(OUT, `${f}.json`))
 }
-const stats = teaser.baseline.tolerances.map((tol) => ({
-  tol,
-  vertical: baseline(points, allByPage, tol, verticalShare, teaser.baseline.trials, teaser.baseline.seed),
-  facing: baseline(points, allByPage, tol, facingShare, teaser.baseline.trials, teaser.baseline.seed),
-}))
-write('tawafuq_teaser.json', {
-  ...teaser,
-  points: points.length,
-  stats,
-  words: layoutRows
-    .filter((r) => wanted.has(r.page))
-    .map((r) => {
-      const w = wordByRef.get(r.ref)
-      return [r.page, r.line, r.x, r.width, r.ref, r.part, w[W.form], w[W.lemma]]
+
+const layout = read(resolve(BUILD, 'layout_b.json'))
+const L = Object.fromEntries(layout.columns.map((c, i) => [c, i]))
+const pages = new Set(layout.rows.map((r) => r[L.page])).size
+write('meta.json', { layoutPages: pages })
+
+// Tawafuq map statistics: expensive, so cached by a hash of every input.
+const inputs = [
+  resolve(BUILD, 'word.json'),
+  resolve(BUILD, 'layout_b.json'),
+  resolve(ROOT, 'data/curated/tawafuq_words.json'),
+  resolve(ROOT, 'data/curated/tawafuq_teaser.json'),
+  resolve(ROOT, 'scripts/tawafuq-stats.mjs'),
+  fileURLToPath(import.meta.url),
+]
+const hash = createHash('sha256')
+for (const f of inputs) hash.update(readFileSync(f))
+const inputsHash = hash.digest('hex')
+const mapPath = resolve(OUT, 'tawafuq_map.json')
+if (existsSync(mapPath) && read(mapPath).inputsHash === inputsHash) {
+  console.log('copy-data: tawafuq_map.json up to date')
+} else {
+  const started = Date.now()
+  const word = read(resolve(BUILD, 'word.json'))
+  const W = Object.fromEntries(word.columns.map((c, i) => [c, i]))
+  const lemmaByRef = new Map(word.rows.map((r) => [`${r[W.surah]}:${r[W.ayah]}:${r[W.word]}`, (r[W.lemma] ?? '').normalize('NFD')]))
+  const cfg = read(resolve(ROOT, 'data/curated/tawafuq_words.json'))
+  const teaser = read(resolve(ROOT, 'data/curated/tawafuq_teaser.json'))
+
+  const allByPage = new Map()
+  const byLemma = new Map()
+  for (const r of layout.rows) {
+    const p = { page: r[L.page], line: r[L.line], x: r[L.x] }
+    if (!allByPage.has(p.page)) allByPage.set(p.page, [])
+    allByPage.get(p.page).push(p)
+    if (r[L.part] !== 1) continue
+    const lemma = lemmaByRef.get(`${r[L.surah]}:${r[L.ayah]}:${r[L.word]}`)
+    if (!byLemma.has(lemma)) byLemma.set(lemma, [])
+    byLemma.get(lemma).push(p)
+  }
+
+  const words = cfg.words.map((w) => {
+    const points = byLemma.get(w.lemma.normalize('NFD')) ?? []
+    const stats = Object.fromEntries(
+      cfg.tolerances.map((tol) => [
+        tol,
+        Object.fromEntries(TYPES.map((type) => [type, baseline(points, allByPage, tol, (pts, t) => share(pts, t, type), cfg.trials, cfg.seed)])),
+      ]),
+    )
+    return { ...w, count: points.length, stats, density: pageDensity(points, cfg.defaultTolerance, pages) }
+  })
+  writeFileSync(
+    mapPath,
+    JSON.stringify({
+      inputsHash,
+      layout: 'B',
+      pages,
+      needleDepth: NEEDLE_DEPTH,
+      tolerances: cfg.tolerances,
+      defaultTolerance: cfg.defaultTolerance,
+      trials: cfg.trials,
+      types: TYPES,
+      presets: teaser.spreads,
+      words,
     }),
-  otherLines: layout.other_lines.rows.filter((r) => wanted.has(r[0])),
-})
+  )
+  console.log(`copy-data: tawafuq_map.json computed in ${((Date.now() - started) / 1000).toFixed(1)}s`)
+}
 console.log(`copy-data: wrote ${OUT}`)

@@ -1,0 +1,30 @@
+{
+  "$comment": "Words analysed on the Tawafuq Map (Phase 4): exact QAC lemmas. Allah is the word TWF discusses; the others are notable words and prophets' names; قالَ is a very frequent control word; جَمِيل is from TWF's Yusuf/jamil example.",
+  "tolerances": [0.02, 0.04],
+  "defaultTolerance": 0.04,
+  "trials": 200,
+  "seed": 1,
+  "words": [
+    { "lemma": "اللَّه", "label": { "ms": "Allah", "en": "Allah", "ar": "الله" } },
+    { "lemma": "رَبّ", "label": { "ms": "Rabb (Tuhan)", "en": "Rabb (Lord)", "ar": "رب" } },
+    { "lemma": "إِلٰه", "label": { "ms": "Ilah (tuhan)", "en": "Ilah (god)", "ar": "إله" } },
+    { "lemma": "رَحْمَة", "label": { "ms": "rahmat", "en": "mercy", "ar": "رحمة" } },
+    { "lemma": "هُدًى", "label": { "ms": "petunjuk", "en": "guidance", "ar": "هدى" } },
+    { "lemma": "كِتاب", "label": { "ms": "kitab", "en": "book", "ar": "كتاب" } },
+    { "lemma": "يَوْم", "label": { "ms": "hari", "en": "day", "ar": "يوم" } },
+    { "lemma": "أَرْض", "label": { "ms": "bumi", "en": "earth", "ar": "أرض" } },
+    { "lemma": "سَماء", "label": { "ms": "langit", "en": "heaven", "ar": "سماء" } },
+    { "lemma": "جَنَّة", "label": { "ms": "syurga", "en": "garden", "ar": "جنة" } },
+    { "lemma": "نار", "label": { "ms": "neraka", "en": "fire", "ar": "نار" } },
+    { "lemma": "مَلَك", "label": { "ms": "malaikat", "en": "angel", "ar": "ملك" } },
+    { "lemma": "آدَم", "label": { "ms": "Adam", "en": "Adam", "ar": "آدم" } },
+    { "lemma": "نُوح", "label": { "ms": "Nuh", "en": "Noah", "ar": "نوح" } },
+    { "lemma": "إِبْراهِيم", "label": { "ms": "Ibrahim", "en": "Abraham", "ar": "إبراهيم" } },
+    { "lemma": "مُوسَى", "label": { "ms": "Musa", "en": "Moses", "ar": "موسى" } },
+    { "lemma": "عِيسَى", "label": { "ms": "Isa", "en": "Jesus", "ar": "عيسى" } },
+    { "lemma": "يُوسُف", "label": { "ms": "Yusuf", "en": "Joseph", "ar": "يوسف" } },
+    { "lemma": "مَرْيَم", "label": { "ms": "Maryam", "en": "Mary", "ar": "مريم" } },
+    { "lemma": "جَمِيل", "label": { "ms": "indah", "en": "beautiful", "ar": "جميل" } },
+    { "lemma": "قالَ", "label": { "ms": "berkata (kawalan)", "en": "said (control)", "ar": "قال (ضابط)" } }
+  ]
+}
