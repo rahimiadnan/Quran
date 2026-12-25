@@ -1,5 +1,5 @@
 {
- "$comment": "Keyword dictionary for Tanya (Ask): everyday Malay/English words mapped to exact QAC lemmas. Arabic search matches the lemma or root directly. Every lemma is verified to occur in data/build/word.json. Malay terms to be reviewed by the project owner.",
+ "$comment": "Keyword dictionary for Tanya (Ask): everyday Malay/English words mapped to exact QAC lemmas. Arabic search matches the lemma or root directly. Every lemma is verified to occur in data/build/word.json and is spelled exactly as QAC spells it (e.g. عَقَلُ, أَحْبَبْ, تَوَكَّلْ, امْرَأَت are QAC citation forms, and al-akhirah is lemmatised under آخِر). A keyword may map to several lemmas (e.g. takut: خَشِيَ and خَوْف); the UI lists each with its English gloss. Malay terms reviewed by the project owner.",
  "entries": [
   {
    "lemma": "اللَّه",
@@ -66,7 +66,11 @@
    "en": [
     "rahim",
     "most merciful"
-   ]
+   ],
+   "note": {
+    "ms": "Rahim di sini bermaksud Maha Penyayang, bukan rahim (kandungan).",
+    "en": "Here rahim means Most Merciful."
+   }
   },
   {
    "lemma": "رَحْمَة",
@@ -85,8 +89,7 @@
    "root": "علم",
    "category": "faith",
    "ms": [
-    "maha mengetahui",
-    "alim"
+    "maha mengetahui"
    ],
    "en": [
     "all-knowing"
@@ -98,7 +101,7 @@
    "category": "faith",
    "ms": [
     "maha bijaksana",
-    "hakim"
+    "bijaksana"
    ],
    "en": [
     "all-wise"
@@ -166,7 +169,8 @@
    "root": "خبر",
    "category": "faith",
    "ms": [
-    "maha mendalam pengetahuan"
+    "maha mengetahui secara terperinci",
+    "maha teliti"
    ],
    "en": [
     "all-aware"
@@ -364,8 +368,13 @@
    ],
    "en": [
     "religion",
-    "judgement"
-   ]
+    "judgement",
+    "recompense"
+   ],
+   "note": {
+    "ms": "Juga bermaksud pembalasan, seperti dalam 'Hari Pembalasan'.",
+    "en": "Also means recompense, as in 'Day of Judgement'."
+   }
   },
   {
    "lemma": "غَيْب",
@@ -588,14 +597,19 @@
     "kursi"
    ],
    "en": [
+    "kursi",
     "footstool",
-    "kursi"
-   ]
+    "seat"
+   ],
+   "note": {
+    "ms": "Terjemahan berbeza: kursi, tempat letak kaki, atau kekuasaan.",
+    "en": "Renderings differ: kursi, footstool, seat or dominion."
+   }
   },
   {
    "lemma": "آدَم",
    "root": "أدم",
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "adam"
    ],
@@ -606,7 +620,7 @@
   {
    "lemma": "نُوح",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "nuh"
    ],
@@ -617,7 +631,7 @@
   {
    "lemma": "إِبْراهِيم",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "ibrahim"
    ],
@@ -628,7 +642,7 @@
   {
    "lemma": "إِسْماعِيل",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "ismail"
    ],
@@ -639,7 +653,7 @@
   {
    "lemma": "إِسْحاق",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "ishak"
    ],
@@ -650,7 +664,7 @@
   {
    "lemma": "يَعْقُوب",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "yaakub",
     "yakub"
@@ -662,7 +676,7 @@
   {
    "lemma": "يُوسُف",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "yusuf"
    ],
@@ -673,7 +687,7 @@
   {
    "lemma": "مُوسَى",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "musa"
    ],
@@ -684,7 +698,7 @@
   {
    "lemma": "هارُون",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "harun"
    ],
@@ -695,7 +709,7 @@
   {
    "lemma": "داوُد",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "daud"
    ],
@@ -706,7 +720,7 @@
   {
    "lemma": "سُلَيْمان",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "sulaiman"
    ],
@@ -717,7 +731,7 @@
   {
    "lemma": "عِيسَى",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "isa"
    ],
@@ -728,7 +742,7 @@
   {
    "lemma": "مَرْيَم",
    "root": null,
-   "category": "people",
+   "category": "figures",
    "ms": [
     "maryam"
    ],
@@ -739,7 +753,7 @@
   {
    "lemma": "لُوط",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "lut"
    ],
@@ -750,7 +764,7 @@
   {
    "lemma": "شُعَيْب",
    "root": null,
-   "category": "people",
+   "category": "prophets",
    "ms": [
     "syuaib"
    ],
@@ -761,7 +775,7 @@
   {
    "lemma": "فِرْعَوْن",
    "root": null,
-   "category": "people",
+   "category": "figures",
    "ms": [
     "firaun"
    ],
@@ -772,19 +786,20 @@
   {
    "lemma": "إِسْرائِيل",
    "root": null,
-   "category": "people",
+   "category": "figures",
    "ms": [
     "israil",
     "bani israil"
    ],
    "en": [
-    "israel"
+    "israel",
+    "children of israel"
    ]
   },
   {
    "lemma": "ثَمُود",
    "root": null,
-   "category": "people",
+   "category": "figures",
    "ms": [
     "thamud",
     "samud"
@@ -1216,8 +1231,8 @@
    "root": "حسن",
    "category": "character",
    "ms": [
-    "kebaikan",
-    "pahala"
+    "amal baik",
+    "kebaikan"
    ],
    "en": [
     "good deed"
@@ -1459,12 +1474,19 @@
    "category": "character",
    "ms": [
     "fitnah",
-    "ujian"
+    "ujian",
+    "cubaan",
+    "penganiayaan"
    ],
    "en": [
     "trial",
-    "temptation"
-   ]
+    "temptation",
+    "persecution"
+   ],
+   "note": {
+    "ms": "Dalam al-Quran bermaksud ujian, cubaan atau penganiayaan — bukan 'fitnah' (tuduhan palsu) dalam bahasa Melayu harian.",
+    "en": "In the Quran this means trial, temptation or persecution — not 'slander' as in everyday Malay."
+   }
   },
   {
    "lemma": "آخِر",
@@ -1472,12 +1494,17 @@
    "category": "hereafter",
    "ms": [
     "akhirat",
+    "hari akhirat",
     "akhir"
    ],
    "en": [
     "hereafter",
     "last"
-   ]
+   ],
+   "note": {
+    "ms": "Korpus QAC mengira 'al-akhirah' (akhirat) di bawah lema ini, bersama makna 'akhir'.",
+    "en": "The QAC corpus counts 'al-akhirah' (the Hereafter) under this lemma, together with the sense 'last'."
+   }
   },
   {
    "lemma": "دُنْيا",
@@ -1594,7 +1621,7 @@
    "category": "hereafter",
    "ms": [
     "hisab",
-    "perhitungan"
+    "pengiraan"
    ],
    "en": [
     "account",
@@ -1689,7 +1716,8 @@
    "root": "شهر",
    "category": "time",
    "ms": [
-    "bulan (tempoh)"
+    "bulan",
+    "tempoh bulan"
    ],
    "en": [
     "month"
@@ -1927,8 +1955,8 @@
    "root": "نخل",
    "category": "creation",
    "ms": [
-    "kurma",
-    "pohon kurma"
+    "pokok kurma",
+    "kurma"
    ],
    "en": [
     "date palm"
@@ -2192,7 +2220,7 @@
   {
    "lemma": "زَوْج",
    "root": "زوج",
-   "category": "people",
+   "category": "family",
    "ms": [
     "pasangan",
     "suami",
@@ -2206,7 +2234,7 @@
   {
    "lemma": "وَلَد",
    "root": "ولد",
-   "category": "people",
+   "category": "family",
    "ms": [
     "anak"
    ],
@@ -2217,7 +2245,7 @@
   {
    "lemma": "ابْن",
    "root": "بني",
-   "category": "people",
+   "category": "family",
    "ms": [
     "anak lelaki",
     "putera"
@@ -2229,7 +2257,7 @@
   {
    "lemma": "أَب",
    "root": "أبو",
-   "category": "people",
+   "category": "family",
    "ms": [
     "bapa",
     "ayah"
@@ -2241,7 +2269,7 @@
   {
    "lemma": "أُمّ",
    "root": "أمم",
-   "category": "people",
+   "category": "family",
    "ms": [
     "ibu"
    ],
@@ -2252,7 +2280,7 @@
   {
    "lemma": "أَخ",
    "root": "أخو",
-   "category": "people",
+   "category": "family",
    "ms": [
     "saudara"
    ],
@@ -2461,8 +2489,7 @@
    "category": "body",
    "ms": [
     "diri",
-    "jiwa",
-    "nafsu"
+    "jiwa"
    ],
    "en": [
     "soul",
@@ -2547,6 +2574,209 @@
    ],
    "en": [
     "sight"
+   ]
+  },
+  {
+   "lemma": "مُحَمَّد",
+   "root": "حمد",
+   "category": "prophets",
+   "ms": [
+    "muhammad"
+   ],
+   "en": [
+    "muhammad"
+   ]
+  },
+  {
+   "lemma": "لُقْمان",
+   "root": null,
+   "category": "figures",
+   "ms": [
+    "luqman",
+    "lukman"
+   ],
+   "en": [
+    "luqman"
+   ]
+  },
+  {
+   "lemma": "يُونُس",
+   "root": null,
+   "category": "prophets",
+   "ms": [
+    "yunus"
+   ],
+   "en": [
+    "jonah",
+    "yunus"
+   ]
+  },
+  {
+   "lemma": "أَيُّوب",
+   "root": null,
+   "category": "prophets",
+   "ms": [
+    "ayub"
+   ],
+   "en": [
+    "job",
+    "ayyub"
+   ]
+  },
+  {
+   "lemma": "زَكَرِيّا",
+   "root": null,
+   "category": "prophets",
+   "ms": [
+    "zakaria"
+   ],
+   "en": [
+    "zechariah",
+    "zakariya"
+   ]
+  },
+  {
+   "lemma": "يَحْيَى",
+   "root": "حيي",
+   "category": "prophets",
+   "ms": [
+    "yahya"
+   ],
+   "en": [
+    "john",
+    "yahya"
+   ]
+  },
+  {
+   "lemma": "رَمَضان",
+   "root": "رمض",
+   "category": "worship",
+   "ms": [
+    "ramadan",
+    "ramadhan"
+   ],
+   "en": [
+    "ramadan"
+   ]
+  },
+  {
+   "lemma": "كَعْبَة",
+   "root": "كعب",
+   "category": "worship",
+   "ms": [
+    "kaabah"
+   ],
+   "en": [
+    "kaaba"
+   ]
+  },
+  {
+   "lemma": "قِبْلَة",
+   "root": "قبل",
+   "category": "worship",
+   "ms": [
+    "kiblat"
+   ],
+   "en": [
+    "qibla",
+    "direction of prayer"
+   ]
+  },
+  {
+   "lemma": "تَوْبَة",
+   "root": "توب",
+   "category": "worship",
+   "ms": [
+    "taubat"
+   ],
+   "en": [
+    "repentance"
+   ]
+  },
+  {
+   "lemma": "مَغْفِرَة",
+   "root": "غفر",
+   "category": "worship",
+   "ms": [
+    "keampunan",
+    "pengampunan"
+   ],
+   "en": [
+    "forgiveness"
+   ]
+  },
+  {
+   "lemma": "صِراط",
+   "root": "صرط",
+   "category": "faith",
+   "ms": [
+    "jalan",
+    "sirat"
+   ],
+   "en": [
+    "path",
+    "way"
+   ]
+  },
+  {
+   "lemma": "جِهاد",
+   "root": "جهد",
+   "category": "society",
+   "ms": [
+    "jihad"
+   ],
+   "en": [
+    "jihad",
+    "striving"
+   ]
+  },
+  {
+   "lemma": "جاهَدَ",
+   "root": "جهد",
+   "category": "society",
+   "ms": [
+    "berjihad",
+    "berjuang"
+   ],
+   "en": [
+    "strive"
+   ]
+  },
+  {
+   "lemma": "هاجَرَ",
+   "root": "هجر",
+   "category": "society",
+   "ms": [
+    "berhijrah",
+    "hijrah"
+   ],
+   "en": [
+    "emigrate",
+    "hijrah"
+   ]
+  },
+  {
+   "lemma": "مَكَّة",
+   "root": null,
+   "category": "society",
+   "ms": [
+    "makkah",
+    "mekah"
+   ],
+   "en": [
+    "makkah",
+    "mecca"
+   ]
+  },
+  {
+   "lemma": "بَكَّة",
+   "root": null,
+   "category": "society",
+   "ms": [
+    "bakkah"
+   ],
+   "en": [
+    "bakkah"
    ]
   }
  ]
