@@ -9,6 +9,7 @@
     "home": "Utama",
     "learn": "Belajar",
     "claims": "Dakwaan",
+    "ask": "Tanya",
     "lab": "Makmal Formula",
     "kursi": "Ayat Kursi",
     "timeline": "Sejarah",
@@ -144,6 +145,42 @@
     "pronouns": "Akhiran ganti nama (cth. يومهم)",
     "compounds": "Kata majmuk إذ (cth. يومئذ)",
     "basmala11": "Basmalah 1:1"
+  },
+  "ask": {
+    "title": "Tanya",
+    "lead": "Taip perkataan harian (cth. sabar, syukur, laut) atau perkataan Arab. Kami kira kemunculannya dalam al-Quran dan tunjukkan setiap satu.",
+    "searchLabel": "Perkataan untuk dikira",
+    "placeholder": "cth. sabar, rahmat, صبر",
+    "searchHelp": "Bahasa Melayu, Inggeris atau Arab (baris tidak perlu). Perkataan Arab dipadankan dengan lema atau akar.",
+    "matches": "{{n}} padanan",
+    "none": "Tiada padanan. Cuba perkataan lain, atau taip perkataan Arab.",
+    "browse": "Atau pilih mengikut tema",
+    "pickHint": "Pilih satu perkataan untuk melihat kiraan dan buktinya.",
+    "root": "Akar",
+    "words": "perkataan",
+    "unit": "Apa yang dikira",
+    "unitLemma": "Perkataan ini sahaja (lema)",
+    "unitRoot": "Seluruh keluarga akar",
+    "caveat": "Ini kiraan, bukan dakwaan. Resipi berbeza memberi nombor berbeza — semuanya ditunjukkan di bawah.",
+    "family": "{{n}} lema berkongsi akar ini:",
+    "share": "Kongsi soalan ini",
+    "cat": {
+      "faith": "Iman",
+      "revelation": "Wahyu",
+      "unseen": "Alam ghaib",
+      "prophets": "Nabi-nabi",
+      "figures": "Tokoh",
+      "worship": "Ibadah",
+      "character": "Akhlak",
+      "hereafter": "Akhirat",
+      "time": "Masa",
+      "creation": "Ciptaan",
+      "animals": "Haiwan",
+      "people": "Manusia",
+      "family": "Keluarga",
+      "society": "Masyarakat",
+      "body": "Tubuh"
+    }
   },
   "reasons": {
     "pos": "jenis kata",
@@ -297,7 +334,7 @@
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 4: Peta Tawafuq",
+    "phase": "Fasa 5: Tanya",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   }
 }

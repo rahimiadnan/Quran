@@ -7,7 +7,7 @@ import { href } from '../lib/router'
 const ENTRIES = [
   { key: 'verify', to: 'claims', ready: true },
   { key: 'map', to: 'tawafuq', ready: true },
-  { key: 'ask', to: '', ready: false },
+  { key: 'ask', to: 'ask', ready: true },
 ] as const
 
 export function Home() {

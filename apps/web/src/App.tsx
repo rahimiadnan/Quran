@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { Layout } from './components/Layout'
 import { useRoute } from './lib/router'
+import { Ask } from './pages/Ask'
 import { ClaimDetail } from './pages/ClaimDetail'
 import { ClaimsWall } from './pages/ClaimsWall'
 import { FormulaLab } from './pages/FormulaLab'
@@ -22,6 +23,8 @@ function Page() {
       return <ClaimsWall />
     case 'claim':
       return <ClaimDetail key={path[1]} id={path[1] ?? ''} />
+    case 'ask':
+      return <Ask />
     case 'lab':
       return <FormulaLab />
     case 'kursi':

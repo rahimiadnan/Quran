@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+### Phase 5 — Tanya / Ask (#6)
+- `data/curated/ask_dictionary.json`: 233 everyday Malay/English keywords → exact QAC lemmas in 15 themes, reviewed by the project owner; usage notes where everyday Malay differs from the Quranic sense (e.g. fitnah). QAC citation forms are kept (e.g. عَقَلُ, أَحْبَبْ); "al-akhirah" is counted under آخِر as QAC lemmatises it.
+- `#/ask`: search in Malay, English or Arabic (marks optional; Arabic matches any corpus lemma by letters or root), theme browser, lemma/whole-root choice, recipe toggles, animated count, surah barcode, root family, evidence list and a validated permalink.
+- The Permalink component is shared by Claim Detail and Ask.
+- Tests: dictionary lemmas and roots against the corpus, search and permalink validation; Playwright "sabar" → 15 → root 103 → no pronouns 68 → permalink.
+
 ### Phase 4 — Tawafuq Map (#5)
 - One closed-book geometry for four alignment types: vertical, facing (1|2), back-to-back on the same leaf (2|3) and a needle through up to 6 pages; shared by the build (`scripts/tawafuq-stats.mjs`) and the browser (`apps/web/src/tawafuq/align.ts`), with matching tests.
 - Build-time statistics for 21 words (`data/curated/tawafuq_words.json`): observed alignment vs. a seeded random-word baseline (200 trials, 95% range) at 2% and 4% tolerance, plus per-page density; cached by input hash (`tawafuq_map.json`).

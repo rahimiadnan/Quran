@@ -78,7 +78,36 @@ test('tawafuq 3D stack lists occurrences and reports where the needle passes', a
   await expect(page.getByTestId('stack-summary')).toHaveCount(0)
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
+test('ask: search a Malay word, count its root family, reproduce it from the permalink', async ({ page }) => {
+  await page.goto('/#/ask')
+  await page.getByTestId('ask-search').fill('sabar')
+  // Exact keyword first: صَبْر (patience), 15 words.
+  await page.getByTestId('ask-hit').first().click()
+  const count = page.getByTestId('ask-count')
+  await expect(count).toHaveAttribute('data-value', '15')
+
+  // Whole root family صبر: 103 words; without attached pronouns: 68.
+  await page.getByRole('button', { name: 'Seluruh keluarga akar' }).click()
+  await expect(count).toHaveAttribute('data-value', '103')
+  await page.locator('label', { hasText: 'يومهم' }).click()
+  await expect(count).toHaveAttribute('data-value', '68')
+
+  const url = await page.getByTestId('permalink').inputValue()
+  expect(url).toContain('u=root')
+  const fresh = await page.context().newPage()
+  await fresh.goto(url)
+  await expect(fresh.getByTestId('ask-count')).toHaveAttribute('data-value', '68')
+})
+
+test('ask: Arabic input matches by letters, and invalid permalink values are ignored', async ({ page }) => {
+  await page.goto('/#/ask')
+  await page.getByTestId('ask-search').fill('صبر')
+  await expect(page.getByTestId('ask-hit').first()).toBeVisible()
+  await page.goto('/#/ask?l=xyz&u=root')
+  await expect(page.getByTestId('ask-count')).toHaveCount(0)
+})
+
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

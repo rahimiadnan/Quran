@@ -1,9 +1,10 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { AnimatedNumber } from '../components/AnimatedNumber'
 import { BalanceScale } from '../components/BalanceScale'
 import { ChanceMeter } from '../components/ChanceMeter'
 import { EvidenceList } from '../components/EvidenceList'
+import { Permalink } from '../components/Permalink'
 import { RecipeControls } from '../components/RecipeControls'
 import { Ribbon112 } from '../components/Ribbon112'
 import { SurahBarcode } from '../components/SurahBarcode'
@@ -63,28 +64,6 @@ function ChecksTable({ checks }: { checks: CheckResult[] }) {
           ))}
         </tbody>
       </table>
-    </div>
-  )
-}
-
-function Permalink({ id, overrides }: { id: string; overrides: RecipeOverrides }) {
-  const { t } = useTranslation()
-  const [copied, setCopied] = useState(false)
-  const q = Object.keys(overrides).length ? { r: encodeOverrides(overrides) } : undefined
-  const url = `${window.location.origin}${window.location.pathname}${href(`claim/${id}`, q)}`
-  return (
-    <div className="flex flex-wrap gap-2">
-      <label className="sr-only" htmlFor="permalink">
-        {t('claim.permalink')}
-      </label>
-      <input id="permalink" data-testid="permalink" readOnly value={url} dir="ltr" className="min-w-0 flex-1 rounded-lg border border-white/15 bg-navy-2 px-2 py-1.5 font-mono text-xs" />
-      <button
-        type="button"
-        onClick={() => void navigator.clipboard?.writeText(url).then(() => setCopied(true))}
-        className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-semibold hover:border-teal"
-      >
-        {copied ? t('claim.copied') : t('claim.copy')}
-      </button>
     </div>
   )
 }
@@ -168,7 +147,7 @@ function Detail({ corpus, claim }: { corpus: Corpus; claim: Claim }) {
               </button>
             </div>
             <div className="mt-3">
-              <Permalink id={claim.id} overrides={overrides} />
+              <Permalink path={`claim/${claim.id}`} query={Object.keys(overrides).length ? { r: encodeOverrides(overrides) } : undefined} />
             </div>
           </Card>
           <Card>

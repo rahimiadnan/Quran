@@ -34,6 +34,7 @@ Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 | `data/curated/golden_age.json` | Golden Age mathematicians as described in the article (not verified; [NEEDS EXTERNAL CHECK]) |
 | `data/curated/tawafuq_teaser.json` | Layout B spreads for passages discussed by TWF (presets in the Tawafuq Map) |
 | `data/curated/tawafuq_words.json` | Words analysed on the Tawafuq Map (exact QAC lemmas), tolerances and baseline settings |
+| `data/curated/ask_dictionary.json` | Everyday Malay/English keywords mapped to exact QAC lemmas for Tanya (Ask), with themes and usage notes; reviewed by the project owner, every lemma checked against the corpus by a test |
 
 ## Evaluated, not used
 | Dataset | Reason |

@@ -9,6 +9,7 @@
     "home": "Home",
     "learn": "Learn",
     "claims": "Claims",
+    "ask": "Ask",
     "lab": "Formula Lab",
     "kursi": "Ayat al-Kursi",
     "timeline": "History",
@@ -144,6 +145,42 @@
     "pronouns": "Pronoun suffixes (e.g. يومهم)",
     "compounds": "إذ compounds (e.g. يومئذ)",
     "basmala11": "Basmala 1:1"
+  },
+  "ask": {
+    "title": "Ask",
+    "lead": "Type an everyday word (e.g. patience, grateful, sea) or an Arabic word. We count it in the Quran and show every occurrence.",
+    "searchLabel": "Word to count",
+    "placeholder": "e.g. patience, mercy, صبر",
+    "searchHelp": "Malay, English or Arabic (vowel marks optional). Arabic is matched against the lemma or the root.",
+    "matches": "{{n}} matches",
+    "none": "No match. Try another word, or type the Arabic word.",
+    "browse": "Or browse by theme",
+    "pickHint": "Pick a word to see its count and the evidence.",
+    "root": "Root",
+    "words": "words",
+    "unit": "What to count",
+    "unitLemma": "This word only (lemma)",
+    "unitRoot": "Whole root family",
+    "caveat": "This is a count, not a claim. Different recipes give different numbers — every word is listed below.",
+    "family": "{{n}} lemmas share this root:",
+    "share": "Share this question",
+    "cat": {
+      "faith": "Faith",
+      "revelation": "Revelation",
+      "unseen": "The unseen",
+      "prophets": "Prophets",
+      "figures": "Figures",
+      "worship": "Worship",
+      "character": "Character",
+      "hereafter": "Hereafter",
+      "time": "Time",
+      "creation": "Creation",
+      "animals": "Animals",
+      "people": "People",
+      "family": "Family",
+      "society": "Society",
+      "body": "Body"
+    }
   },
   "reasons": {
     "pos": "part of speech",
@@ -297,7 +334,7 @@
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 4: Tawafuq Map",
+    "phase": "Phase 5: Ask",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   }
 }
