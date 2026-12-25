@@ -17,17 +17,18 @@ The project is **non-commercial**. Every dataset is recorded here before use. Up
 - Tanzil and Layout B split إل ياسين (37:130) into two words; QAC treats it as one.
 - Word totals therefore depend on the recipe: Tanzil tokens 77,881 (77,433 without unnumbered Basmalas); QAC words 77,429.
 
-## Translations — awaiting approval
-| Language | Candidate | Availability | Terms |
-|---|---|---|---|
-| Malay | Abdullah Muhammad Basmeih (`ms.basmeih`) from Tanzil | Primary source tanzil.net; no complete copy found on GitHub | Tanzil translation terms [NEEDS EXTERNAL CHECK] |
-| Malay | Basmeih via Quran Foundation API (quran.com) | Requires API client credentials | [NEEDS EXTERNAL CHECK] |
-| English | Saheeh International (`english_saheeh`, QuranEnc) | `risan/quran-json` `data/quranenc/` | QuranEnc permits verbatim republishing with credit and version (as stated by `risan/quran-json`) [NEEDS EXTERNAL CHECK] |
-| English | Rowwad Translation Center (`english_rwwad`, QuranEnc) | same | same |
-| English | Pickthall / Yusuf Ali | `risan/quran-json` | Public domain (as stated by `risan/quran-json`) |
+## Translations (approved)
+| Language | Edition | Origin (pinned) | Built file | Terms |
+|---|---|---|---|---|
+| Malay | Abdullah Muhammad Basmeih | tanzil.net, via `fawazahmed0/quran-api` `editions/msa-abdullahmuhamma.json` @ `93e6f64` | `translation_ms.json` | Repository: Unlicense. Translation from Tanzil; Tanzil translation terms apply [NEEDS EXTERNAL CHECK] |
+| English | Saheeh International (Noor International Center), QuranEnc version 1.1.2 | quranenc.com, via `risan/quran-json` `data/quranenc/english_saheeh.json` @ `73a9326` | `translation_en.json` (text and footnotes verbatim) | QuranEnc permits verbatim republishing with credit and version [NEEDS EXTERNAL CHECK] |
+
+Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 
 ## Evaluated, not used
 | Dataset | Reason |
 |---|---|
 | `misraj-ai/quranhub` snapshot dump | Non-Commercial License; the dump is a sample (1,000 rows per large table), so it cannot supply complete translations |
 | QuranEnc Malay | No Malay edition in the QuranEnc catalogue (Indonesian only) |
+| ummahapi.com, mengaji.my API | Web APIs, not pinnable to a commit and not reachable from the build sandbox; could be reconsidered later |
+| Quran Foundation API | Requires API client credentials |

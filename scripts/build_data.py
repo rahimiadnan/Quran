@@ -133,10 +133,30 @@ def build_layout(word_rows):
     return out, line_types
 
 
+def build_translations():
+    ms = json.load(open(os.path.join(RAW, 'translations', 'ms-basmeih.json'), encoding='utf-8'))['quran']
+    en = json.load(open(os.path.join(RAW, 'translations', 'en-saheeh.json'), encoding='utf-8'))
+    catalogue = json.load(open(os.path.join(RAW, 'translations', 'quranenc-catalogue.json'), encoding='utf-8'))['translations']
+    en_meta = next(t for t in catalogue if t['key'] == 'english_saheeh')
+    ms_out = dict(
+        language='ms', edition='ms-basmeih', translator='Abdullah Muhammad Basmeih', source='tanzil.net (via fawazahmed0/quran-api)',
+        columns=['surah', 'ayah', 'text'], rows=[[v['chapter'], v['verse'], v['text']] for v in ms])
+    en_out = dict(
+        language='en', edition='english_saheeh', translator=en_meta['title'], version=en_meta['version'],
+        source='QuranEnc.com (via risan/quran-json)', note='Text and footnotes are verbatim from QuranEnc.',
+        columns=['surah', 'ayah', 'text', 'footnotes'],
+        rows=[[v['chapter'], v['verse'], v['text'], v.get('footnotes') or None]
+              for s in sorted(en, key=int) for v in en[s]])
+    return ms_out, en_out
+
+
 def main():
     surahs, ayahs = build_surahs_and_ayahs()
     words, segments = build_words()
     layout, line_types = build_layout(words)
+    translation_ms, translation_en = build_translations()
+    write_json('translation_ms.json', translation_ms)
+    write_json('translation_en.json', translation_en)
     write_json('surah.json', surahs)
     write_json('ayah.json', dict(columns=['surah', 'ayah', 'basmala_prefix_words', 'text'], rows=ayahs))
     write_json('word.json', dict(columns=['surah', 'ayah', 'word', 'form', 'pos', 'lemma', 'root', 'number', 'gender',

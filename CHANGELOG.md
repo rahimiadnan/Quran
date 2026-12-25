@@ -5,8 +5,8 @@
 - `scripts/fetch_data.py` downloads pinned sources (`data/sources.json`) into `data/raw/` and verifies SHA-256.
 - `scripts/build_data.py` builds deterministic `data/build/` datasets: `surah`, `ayah` (Tanzil Uthmani, verbatim), `word` and `segment` (QAC morphology), `layout_b` (Madani 15-line, x-positions from QCF glyph widths), `manifest`.
 - Built datasets are registered in `data/checksums.json`; `.gitattributes` prevents line-ending conversion.
-- 10 acceptance tests (`npm run test:data`); CI runs them, and a new `Data reproducibility` workflow re-fetches, rebuilds and diffs.
-- Translations (MS/EN): candidates documented in `DATA_SOURCES.md`, awaiting approval.
+- 12 acceptance tests (`npm run test:data`); CI runs them, and a new `Data reproducibility` workflow re-fetches, rebuilds and diffs.
+- Translations: Malay (Abdullah Muhammad Basmeih, via `fawazahmed0/quran-api`) and English (Saheeh International, QuranEnc v1.1.2) in `translation_ms.json` / `translation_en.json`. Malay surah names use the Tanzil transliteration for now.
 
 ### Deployment
 - Cloudflare Pages Git integration deploys `main` to https://quran-pattern-explorer.pages.dev/. Removed the unused token-based deploy job from CI.

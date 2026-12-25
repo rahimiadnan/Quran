@@ -56,6 +56,39 @@
       "used_for": "Glyph advance widths to compute word x-positions (fonts are not redistributed)",
       "license": "QCF fonts belong to King Fahd Quran Complex [NEEDS EXTERNAL CHECK]",
       "sha256": "e1108eeb572f2d570432ab2d1c4bc086457d0ad98c3b697a18c2dd92d16134de"
+    },
+    {
+      "id": "translation-ms-basmeih",
+      "kind": "file",
+      "repo": "fawazahmed0/quran-api",
+      "ref": "93e6f64925ae76273520d636fcaaf061129f2316",
+      "path": "editions/msa-abdullahmuhamma.json",
+      "dest": "translations/ms-basmeih.json",
+      "used_for": "Malay translation: Abdullah Muhammad Basmeih (originally from tanzil.net)",
+      "license": "Repository: Unlicense. Translation text from Tanzil; Tanzil translation terms apply [NEEDS EXTERNAL CHECK]",
+      "sha256": "913104ac93da9d15dcc52f092aa2b39f4aacffefa6d02885ee7dc8b59a3f8e20"
+    },
+    {
+      "id": "translation-en-saheeh",
+      "kind": "file",
+      "repo": "risan/quran-json",
+      "ref": "73a9326e1a6439e533addb042a4238afe68376c6",
+      "path": "data/quranenc/english_saheeh.json",
+      "dest": "translations/en-saheeh.json",
+      "used_for": "English translation: Saheeh International (Noor International Center), via QuranEnc",
+      "license": "QuranEnc.com: republishing permitted verbatim with credit and version [NEEDS EXTERNAL CHECK]",
+      "sha256": "c12b5bed64837cb744e075fdd3b79f885aee1522d92468f36c38ff565bfdc439"
+    },
+    {
+      "id": "quranenc-catalogue",
+      "kind": "file",
+      "repo": "risan/quran-json",
+      "ref": "73a9326e1a6439e533addb042a4238afe68376c6",
+      "path": "data/quranenc/catalogue.json",
+      "dest": "translations/quranenc-catalogue.json",
+      "used_for": "Title and version of QuranEnc translations (required credit)",
+      "license": "QuranEnc.com",
+      "sha256": "3090f1ab9e1765deb8f92aaf2884f1bb123ab528b23c6aa1dfc184a0fdb67c16"
     }
   ]
 }

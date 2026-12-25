@@ -81,6 +81,18 @@ class DataTest(unittest.TestCase):
         for r in self.layout:
             self.assertTrue(0 < r['x'] < 1 and 0 < r['width'] <= 1, r)
 
+    def test_translations_cover_every_ayah(self):
+        keys = [(a['surah'], a['ayah']) for a in self.ayahs]
+        for name in ('translation_ms.json', 'translation_en.json'):
+            rows = table(name)
+            self.assertEqual([(r['surah'], r['ayah']) for r in rows], keys, name)
+            self.assertTrue(all(r['text'].strip() for r in rows), name)
+
+    def test_translation_credits(self):
+        en = load('translation_en.json')
+        self.assertTrue(en['translator'] and en['version'])
+        self.assertEqual(load('translation_ms.json')['translator'], 'Abdullah Muhammad Basmeih')
+
 
 if __name__ == '__main__':
     unittest.main()
