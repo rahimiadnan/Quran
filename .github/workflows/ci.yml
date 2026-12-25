@@ -25,6 +25,11 @@ jobs:
         run: npm test
       - name: Data checksum check
         run: npm run check:data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Data acceptance tests
+        run: npm run test:data
       - name: Build
         run: npm run build
       - name: Install Playwright browser

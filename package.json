@@ -10,6 +10,9 @@
     "test": "npm run test --prefix apps/web && npm run test:scripts",
     "test:scripts": "node --test scripts/*.test.mjs",
     "test:e2e": "npm run test:e2e --prefix apps/web",
+    "test:data": "python -m unittest discover -s scripts/tests",
+    "data:fetch": "python scripts/fetch_data.py",
+    "data:build": "python scripts/build_data.py && node scripts/check-checksums.mjs --record",
     "check:data": "node scripts/check-checksums.mjs"
   },
   "engines": {

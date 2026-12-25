@@ -24,6 +24,13 @@ npm run test:e2e     # Playwright; first run: npx playwright install chromium (i
 
 Set `PW_CHANNEL=msedge` (or `chrome`) to run Playwright with an installed browser.
 
+### Data (Python 3.10+, `gh` CLI authenticated)
+```
+npm run data:fetch   # download pinned sources into data/raw and verify SHA-256
+npm run data:build   # rebuild data/build and re-record checksums (only after an intentional change)
+npm run test:data    # acceptance tests over data/build
+```
+
 ## Deployment
 Live site: https://quran-pattern-explorer.pages.dev/
 

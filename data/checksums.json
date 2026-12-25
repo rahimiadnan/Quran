@@ -1,4 +1,11 @@
 {
-  "$comment": "SHA-256 of every source data file (path relative to repo root). CI fails if any file is missing or changed. Phase 1 registers the Quran text sources here.",
-  "files": {}
+  "$comment": "SHA-256 of every committed built dataset (path relative to repo root). CI fails if any file is missing or changed. Update only via `npm run data:build` after an intentional source change.",
+  "files": {
+    "data/build/ayah.json": "f0297b960e37a4f64b56118c9db88df1b571c2f25af9924dde738dfa85748578",
+    "data/build/layout_b.json": "3af84a2754f1f69f2e4acf18af7e57ec73de30cd1ee9cac4511472900e95e2ad",
+    "data/build/manifest.json": "d09506ba251d2067779a53a21c1497c3f4f65b3130a2d94e0a4eca1da6883162",
+    "data/build/segment.json": "2ebc2e60c4a602ded7e6213e82b05d418882934154c7b8398dd3d3acfd44cbc4",
+    "data/build/surah.json": "9d8ae1f3ffb8a565d5cf009c0dc27b5f52220724e12e20ecc18561115124ac8f",
+    "data/build/word.json": "34a0989ec635ac435830b495792a71a1854b0a7aae3155a5beb76aaaf90e0045"
+  }
 }

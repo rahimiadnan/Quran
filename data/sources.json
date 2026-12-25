@@ -1,0 +1,61 @@
+{
+  "$comment": "Pinned upstream sources. fetch_data.py downloads them into data/raw (git-ignored) and verifies sha256. For kind=dir, sha256 covers the sorted 'name sha256' list of all files.",
+  "sources": [
+    {
+      "id": "tanzil-uthmani",
+      "kind": "file",
+      "repo": "risan/quran-json",
+      "ref": "73a9326e1a6439e533addb042a4238afe68376c6",
+      "path": "data/tanzil/uthmani.json",
+      "dest": "tanzil/uthmani.json",
+      "used_for": "Ayah text (verbatim)",
+      "license": "Tanzil Quran Text, Copyright (C) 2007-2021 Tanzil Project, CC BY 3.0; verbatim copies only, changing it is not allowed (https://tanzil.net/docs/text_license)",
+      "sha256": "adaebb377c60eba1bab6ef652959c7a0b4ccb4d0ca42145945c14ecdbeb4b761"
+    },
+    {
+      "id": "tanzil-chapters",
+      "kind": "file",
+      "repo": "risan/quran-json",
+      "ref": "73a9326e1a6439e533addb042a4238afe68376c6",
+      "path": "data/tanzil/chapters.json",
+      "dest": "tanzil/chapters.json",
+      "used_for": "Surah names (Arabic, transliteration, English), type, verse counts",
+      "license": "Tanzil metadata (quran-data.xml), Tanzil Project, CC BY 3.0",
+      "sha256": "5b18adae945fcb6f9fbb865dd7dc596f89a63607a4e6617ca9e37f7f10d3386b"
+    },
+    {
+      "id": "qac-morphology",
+      "kind": "file",
+      "repo": "mustafa0x/quran-morphology",
+      "ref": "8f38b39016824284f9ed16ae15069ff9102c4acf",
+      "path": "quran-morphology.txt",
+      "dest": "morphology/quran-morphology.txt",
+      "used_for": "Word segments: form, POS, lemma, root, features",
+      "license": "Quranic Arabic Corpus v0.4 (corpus.quran.com), GNU GPL [NEEDS EXTERNAL CHECK]; fork has no licence file",
+      "sha256": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+    },
+    {
+      "id": "qcom-layout-sql",
+      "kind": "file",
+      "repo": "quran/quran.com-images",
+      "ref": "dbda5689691defc7e3b28314cc2d035ff027795c",
+      "path": "sql/02-database.sql",
+      "dest": "layout/02-database.sql",
+      "used_for": "Layout B: Madani 15-line, 604-page glyph order per line and glyph-to-word mapping",
+      "license": "quran.com-images code GPL; data terms [NEEDS EXTERNAL CHECK]",
+      "sha256": "a3e20b59c3503b408aa19bbada3d1a95e25bd5da00751c5f8a78b7dd4fc824d1"
+    },
+    {
+      "id": "qcf-fonts",
+      "kind": "dir",
+      "repo": "quran/quran.com-images",
+      "ref": "dbda5689691defc7e3b28314cc2d035ff027795c",
+      "path": "res/fonts",
+      "suffix": ".ttf",
+      "dest": "layout/fonts",
+      "used_for": "Glyph advance widths to compute word x-positions (fonts are not redistributed)",
+      "license": "QCF fonts belong to King Fahd Quran Complex [NEEDS EXTERNAL CHECK]",
+      "sha256": "e1108eeb572f2d570432ab2d1c4bc086457d0ad98c3b697a18c2dd92d16134de"
+    }
+  ]
+}

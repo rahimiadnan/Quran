@@ -1,0 +1,4 @@
+# Built datasets are checksummed byte-for-byte; never convert line endings.
+data/build/** -text
+data/sources.json text eol=lf
+data/checksums.json text eol=lf

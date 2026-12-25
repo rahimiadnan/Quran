@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -27,6 +27,19 @@ export function verifyChecksums(manifestPath, root = ROOT) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const manifestPath = resolve(ROOT, 'data/checksums.json')
+  if (process.argv.includes('--record')) {
+    // Only for intentional rebuilds of data/build: re-registers every built JSON file.
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
+    manifest.files = Object.fromEntries(
+      readdirSync(resolve(ROOT, 'data/build'))
+        .filter((f) => f.endsWith('.json'))
+        .sort()
+        .map((f) => [`data/build/${f}`, sha256(resolve(ROOT, 'data/build', f))]),
+    )
+    writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n')
+    console.log(`Recorded ${Object.keys(manifest.files).length} file(s).`)
+    process.exit(0)
+  }
   const problems = verifyChecksums(manifestPath)
   const count = Object.keys(JSON.parse(readFileSync(manifestPath, 'utf8')).files ?? {}).length
   if (problems.length) {
