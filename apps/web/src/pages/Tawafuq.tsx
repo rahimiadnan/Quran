@@ -105,17 +105,20 @@ function StatsTable({ data }: { data: Teaser }) {
         <table className="w-full text-sm" data-testid="tawafuq-stats">
           <thead className="text-xs text-muted">
             <tr>
-              <th className="py-1 text-start font-normal" />
-              <th className="py-1 text-start font-normal">±</th>
-              <th className="py-1 text-start font-normal">{t('tawafuq.observed')}</th>
-              <th className="py-1 text-start font-normal">{t('tawafuq.random')}</th>
+              <th scope="col" className="py-1 text-start font-normal">{t('tawafuq.kind')}</th>
+              <th scope="col" className="py-1 text-start font-normal">
+                <span aria-hidden="true">±</span>
+                <span className="sr-only">{t('tawafuq.tol')}</span>
+              </th>
+              <th scope="col" className="py-1 text-start font-normal">{t('tawafuq.observed')}</th>
+              <th scope="col" className="py-1 text-start font-normal">{t('tawafuq.random')}</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-white/5">
             {data.stats.flatMap((s) =>
               (['vertical', 'facing'] as const).map((k) => (
                 <tr key={`${k}-${s.tol}`}>
-                  <td className="py-1.5 pe-2">{t(`tawafuq.${k}`)}</td>
+                  <th scope="row" className="py-1.5 pe-2 text-start font-normal">{t(`tawafuq.${k}`)}</th>
                   <td className="py-1.5 pe-2 font-mono" dir="ltr">
                     {p(s.tol)}
                   </td>

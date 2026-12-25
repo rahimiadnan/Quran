@@ -258,6 +258,8 @@
     "statsLead": "Bagi {{n}} kemunculan \"Allah\" dalam Layout B, kami membandingkan kadar penjajaran dengan perkataan rawak pada halaman yang sama ({{trials}} percubaan).",
     "vertical": "Menegak (halaman sama)",
     "facing": "Bertentangan (halaman berhadapan)",
+    "kind": "Jenis penjajaran",
+    "tol": "Toleransi",
     "observed": "Diperhati",
     "random": "Rawak (purata, julat 95%)",
     "verdict": "Dalam Layout B, penjajaran \"Allah\" berada dalam julat kebetulan. Dakwaan Hussain merujuk mushaf Hayrat, yang belum diuji (Fasa 4).",

@@ -34,7 +34,9 @@ function ChecksTable({ checks }: { checks: CheckResult[] }) {
             <th className="py-1 text-start font-normal">{t('claim.checks')}</th>
             <th className="py-1 text-start font-normal">{t('claim.value')}</th>
             <th className="py-1 text-start font-normal">{t('claim.expected')}</th>
-            <th className="py-1 font-normal" />
+            <th className="py-1 font-normal">
+              <span className="sr-only">{t('claim.verdict')}</span>
+            </th>
           </tr>
         </thead>
         <tbody className="divide-y divide-white/5">

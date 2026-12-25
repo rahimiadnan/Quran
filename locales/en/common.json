@@ -258,6 +258,8 @@
     "statsLead": "For the {{n}} occurrences of \"Allah\" in Layout B, we compare the alignment rate with random words on the same pages ({{trials}} trials).",
     "vertical": "Vertical (same page)",
     "facing": "Facing (opposite pages)",
+    "kind": "Alignment type",
+    "tol": "Tolerance",
     "observed": "Observed",
     "random": "Random (mean, 95% range)",
     "verdict": "In Layout B, the alignment of \"Allah\" is within the range of chance. Hussain's claim refers to the Hayrat mushaf, which is not yet tested (Phase 4).",
