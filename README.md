@@ -25,6 +25,13 @@ npm run test:e2e     # Playwright; first run: npx playwright install chromium (i
 Set `PW_CHANNEL=msedge` (or `chrome`) to run Playwright with an installed browser.
 
 ## Deployment
-CI deploys `apps/web/dist` to Cloudflare Pages on pushes to `main` only when the repository variable `CLOUDFLARE_PAGES_ENABLED` is `true`. Required secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`. Optional variable: `CLOUDFLARE_PAGES_PROJECT` (default `quran-pattern-explorer`).
+Live site: https://quran-pattern-explorer.pages.dev/
+
+Cloudflare Pages is connected to this GitHub repository and deploys every push to `main` automatically (no API token in GitHub). Build settings in Cloudflare:
+
+- Build command: `npm ci --prefix apps/web && npm run build`
+- Output directory: `apps/web/dist`
+
+GitHub Actions (`.github/workflows/ci.yml`) only runs lint, tests, the data check and the build.
 
 Non-commercial project.

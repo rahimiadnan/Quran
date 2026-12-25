@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+### Deployment
+- Cloudflare Pages Git integration deploys `main` to https://quran-pattern-explorer.pages.dev/. Removed the unused token-based deploy job from CI.
+
 ### Phase 0 — Scaffold (#1)
 - `apps/web`: React + Vite + TypeScript + Tailwind v4 (design tokens in `src/index.css` `@theme`).
 - i18next with Bahasa Melayu default, English and Arabic; Arabic sets `dir="rtl"`; choice persists in `localStorage`. Strings live in `locales/{ms,en,ar}/common.json`.
