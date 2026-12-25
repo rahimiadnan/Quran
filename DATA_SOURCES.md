@@ -25,6 +25,12 @@ The project is **non-commercial**. Every dataset is recorded here before use. Up
 
 Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 
+## Project-authored data
+| File | Contents |
+|---|---|
+| `data/claims.json` | Claims quoted from the article (ART), Al-Faqih 2024 (MATH) and Hussain 2023 (TWF), with recipes, variants and reasons |
+| `data/control_pairs.json` | 24 opposite/complementary word pairs chosen by this project as a Chance Meter control set |
+
 ## Evaluated, not used
 | Dataset | Reason |
 |---|---|

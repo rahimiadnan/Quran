@@ -1,0 +1,29 @@
+{
+  "$comment": "Control set for the Chance Meter on word-pair balance claims: common opposite/complementary pairs chosen by this project (not taken from the article). Lemma spellings are exact QAC lemmas. Counts use the same recipe as the claim being tested.",
+  "pairs": [
+    { "a": "لَيْل", "b": "نَهار", "label": { "ms": "malam / siang", "en": "night / day" } },
+    { "a": "شَمْس", "b": "قَمَر", "label": { "ms": "matahari / bulan", "en": "sun / moon" } },
+    { "a": "سَماء", "b": "أَرْض", "label": { "ms": "langit / bumi", "en": "heaven / earth" } },
+    { "a": "جَنَّة", "b": "نار", "label": { "ms": "syurga / neraka", "en": "garden / fire" } },
+    { "a": "نُور", "b": "ظُلُمَة", "label": { "ms": "cahaya / kegelapan", "en": "light / darkness" } },
+    { "a": "حَقّ", "b": "باطِل", "label": { "ms": "benar / batil", "en": "truth / falsehood" } },
+    { "a": "خَيْر", "b": "شَرّ", "label": { "ms": "baik / buruk", "en": "good / evil" } },
+    { "a": "بَرّ", "b": "بَحْر", "label": { "ms": "darat / laut", "en": "land / sea" } },
+    { "a": "ذَكَر", "b": "أُنثَى", "label": { "ms": "lelaki / perempuan", "en": "male / female" } },
+    { "a": "إِيمان", "b": "كُفْر", "label": { "ms": "iman / kufur", "en": "faith / disbelief" } },
+    { "a": "مُؤْمِن", "b": "كافِر", "label": { "ms": "mukmin / kafir", "en": "believer / disbeliever" } },
+    { "a": "هُدًى", "b": "ضَلال", "label": { "ms": "petunjuk / sesat", "en": "guidance / error" } },
+    { "a": "رَحْمَة", "b": "عَذاب", "label": { "ms": "rahmat / azab", "en": "mercy / punishment" } },
+    { "a": "عُسْر", "b": "يُسْر", "label": { "ms": "susah / senang", "en": "hardship / ease" } },
+    { "a": "مَشْرِق", "b": "مَغْرِب", "label": { "ms": "timur / barat", "en": "east / west" } },
+    { "a": "حَسَنَة", "b": "سَيِّئَة", "label": { "ms": "kebaikan / keburukan", "en": "good deed / bad deed" } },
+    { "a": "غَنِيّ", "b": "فَقِير", "label": { "ms": "kaya / fakir", "en": "rich / poor" } },
+    { "a": "صابِر", "b": "شاكِر", "label": { "ms": "sabar / syukur", "en": "patient / grateful" } },
+    { "a": "ظاهِر", "b": "باطِن", "label": { "ms": "zahir / batin", "en": "outward / inward" } },
+    { "a": "صَيْف", "b": "شِتاء", "label": { "ms": "musim panas / musim sejuk", "en": "summer / winter" } },
+    { "a": "سَلام", "b": "حَرْب", "label": { "ms": "damai / perang", "en": "peace / war" } },
+    { "a": "نَفْع", "b": "ضُرّ", "label": { "ms": "manfaat / mudarat", "en": "benefit / harm" } },
+    { "a": "قَلِيل", "b": "كَثِير", "label": { "ms": "sedikit / banyak", "en": "few / many" } },
+    { "a": "عَدُوّ", "b": "وَلِيّ", "label": { "ms": "musuh / wali", "en": "enemy / ally" } }
+  ]
+}

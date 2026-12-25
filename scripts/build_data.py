@@ -76,8 +76,9 @@ def build_words():
             number = 'S'  # QAC marks only dual/plural explicitly on many nouns; unmarked nouns are singular.
         prefix_tags = [seg[2].split('|')[0] for seg in segs[:stem_i]]
         suffixes = [seg[0] for seg in segs[stem_i + 1:]]
+        suffix_tags = [seg[2].split('|')[0] for seg in segs[stem_i + 1:]]
         word_rows.append([s, a, w, ''.join(seg[0] for seg in segs), pos, lemma, root, number, gender,
-                          prefix_tags, form, suffixes])
+                          prefix_tags, form, suffixes, suffix_tags])
         for seg in segs:
             seg_rows.append([i, seg[0], seg[1], seg[2]])
     return word_rows, seg_rows
@@ -160,7 +161,7 @@ def main():
     write_json('surah.json', surahs)
     write_json('ayah.json', dict(columns=['surah', 'ayah', 'basmala_prefix_words', 'text'], rows=ayahs))
     write_json('word.json', dict(columns=['surah', 'ayah', 'word', 'form', 'pos', 'lemma', 'root', 'number', 'gender',
-                                          'prefix_tags', 'stem', 'suffixes'], rows=words))
+                                          'prefix_tags', 'stem', 'suffixes', 'suffix_tags'], rows=words))
     write_json('segment.json', dict(columns=['word_index', 'form', 'pos', 'tags'], rows=segments))
     write_json('layout_b.json', dict(
         layout='B', description='Madani 15-line, 604 pages (quran.com-images). Page numbers may differ from the Hayrat mushaf.',

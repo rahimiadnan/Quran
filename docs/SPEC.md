@@ -47,21 +47,24 @@ Build pipeline: Python scripts → static JSON/SQLite in `data/build/` → loade
 Integrity: store a SHA-256 checksum for every source file. CI fails if any text file changes. The Quran text is never edited or normalised in storage; any normalisation happens only at query time and is declared in the recipe.
 
 ## 5. Recipe engine ("Resipi Kiraan")
+Implemented in `apps/web/src/engine/` (`Recipe` in `types.ts`):
 ```jsonc
 {
-  "unit": "surface | lemma | root",
+  "unit": "lemma | root | stem | surface", // lemma matches exactly (vowels distinguish lemmas); stem/surface ignore marks
   "target": "يَوْم",
-  "number": ["singular"],          // singular | dual | plural
-  "allow_prefixes": ["DET","wa","fa","bi","li","ka"],
-  "allow_suffix": false,           // attached pronouns and -idhin
-  "include_compounds": false,      // e.g. يومئذ
-  "include_basmala_1_1": true,
-  "letter_order": "hijaai | abjad",
-  "range_inclusive": true,
-  "scope": { "surahs": "1-114" }
+  "pos": "any",                    // or e.g. ["N"]
+  "number": ["S"],                 // "any" | S | D | P (unmarked nouns are singular)
+  "gender": "any",                 // or ["F"], e.g. الآخرة = lemma آخِر, feminine
+  "allowPrefixes": "any",          // or allowed QAC prefix tags: [] none, ["DET"] article only
+  "allowSuffixPronouns": false,    // attached pronouns (QAC PRON)
+  "includeCompounds": false,       // e.g. يومئذ (QAC suffix T)
+  "includeBasmala11": true,
+  "surahs": [1, 114]
 }
 ```
-Output: `count`, `occurrences[] {surah, ayah, word, form, reason_included}`, `excluded[] {…, reason_excluded}`.
+Output: `count` and `occurrences[] {ref, form, included, reasons[]}`; every excluded candidate carries reason codes (`number`, `prefix`, `suffix_pronoun`, `compound`, `basmala_1_1`, …).
+
+Claims (`data/claims.json`) combine typed checks (count, corpus totals, global verse, prime, divisibility, safe arithmetic, range, Basmala occurrences, Surah symmetry, letter position, per-surah letters, G and ℏ formulas recomputed from data, matching significant figures) with optional recipe **variants**.
 
 Spike evidence for the yawm claim: recipes give **233 – 445**. The recipe "singular, any prefix, no attached suffix" gives exactly **365**.
 
@@ -73,6 +76,9 @@ Spike evidence for the yawm claim: recipes give **233 – 445**. The recipe "sin
 | Tidak dapat disahkan | Not reproduced | ❌ |
 | Sumber bercanggah | Source conflict | 📄 |
 | Perlu semakan luar | Needs external check | 🔍 |
+| Akan diuji dalam Fasa 4 | Pending (Phase 4) | ⏳ |
+
+Verdict rules: all checks pass and no variant differs → Disahkan; checks pass but a variant gives a different result, or only a variant passes → Bergantung pada kaedah kiraan; nothing passes → Tidak dapat disahkan. Source conflicts, outside facts and pending items are declared with a written reason. "Ketepatan dilebih-lebihkan" is added automatically when matching significant figures fall short of the claimed digits.
 
 Flags: Ketepatan dilebih-lebihkan (Overstated precision) · Kesilapan label (Labelling error) · Kesilapan taip data (Data typo) · Pilihan bebas (Free parameter).
 

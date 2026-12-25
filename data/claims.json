@@ -1,0 +1,579 @@
+{
+  "$comment": "Claim registry. `quote` is copied exactly from the source. Each check's `expected` is the value the source claims; the engine computes the actual value from data/build. Verdicts are computed unless `declared` (with a reason). Sources: ART = article supplied by the project owner; MATH = Al-Faqih (2024) JQSR 5(1); TWF = Hussain (2023) Al-Afkar 6(4).",
+  "claims": [
+    {
+      "id": "art-114-chapters",
+      "source": "ART",
+      "category": "number19",
+      "quote": "First, the number of Quranic verses in the Quran is 114 = 19 x 6.",
+      "title": { "ms": "114 = 19 × 6", "en": "114 = 19 × 6" },
+      "checks": [
+        { "type": "corpus_total", "what": "surahs", "expected": 114 },
+        { "type": "divisible", "value": 114, "by": 19 }
+      ],
+      "flags": [
+        { "flag": "label_error", "reason": { "ms": "114 ialah bilangan surah, bukan bilangan ayat (6,236).", "en": "114 is the number of chapters, not verses (6,236)." } }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-6346-verses",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The number of verses in the Quran is 6,346 = 19 x 334.",
+      "title": { "ms": "6,346 ayat = 19 × 334", "en": "6,346 verses = 19 × 334" },
+      "checks": [
+        { "type": "corpus_total", "what": "ayahs", "expected": 6346 },
+        { "type": "divisible", "value": 6346, "by": 19 }
+      ],
+      "declared": {
+        "verdict": "source_conflict",
+        "reason": { "ms": "MATH (ms. 82) dan data Tanzil: 6,236 ayat. Cara 6,346 diperoleh tidak dinyatakan dalam sumber.", "en": "MATH (p. 82) and the Tanzil data: 6,236 verses. How 6,346 was derived is not stated in source." }
+      },
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-allah-2698",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The number of times the word Allah is mentioned in the Quran is 2,698 = 19 x 142.",
+      "title": { "ms": "\"Allah\" 2,698 kali", "en": "\"Allah\" 2,698 times" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "اللَّه", "includeBasmala11": false }, "expected": 2698 },
+        { "type": "divisible", "value": 2698, "by": 19 }
+      ],
+      "variants": [
+        { "label": { "ms": "Termasuk Basmalah 1:1", "en": "Including Basmala 1:1" }, "override": { "recipe": { "includeBasmala11": true } } }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-basmala-19-letters",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The Basmala (bismi ʾllāhi ʾr-raḥmāni ʾr-raḥīmi), the Quranic opening formula, which, with one exception, is at the beginning of every Surah of the Quran, consists of exactly 19 letters.",
+      "title": { "ms": "Basmalah 19 huruf", "en": "Basmala has 19 letters" },
+      "checks": [{ "type": "ayah_stats", "surah": 1, "ayah": 1, "expected": { "words": 4, "letters": 19 } }],
+      "note": { "ms": "Huruf dikira mengikut rangka tulisan (tanpa baris; alif wasla dikira sebagai alif).", "en": "Letters counted as written skeleton (no diacritics; alif wasla counted as alif)." },
+      "chance": { "type": "none", "reason": { "ms": "Ini fakta kiraan, bukan ujian kebolehbahagian.", "en": "This is a count, not a divisibility test." } }
+    },
+    {
+      "id": "art-ism-19",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The first word of the Basmala, Ism (name), without contraction, occurs 19 times in the Quran (19x1). [Also, no plural forms, or those with pronoun endings]",
+      "title": { "ms": "\"Ism\" 19 kali", "en": "\"Ism\" 19 times" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "stem", "target": "اسم", "allowSuffixPronouns": false }, "expected": 19 }
+      ],
+      "variants": [
+        { "label": { "ms": "Lema اسم, tunggal, semua bentuk", "en": "Lemma اسم, singular, all forms" }, "override": { "recipe": { "unit": "lemma", "target": "اسْم", "number": ["S"], "allowSuffixPronouns": true } } },
+        { "label": { "ms": "Lema اسم, semua bentuk", "en": "Lemma اسم, all forms" }, "override": { "recipe": { "unit": "lemma", "target": "اسْم", "allowSuffixPronouns": true } } }
+      ],
+      "note": { "ms": "\"Tanpa singkatan\" ditafsir sebagai اسم yang ditulis dengan alif (bukan بسم) dan tanpa akhiran ganti nama.", "en": "\"Without contraction\" is read as اسم written with its alif (not بسم) and without pronoun suffixes." },
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-rahman-57",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The third word of the Basmala, Rahman (Gracious), occurs 57 times (19x3).",
+      "title": { "ms": "\"Rahman\" 57 kali", "en": "\"Rahman\" 57 times" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "رَحْمٰن" }, "expected": 57 },
+        { "type": "divisible", "value": 57, "by": 19 }
+      ],
+      "variants": [
+        { "label": { "ms": "Tanpa Basmalah 1:1 (seperti kiraan \"Allah\" 2,698)", "en": "Without Basmala 1:1 (as in the \"Allah\" 2,698 count)" }, "override": { "recipe": { "includeBasmala11": false } } }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-rahim-114",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The fourth word of the Basmala, Rahim (Merciful), occurs 114 times (19x6).",
+      "title": { "ms": "\"Rahim\" 114 kali", "en": "\"Rahim\" 114 times" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "رَحِيم", "number": ["S"], "includeBasmala11": false }, "expected": 114 },
+        { "type": "divisible", "value": 114, "by": 19 }
+      ],
+      "variants": [
+        { "label": { "ms": "Termasuk Basmalah 1:1 (seperti kiraan \"Rahman\" 57)", "en": "Including Basmala 1:1 (as in the \"Rahman\" 57 count)" }, "override": { "recipe": { "includeBasmala11": true } } },
+        { "label": { "ms": "Semua bentuk termasuk jamak dan 1:1", "en": "All forms including plural and 1:1" }, "override": { "recipe": { "includeBasmala11": true, "number": "any" } } }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-basmala-factors",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The multiplication factors of the words of the Basmala (1+142+3+6) give 152 (19x8).",
+      "title": { "ms": "1 + 142 + 3 + 6 = 152", "en": "1 + 142 + 3 + 6 = 152" },
+      "checks": [
+        { "type": "expr", "expr": "1+142+3+6", "expected": 152 },
+        { "type": "divisible", "value": 152, "by": 19 }
+      ],
+      "note": { "ms": "Aritmetik betul. Tetapi faktor-faktornya datang daripada resipi berbeza: \"Allah\" dan \"Rahim\" mengecualikan Basmalah 1:1, \"Rahman\" memasukkannya. Dengan satu resipi yang konsisten, Rahman = 56 (tidak boleh dibahagi 19) atau Allah = 2,699 dan Rahim = 115.", "en": "Arithmetic is correct. But the factors come from different recipes: \"Allah\" and \"Rahim\" exclude Basmala 1:1, \"Rahman\" includes it. With one consistent recipe, Rahman = 56 (not divisible by 19) or Allah = 2,699 and Rahim = 115." },
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-basmala-114",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The Basmala appears 114 times (despite its absence in chapter 9, it appears twice in chapter 27); 114 is 19x6.",
+      "title": { "ms": "Basmalah muncul 114 kali", "en": "Basmala appears 114 times" },
+      "checks": [
+        { "type": "basmala_occurrences", "expected": 114 },
+        { "type": "divisible", "value": 114, "by": 19 }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-9-to-27",
+      "source": "ART",
+      "category": "number19",
+      "quote": "From the missing Basmala in chapter 9 to the additional Basmala in chapter 27, there are exactly 19 chapters.",
+      "title": { "ms": "Surah 9 hingga 27 = 19 surah", "en": "Chapters 9 to 27 = 19 chapters" },
+      "checks": [{ "type": "range_count", "from": 9, "to": 27, "inclusive": true, "expected": 19 }],
+      "variants": [
+        { "label": { "ms": "Beza (27 − 9)", "en": "Difference (27 − 9)" }, "override": { "params": { "inclusive": false } } }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Bergantung pada cara julat dikira (inklusif atau beza).", "en": "Depends on how the range is counted (inclusive or difference)." } }
+    },
+    {
+      "id": "art-27-30-57",
+      "source": "ART",
+      "category": "number19",
+      "quote": "The occurrence of the additional Basmala is in Quranic verse 27:30. Adding this chapter number and the verse number gives 57 (19x3).",
+      "title": { "ms": "27 + 30 = 57", "en": "27 + 30 = 57" },
+      "checks": [
+        { "type": "basmala_occurrences", "expected": 114 },
+        { "type": "expr", "expr": "27+30", "expected": 57 },
+        { "type": "divisible", "value": 57, "by": 19 }
+      ],
+      "chance": { "type": "divisible", "by": 19 }
+    },
+    {
+      "id": "art-1974",
+      "source": "ART",
+      "category": "history",
+      "quote": "Another miracle is that the number of Surah Al-Muddaththir is 74, and that the miracle of the number 19 was discovered in 1974.",
+      "title": { "ms": "Ditemui pada 1974", "en": "Discovered in 1974" },
+      "checks": [],
+      "declared": {
+        "verdict": "source_conflict",
+        "reason": { "ms": "MATH (ms. 81) memetik karya Rashad Khalifa bertarikh 1973 dan 1981. Tahun 1974 tidak dinyatakan dalam sumber lain yang diberi.", "en": "MATH (p. 81) cites Rashad Khalifa's work dated 1973 and 1981. The year 1974 is not stated in the other supplied sources." }
+      },
+      "chance": { "type": "none", "reason": { "ms": "Dakwaan sejarah, bukan kiraan.", "en": "A historical claim, not a count." } }
+    },
+    {
+      "id": "art-yawm-365",
+      "source": "ART",
+      "category": "word_count",
+      "quote": "The word \"Yawn\" (day), in the singular, is mentioned 365 times in the Quran, just as the number of days there are in a year.",
+      "title": { "ms": "\"Yawm\" (hari) 365 kali", "en": "\"Yawm\" (day) 365 times" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "يَوْم", "number": ["S"], "allowSuffixPronouns": false, "includeCompounds": false }, "expected": 365 }
+      ],
+      "variants": [
+        { "label": { "ms": "Semua bentuk tunggal (termasuk يومئذ dan akhiran)", "en": "All singular forms (including يومئذ and suffixes)" }, "override": { "recipe": { "allowSuffixPronouns": true, "includeCompounds": true } } },
+        { "label": { "ms": "Kecualikan يومئذ sahaja", "en": "Exclude يومئذ only" }, "override": { "recipe": { "allowSuffixPronouns": true } } },
+        { "label": { "ms": "Bentuk asas sahaja (tanpa awalan/akhiran)", "en": "Bare form only (no prefix/suffix)" }, "override": { "recipe": { "allowPrefixes": [] } } }
+      ],
+      "chance": { "type": "recipe_spread" }
+    },
+    {
+      "id": "art-shahr-12",
+      "source": "ART",
+      "category": "word_count",
+      "quote": "The Word \"Shahr\" (month) is mentioned 12 times in the Quran, just as the number of months there are in a year.",
+      "title": { "ms": "\"Shahr\" (bulan) 12 kali", "en": "\"Shahr\" (month) 12 times" },
+      "checks": [{ "type": "count", "recipe": { "unit": "lemma", "target": "شَهْر", "number": ["S"] }, "expected": 12 }],
+      "variants": [
+        { "label": { "ms": "Semua bentuk (termasuk dual dan jamak)", "en": "All forms (including dual and plural)" }, "override": { "recipe": { "number": "any" } } }
+      ],
+      "chance": { "type": "recipe_spread" }
+    },
+    {
+      "id": "art-ayyam-30",
+      "source": "ART",
+      "category": "word_count",
+      "quote": "The word \"Ayyam\" (days), in the plural, is mentioned 30 times in the Quran, just as the number of days there are in a month.",
+      "title": { "ms": "\"Ayyam\" (hari-hari) 30 kali", "en": "\"Ayyam\" (days) 30 times" },
+      "checks": [{ "type": "count", "recipe": { "unit": "lemma", "target": "يَوْم", "number": ["P"] }, "expected": 30 }],
+      "variants": [
+        { "label": { "ms": "Jamak dan dual", "en": "Plural and dual" }, "override": { "recipe": { "number": ["D", "P"] } } }
+      ],
+      "chance": { "type": "recipe_spread" }
+    },
+    {
+      "id": "art-pair-life-death",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"Al Hayat\" (life) and \"Al Mawt\" (death) are both mentioned 145 times.",
+      "title": { "ms": "Hidup / mati: 145 / 145", "en": "Life / death: 145 / 145" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "حَياة" }, "expected": 145 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "مَوْت" }, "expected": 145 }
+      ],
+      "variants": [
+        { "label": { "ms": "Mengikut akar (حيي / موت)", "en": "By root (حيي / موت)" }, "override": { "recipes": [{ "unit": "root", "target": "حيي" }, { "unit": "root", "target": "موت" }] } },
+        { "label": { "ms": "Lema, tanpa akhiran ganti nama", "en": "Lemma, no pronoun suffix" }, "override": { "recipe": { "allowSuffixPronouns": false } } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-dunya-akhira",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"Al-Dunya\" (mundane life) and \"al Akhira\" (the afterlife): both 115 times.",
+      "title": { "ms": "Dunia / akhirat: 115 / 115", "en": "This world / hereafter: 115 / 115" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "دُنْيا" }, "expected": 115 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "آخِر", "gender": ["F"] }, "expected": 115 }
+      ],
+      "variants": [
+        { "label": { "ms": "آخر semua jantina (termasuk \"yang akhir\")", "en": "آخر any gender (including \"the last\")" }, "override": { "recipes": [null, { "gender": "any" }] } }
+      ],
+      "note": { "ms": "QAC tiada lema berasingan untuk الآخرة; ia dikira sebagai lema آخِر berjantina feminin.", "en": "QAC has no separate lemma for الآخرة; it is counted as lemma آخِر with feminine gender." },
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-angels-devils",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"Malaika\" (angels) and \"Shayatin\" (demons): both mentioned 88 times.",
+      "title": { "ms": "Malaikat / syaitan: 88 / 88", "en": "Angels / devils: 88 / 88" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "مَلَك" }, "expected": 88 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "شَيْطان" }, "expected": 88 }
+      ],
+      "variants": [
+        { "label": { "ms": "Jamak sahaja (ملائكة / شياطين)", "en": "Plural only (ملائكة / شياطين)" }, "override": { "recipe": { "number": ["P"] } } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-man-woman",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"Ar Rajul (man) and \"Al Mar'a (woman): are both mentioned 24 times.",
+      "title": { "ms": "Lelaki / perempuan: 24 / 24", "en": "Man / woman: 24 / 24" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "رَجُل", "number": ["S"] }, "expected": 24 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "امْرَأَت", "number": ["S"] }, "expected": 24 }
+      ],
+      "variants": [
+        { "label": { "ms": "Semua bentuk (termasuk dual)", "en": "All forms (including dual)" }, "override": { "recipe": { "number": "any" } } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-wish-fear",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"Ar Raghba (wish) and \"al Khauf (fear): are both mentioned 8 times.",
+      "title": { "ms": "Harapan / takut: 8 / 8", "en": "Wish / fear: 8 / 8" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "رَغَب" }, "expected": 8 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "خَوْف" }, "expected": 8 }
+      ],
+      "variants": [
+        { "label": { "ms": "Mengikut akar (رغب / خوف)", "en": "By root (رغب / خوف)" }, "override": { "recipes": [{ "unit": "root", "target": "رغب" }, { "unit": "root", "target": "خوف" }] } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-good-bad-deeds",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "As Salihat (good deeds) and \"As Sayyi'at\" (wrongdoings), both mentioned 167 times.",
+      "title": { "ms": "Amal soleh / kejahatan: 167 / 167", "en": "Good deeds / wrongdoings: 167 / 167" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "صالِحَة", "number": ["P"] }, "expected": 167 },
+        { "type": "count", "recipe": { "unit": "lemma", "target": "سَيِّئَة", "number": ["P"] }, "expected": 167 }
+      ],
+      "variants": [
+        { "label": { "ms": "Lema, semua bentuk", "en": "Lemma, all forms" }, "override": { "recipe": { "number": "any" } } },
+        { "label": { "ms": "Mengikut akar (صلح / سوأ)", "en": "By root (صلح / سوأ)" }, "override": { "recipes": [{ "unit": "root", "target": "صلح", "number": "any" }, { "unit": "root", "target": "سوأ", "number": "any" }] } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-pair-benefit-corruption",
+      "source": "ART",
+      "category": "word_pair",
+      "quote": "\"An Nafaa\" (benefit) and \"Al Fasad (corruption): both are mentioned 50 times.",
+      "title": { "ms": "Manfaat / kerosakan: 50 / 50", "en": "Benefit / corruption: 50 / 50" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "root", "target": "نفع" }, "expected": 50 },
+        { "type": "count", "recipe": { "unit": "root", "target": "فسد" }, "expected": 50 }
+      ],
+      "variants": [
+        { "label": { "ms": "Lema (نفع / فساد)", "en": "Lemma (نفع / فساد)" }, "override": { "recipes": [{ "unit": "lemma", "target": "نَفْع" }, { "unit": "lemma", "target": "فَساد" }] } }
+      ],
+      "chance": { "type": "pair_balance", "recipe": {} }
+    },
+    {
+      "id": "art-112-symmetry",
+      "source": "ART",
+      "category": "surah112",
+      "quote": "It has 15 Arabic words. 7 words at the beginning, 7 words at the end, a word in the middle- balance! The number of letters in the first 7 words is 22. The number of letters in the last 7 words is 22! -Balance again!",
+      "title": { "ms": "Surah 112: 7 + 1 + 7 perkataan, 22 | 22 huruf", "en": "Surah 112: 7 + 1 + 7 words, 22 | 22 letters" },
+      "checks": [
+        { "type": "surah_symmetry", "surah": 112, "expected": { "words": 15, "sideWords": 7, "sideLetters": 22, "middleLetter": "ل", "lettersAroundMiddle": 23 } }
+      ],
+      "note": { "ms": "Perkataan mengikut QAC (tanpa Basmalah); huruf mengikut rangka tulisan.", "en": "Words per QAC (without the Basmala); letters as written skeleton." },
+      "chance": { "type": "none", "reason": { "ms": "Garis dasar (perbandingan dengan surah lain) dirancang untuk Fasa 6.", "en": "A baseline (comparison with other surahs) is planned for Phase 6." } }
+    },
+    {
+      "id": "art-112-lam-23",
+      "source": "ART",
+      "category": "surah112",
+      "quote": "The middle letter is 'lam', which is the 23rd letter of the Arabic alphabet. And there are exactly 23 letters before and after the letter 'lam'! That is, balance!",
+      "title": { "ms": "Lam huruf ke-23", "en": "Lam is the 23rd letter" },
+      "checks": [
+        { "type": "letter_position", "letter": "ل", "order": "hijaai", "expected": 23 },
+        { "type": "surah_symmetry", "surah": 112, "expected": { "words": 15, "sideWords": 7, "sideLetters": 22, "middleLetter": "ل", "lettersAroundMiddle": 23 } }
+      ],
+      "variants": [
+        { "label": { "ms": "Susunan Abjad (Jadual 1 MATH)", "en": "Abjad order (MATH Table 1)" }, "override": { "params": { "order": "abjad" } } }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Kedudukan huruf bergantung pada susunan abjad yang dipilih.", "en": "The letter's position depends on the alphabet order chosen." } }
+    },
+    {
+      "id": "art-chromosomes",
+      "source": "ART",
+      "category": "surah112",
+      "quote": "The importance of the number 23 is that the number of human chromosomes is 23 pairs, and the middle of the surah deals with the human characteristics of giving birth.",
+      "title": { "ms": "23 pasang kromosom", "en": "23 chromosome pairs" },
+      "checks": [],
+      "declared": {
+        "verdict": "needs_external_check",
+        "reason": { "ms": "Fakta biologi luar dan tafsiran; tidak boleh disemak dengan data Al-Quran. [NEEDS EXTERNAL CHECK]", "en": "An outside biology fact plus an interpretation; cannot be checked with Quran data. [NEEDS EXTERNAL CHECK]" }
+      },
+      "chance": { "type": "none", "reason": { "ms": "Di luar skop data.", "en": "Outside the data's scope." } }
+    },
+    {
+      "id": "math-corpus-stats",
+      "source": "MATH",
+      "page": 82,
+      "category": "structure",
+      "quote": "The Quranic corpus, comprising 114 chapters, 6,236 verses, 86,967 words, and 322,604 letters.",
+      "title": { "ms": "114 surah, 6,236 ayat, 86,967 perkataan, 322,604 huruf", "en": "114 chapters, 6,236 verses, 86,967 words, 322,604 letters" },
+      "checks": [
+        { "type": "corpus_total", "what": "surahs", "expected": 114 },
+        { "type": "corpus_total", "what": "ayahs", "expected": 6236 },
+        { "type": "corpus_total", "what": "tanzil_tokens_without_basmala", "expected": 86967 },
+        { "type": "corpus_total", "what": "skeleton_letters_tanzil", "expected": 322604 }
+      ],
+      "note": { "ms": "Surah dan ayat sepadan. Perkataan dan huruf tidak sepadan dengan resipi kami (token Tanzil; rangka tulisan). Peraturan kiraan pengarang merujuk Al-Kaheel; butiran penuh tidak dinyatakan dalam sumber. Surah pendek sepadan tepat (lihat Jadual 4).", "en": "Chapters and verses match. Words and letters do not match our recipes (Tanzil tokens; written skeleton). The author's counting rules refer to Al-Kaheel; full details are not stated in source. Short surahs match exactly (see Table 4)." },
+      "chance": { "type": "none", "reason": { "ms": "Kiraan struktur, bukan ujian corak.", "en": "A structural count, not a pattern test." } }
+    },
+    {
+      "id": "math-basmala-112",
+      "source": "MATH",
+      "page": 82,
+      "category": "structure",
+      "quote": "The 112 unnumbered Bismillahs, each comprising 4 words and 19 letters, totaling 448 words and 2,128 letters.",
+      "title": { "ms": "112 Basmalah tanpa nombor", "en": "112 unnumbered Basmalas" },
+      "checks": [
+        { "type": "corpus_total", "what": "unnumbered_basmalas", "expected": 112 },
+        { "type": "ayah_stats", "surah": 1, "ayah": 1, "expected": { "words": 4, "letters": 19 } },
+        { "type": "expr", "expr": "112*4", "expected": 448 },
+        { "type": "expr", "expr": "112*19", "expected": 2128 }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Kiraan struktur.", "en": "A structural count." } }
+    },
+    {
+      "id": "math-surah-names",
+      "source": "MATH",
+      "page": 82,
+      "category": "structure",
+      "quote": "The names of the 114 chapters, encompassing 115 words (noting that Chapter Al-Imran has a two-worded name) and 652 letters.",
+      "title": { "ms": "Nama surah: 115 perkataan, 652 huruf", "en": "Chapter names: 115 words, 652 letters" },
+      "checks": [
+        { "type": "corpus_total", "what": "surah_name_words", "expected": 115 },
+        { "type": "corpus_total", "what": "surah_name_letters", "expected": 652 }
+      ],
+      "note": { "ms": "Nama surah daripada metadata Tanzil; ejaan nama yang digunakan pengarang tidak dinyatakan dalam sumber.", "en": "Chapter names from Tanzil metadata; the spelling of names used by the author is not stated in source." },
+      "chance": { "type": "none", "reason": { "ms": "Kiraan struktur.", "en": "A structural count." } }
+    },
+    {
+      "id": "math-table4-row99",
+      "source": "MATH",
+      "page": 90,
+      "category": "structure",
+      "quote": "89 182 17503 5.204006687 9.770127574 0.532644702",
+      "title": { "ms": "Jadual 4: baris \"89\" ialah surah 99", "en": "Table 4: row \"89\" is chapter 99" },
+      "checks": [
+        { "type": "surah_letters", "surah": 99, "text": "tanzil", "includeBasmala": true, "includeName": true, "expected": 182 },
+        { "type": "surah_letters", "surah": 1, "text": "tanzil", "includeBasmala": true, "includeName": true, "expected": 146 },
+        { "type": "surah_letters", "surah": 114, "text": "tanzil", "includeBasmala": true, "includeName": true, "expected": 104 }
+      ],
+      "variants": [
+        { "label": { "ms": "Teks sahaja (tanpa Basmalah dan nama)", "en": "Text only (no Basmala or name)" }, "override": { "params": { "includeBasmala": false, "includeName": false } } }
+      ],
+      "flags": [
+        { "flag": "data_typo", "reason": { "ms": "Baris berlabel 89 terletak antara 98 dan 100; bilangan hurufnya (teks + Basmalah + nama = 182) sepadan dengan surah 99.", "en": "The row labelled 89 sits between 98 and 100; its letter count (text + Basmala + name = 182) matches chapter 99." } }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Semakan data jadual.", "en": "A table data check." } }
+    },
+    {
+      "id": "math-golden-ratio",
+      "source": "MATH",
+      "page": 84,
+      "category": "golden_ratio",
+      "quote": "Golden Ratio = 114 / Quran Constant = 114 / 70.44911244 = 1.618189301",
+      "title": { "ms": "114 ÷ 70.449 ≈ nisbah emas", "en": "114 ÷ 70.449 ≈ golden ratio" },
+      "checks": [
+        { "type": "sum_ayah_numbers", "expected": 333667 },
+        { "type": "expr", "expr": "23506544/333667", "expected": 70.44911244, "tolerance": 1e-8 },
+        { "type": "expr", "expr": "114/70.44911244", "expected": 1.618189301, "tolerance": 1e-9 }
+      ],
+      "note": { "ms": "Aritmetik betul; nilai ini berbeza daripada φ (1.6180340) sebanyak kira-kira 0.0096%. Nilai Abjad 23,506,544 belum disahkan: ia bergantung pada peraturan kiraan huruf pengarang.", "en": "Arithmetic is correct; the value differs from φ (1.6180340) by about 0.0096%. The Abjad value 23,506,544 is not yet verified: it depends on the author's letter-counting rules." },
+      "chance": { "type": "none", "reason": { "ms": "Belum diuji: berapa banyak nisbah mudah daripada nombor Al-Quran jatuh hampir φ secara kebetulan (Fasa 6).", "en": "Not yet tested: how many simple ratios of Quran numbers land near φ by chance (Phase 6)." } }
+    },
+    {
+      "id": "math-verse-3854",
+      "source": "MATH",
+      "page": 93,
+      "category": "golden_ratio",
+      "quote": "The 3854th verse of the Quran is verse number 66 of chapter 37 (37.66).",
+      "title": { "ms": "Ayat ke-3854 ialah 37:66", "en": "Verse 3854 is 37:66" },
+      "checks": [
+        { "type": "global_ayah", "index": 3854, "expected": "37:66" },
+        { "type": "expr", "expr": "6236/1.618189301", "expected": 3853.69, "tolerance": 0.005 }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Pautan perkataan \"perut\" ialah tafsiran; tiada garis dasar.", "en": "The link to the word \"bellies\" is an interpretation; no baseline." } }
+    },
+    {
+      "id": "math-333667",
+      "source": "MATH",
+      "page": 94,
+      "category": "structure",
+      "quote": "Its digit sum is 28, mirroring the total Arabic alphabet, which is fundamental for forthcoming analyses. When each digit is multiplied by the next and summed, it equals 114 (3×3 + 3×3 + 3×6 + 6×6 + 6×7 = 114), the total number of Quranic chapters.",
+      "title": { "ms": "333,667: jumlah nombor ayat, nombor perdana", "en": "333,667: sum of verse numbers, prime" },
+      "checks": [
+        { "type": "sum_ayah_numbers", "expected": 333667 },
+        { "type": "is_prime", "value": 333667 },
+        { "type": "expr", "expr": "3+3+3+6+6+7", "expected": 28 },
+        { "type": "expr", "expr": "3*3+3*3+3*6+6*6+6*7", "expected": 114 }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Banyak sifat boleh dicari bagi sebarang nombor; garis dasar belum ada.", "en": "Many properties can be found for any number; no baseline yet." } }
+    },
+    {
+      "id": "math-ln-q333667",
+      "source": "MATH",
+      "page": 95,
+      "category": "constants",
+      "quote": "Loge(q333667) = 137.2076528638694389",
+      "title": { "ms": "ln(2²⁹·3⁵⁷·7²⁸) = 137.2077", "en": "ln(2²⁹·3⁵⁷·7²⁸) = 137.2077" },
+      "checks": [{ "type": "expr", "expr": "29*ln(2)+57*ln(3)+28*ln(7)", "expected": 137.2076528638694389, "tolerance": 1e-9 }],
+      "chance": { "type": "none", "reason": { "ms": "Aritmetik tulen.", "en": "Pure arithmetic." } }
+    },
+    {
+      "id": "math-solar-year",
+      "source": "MATH",
+      "page": 93,
+      "category": "constants",
+      "quote": "Length of Solar Calendar Year = 52.1783194355 × 7 = 365.24823605",
+      "title": { "ms": "Huruf per ayat × 7 ≈ 365.248", "en": "Letters per verse × 7 ≈ 365.248" },
+      "checks": [
+        { "type": "expr", "expr": "325384/6236", "expected": 52.1783194355, "tolerance": 1e-9 },
+        { "type": "expr", "expr": "325384/6236*7", "expected": 365.24823605, "tolerance": 1e-8 }
+      ],
+      "flags": [
+        { "flag": "label_error", "reason": { "ms": "Kesimpulan (ms. 100) menyebut \"purata bilangan perkataan setiap ayat\", tetapi Bahagian 5 menggunakan huruf.", "en": "The conclusion (p. 100) says \"average number of words per verse\", but Section 5 uses letters." } }
+      ],
+      "note": { "ms": "Jumlah 325,384 huruf termasuk 112 Basmalah dan nama surah (pilihan definisi pengarang).", "en": "The 325,384-letter total includes the 112 Basmalas and chapter names (the author's definitional choice)." },
+      "chance": { "type": "none", "reason": { "ms": "Garis dasar belum ada.", "en": "No baseline yet." } }
+    },
+    {
+      "id": "math-gravity",
+      "source": "MATH",
+      "page": 96,
+      "category": "constants",
+      "quote": "G = 0.000000000066740745834527855= 6.6740745834527855×10-11 … Remarkably, the correspondence of 16 digits between what the Quran encodes and what CODATA 2014 established is striking",
+      "title": { "ms": "Pemalar graviti G", "en": "Gravitational constant G" },
+      "checks": [
+        { "type": "formula_g", "expected": 6.6740745834527855e-11, "relTolerance": 1e-9 },
+        { "type": "sig_figs", "value": 6.6740745834527855e-11, "reference": 6.67408e-11, "claimedDigits": 16 }
+      ],
+      "flags": [
+        { "flag": "free_parameter", "reason": { "ms": "Bentuk formula (ln ln 28, punca kuasa dua, kuasa 28) dipilih oleh pengarang.", "en": "The formula's form (ln ln 28, square root, power 28) is chosen by the author." } }
+      ],
+      "note": { "ms": "Formula dikira semula daripada data (q114 daripada bilangan ayat setiap surah). Nilai rujukan 6.67408×10⁻¹¹ seperti dinyatakan dalam sumber (CODATA 2014) [NEEDS EXTERNAL CHECK untuk nilai CODATA terkini].", "en": "Formula recomputed from the data (q114 from each chapter's verse count). Reference value 6.67408×10⁻¹¹ as stated in the source (CODATA 2014) [NEEDS EXTERNAL CHECK for the current CODATA value]." },
+      "chance": { "type": "sensitivity_g" }
+    },
+    {
+      "id": "math-planck",
+      "source": "MATH",
+      "page": 100,
+      "category": "constants",
+      "quote": "ℏ = 6.6260880987518×10-34 … Strikingly, the correspondence of 38 digits between what the Quran encodes and what CODATA 2017 established is extraordinary",
+      "title": { "ms": "Pemalar Planck", "en": "Planck constant" },
+      "checks": [
+        { "type": "formula_h", "expected": 6.6260880987518e-34, "relTolerance": 1e-9 },
+        { "type": "sig_figs", "value": 6.6260880987518e-34, "reference": 6.62607015e-34, "claimedDigits": 38 }
+      ],
+      "flags": [
+        { "flag": "free_parameter", "reason": { "ms": "Formula (persamaan 39) ditakrif secara tersirat, dengan ℏ di kedua-dua belah; bentuk dan kuasa 114 dipilih oleh pengarang.", "en": "The formula (eq. 39) is implicit, with ℏ on both sides; its form and the power 114 are chosen by the author." } },
+        { "flag": "label_error", "external": true, "reason": { "ms": "Simbol ℏ lazimnya bermaksud pemalar Planck terturun (h/2π), tetapi nilai yang dibandingkan ialah h. [NEEDS EXTERNAL CHECK]", "en": "The symbol ℏ conventionally denotes the reduced Planck constant (h/2π), but the value compared is h. [NEEDS EXTERNAL CHECK]" } }
+      ],
+      "note": { "ms": "Persamaan diselesaikan secara berangka daripada data. Nilai rujukan 6.62607015×10⁻³⁴ seperti dinyatakan dalam sumber.", "en": "The equation is solved numerically from the data. Reference value 6.62607015×10⁻³⁴ as stated in the source." },
+      "chance": { "type": "none", "reason": { "ms": "Kepekaan akan dipaparkan dalam Makmal Formula (Fasa 3).", "en": "Sensitivity will be shown in the Formula Lab (Phase 3)." } }
+    },
+    {
+      "id": "math-speed-of-light",
+      "source": "MATH",
+      "page": 97,
+      "category": "constants",
+      "quote": "QCLight Loge(QCLight) = 299.792458, where QCLight = 70.45657.",
+      "title": { "ms": "Kelajuan cahaya (m/µs)", "en": "Speed of light (m/µs)" },
+      "checks": [
+        { "type": "expr", "expr": "70.45657*ln(70.45657)", "expected": 299.792458, "tolerance": 0.001 },
+        { "type": "expr", "expr": "114.001125/1.61803398875", "expected": 70.45657, "tolerance": 0.00001 }
+      ],
+      "flags": [
+        { "flag": "free_parameter", "reason": { "ms": "Unit m/µs dipilih, dan QC_Light (70.45657) serta 114.001125 dipilih untuk memadankan nilai; ia tidak diterbitkan daripada teks.", "en": "The unit m/µs is chosen, and QC_Light (70.45657) and 114.001125 are chosen to fit the value; they are not derived from the text." } }
+      ],
+      "chance": { "type": "none", "reason": { "ms": "Nilai dipilih untuk sepadan; ujian kebetulan tidak bermakna.", "en": "The value is chosen to fit; a chance test is not meaningful." } }
+    },
+    {
+      "id": "twf-allah-2806",
+      "source": "TWF",
+      "page": 750,
+      "category": "tawafuq",
+      "quote": "In 604 pages of the Quran the name ‘Allah’ is repeated in 2806 instances.",
+      "title": { "ms": "\"Allah\" 2,806 kali dalam 604 halaman", "en": "\"Allah\" 2,806 times in 604 pages" },
+      "checks": [
+        { "type": "count", "recipe": { "unit": "lemma", "target": "اللَّه" }, "expected": 2806 },
+        { "type": "corpus_total", "what": "layout_pages", "expected": 604 }
+      ],
+      "variants": [
+        { "label": { "ms": "Akar أله (termasuk إله)", "en": "Root أله (including إله)" }, "override": { "recipe": { "unit": "root", "target": "أله" } } }
+      ],
+      "declared": {
+        "verdict": "source_conflict",
+        "reason": { "ms": "ART menyatakan 2,698; TWF menyatakan 2,806. Kaedah kiraan tidak dinyatakan dalam kedua-dua sumber. 604 halaman sepadan dengan Layout B.", "en": "ART states 2,698; TWF states 2,806. Neither source states its counting method. 604 pages matches Layout B." }
+      },
+      "chance": { "type": "none", "reason": { "ms": "Kiraan, bukan ujian corak.", "en": "A count, not a pattern test." } }
+    },
+    {
+      "id": "twf-allah-alignment",
+      "source": "TWF",
+      "page": 750,
+      "category": "tawafuq",
+      "quote": "Almost all instances of the mention of Allah in the Quran are in alignment.",
+      "title": { "ms": "Hampir semua \"Allah\" sejajar", "en": "Almost all \"Allah\" instances align" },
+      "checks": [],
+      "declared": {
+        "verdict": "pending",
+        "reason": { "ms": "Akan diuji dalam Fasa 4 (Peta Tawafuq). Ujian awal pada Layout B (Madani 15 baris) berada dalam julat kebetulan; susun atur Hayrat belum diuji.", "en": "To be tested in Phase 4 (Tawafuq Map). A first test on Layout B (Madani 15-line) was within chance; the Hayrat layout is not yet tested." }
+      },
+      "chance": { "type": "none", "reason": { "ms": "Garis dasar susun atur rawak dalam Fasa 4.", "en": "Shuffled-layout baseline in Phase 4." } }
+    }
+  ]
+}

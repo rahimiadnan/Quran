@@ -1,6 +1,14 @@
 # Changelog
 
 ## Unreleased
+### Phase 2 — Recipe engine and claim registry (#3)
+- `apps/web/src/engine/`: recipe engine (lemma/root/stem/surface; number, gender, prefix, pronoun-suffix, compound, Basmala 1:1 and scope toggles) with per-word inclusion reasons; typed checks; safe arithmetic parser (no `eval`); G and ℏ formulas recomputed from the data; verdict and flag logic; Chance Meter (divisibility, word-pair control set, recipe spread, G sensitivity).
+- `data/claims.json`: 39 claims from the article, MATH and TWF, with exact quotes, recipes, variants, declared reasons and Malay/English titles.
+- `data/control_pairs.json`: 24 project-chosen opposite/complementary pairs for the word-pair balance baseline.
+- `word.json` now includes `suffix_tags` (distinguishes pronoun suffixes from compounds such as يومئذ).
+- 56 engine tests: every recipe toggle, spike regressions (yawm 445/375/365/233; Allah 2,699/2,698) and the verdict of every claim.
+- Test files type-check under `tsconfig.test.json` (Node types); the app bundle excludes them.
+
 ### Phase 1 — Data pipeline (#2), Arabic data
 - `scripts/fetch_data.py` downloads pinned sources (`data/sources.json`) into `data/raw/` and verifies SHA-256.
 - `scripts/build_data.py` builds deterministic `data/build/` datasets: `surah`, `ayah` (Tanzil Uthmani, verbatim), `word` and `segment` (QAC morphology), `layout_b` (Madani 15-line, x-positions from QCF glyph widths), `manifest`.
