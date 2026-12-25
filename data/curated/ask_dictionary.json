@@ -1,0 +1,2553 @@
+{
+ "$comment": "Keyword dictionary for Tanya (Ask): everyday Malay/English words mapped to exact QAC lemmas. Arabic search matches the lemma or root directly. Every lemma is verified to occur in data/build/word.json. Malay terms to be reviewed by the project owner.",
+ "entries": [
+  {
+   "lemma": "اللَّه",
+   "root": "أله",
+   "category": "faith",
+   "ms": [
+    "allah"
+   ],
+   "en": [
+    "allah",
+    "god"
+   ]
+  },
+  {
+   "lemma": "رَبّ",
+   "root": "ربب",
+   "category": "faith",
+   "ms": [
+    "tuhan",
+    "rabb",
+    "pemelihara"
+   ],
+   "en": [
+    "lord",
+    "rabb"
+   ]
+  },
+  {
+   "lemma": "إِلٰه",
+   "root": "أله",
+   "category": "faith",
+   "ms": [
+    "ilah",
+    "tuhan",
+    "sembahan"
+   ],
+   "en": [
+    "god",
+    "deity",
+    "ilah"
+   ]
+  },
+  {
+   "lemma": "رَحْمٰن",
+   "root": "رحم",
+   "category": "faith",
+   "ms": [
+    "rahman",
+    "maha pemurah"
+   ],
+   "en": [
+    "rahman",
+    "most gracious"
+   ]
+  },
+  {
+   "lemma": "رَحِيم",
+   "root": "رحم",
+   "category": "faith",
+   "ms": [
+    "rahim",
+    "maha penyayang"
+   ],
+   "en": [
+    "rahim",
+    "most merciful"
+   ]
+  },
+  {
+   "lemma": "رَحْمَة",
+   "root": "رحم",
+   "category": "faith",
+   "ms": [
+    "rahmat",
+    "belas kasihan"
+   ],
+   "en": [
+    "mercy"
+   ]
+  },
+  {
+   "lemma": "عَلِيم",
+   "root": "علم",
+   "category": "faith",
+   "ms": [
+    "maha mengetahui",
+    "alim"
+   ],
+   "en": [
+    "all-knowing"
+   ]
+  },
+  {
+   "lemma": "حَكِيم",
+   "root": "حكم",
+   "category": "faith",
+   "ms": [
+    "maha bijaksana",
+    "hakim"
+   ],
+   "en": [
+    "all-wise"
+   ]
+  },
+  {
+   "lemma": "عَزِيز",
+   "root": "عزز",
+   "category": "faith",
+   "ms": [
+    "maha perkasa",
+    "aziz"
+   ],
+   "en": [
+    "almighty"
+   ]
+  },
+  {
+   "lemma": "غَفُور",
+   "root": "غفر",
+   "category": "faith",
+   "ms": [
+    "maha pengampun",
+    "ghafur"
+   ],
+   "en": [
+    "forgiving"
+   ]
+  },
+  {
+   "lemma": "سَمِيع",
+   "root": "سمع",
+   "category": "faith",
+   "ms": [
+    "maha mendengar"
+   ],
+   "en": [
+    "all-hearing"
+   ]
+  },
+  {
+   "lemma": "بَصِير",
+   "root": "بصر",
+   "category": "faith",
+   "ms": [
+    "maha melihat"
+   ],
+   "en": [
+    "all-seeing"
+   ]
+  },
+  {
+   "lemma": "قَدِير",
+   "root": "قدر",
+   "category": "faith",
+   "ms": [
+    "maha berkuasa"
+   ],
+   "en": [
+    "all-powerful"
+   ]
+  },
+  {
+   "lemma": "خَبِير",
+   "root": "خبر",
+   "category": "faith",
+   "ms": [
+    "maha mendalam pengetahuan"
+   ],
+   "en": [
+    "all-aware"
+   ]
+  },
+  {
+   "lemma": "إِيمان",
+   "root": "أمن",
+   "category": "faith",
+   "ms": [
+    "iman",
+    "kepercayaan"
+   ],
+   "en": [
+    "faith",
+    "belief"
+   ]
+  },
+  {
+   "lemma": "آمَنَ",
+   "root": "أمن",
+   "category": "faith",
+   "ms": [
+    "beriman",
+    "percaya"
+   ],
+   "en": [
+    "believe"
+   ]
+  },
+  {
+   "lemma": "مُؤْمِن",
+   "root": "أمن",
+   "category": "faith",
+   "ms": [
+    "mukmin",
+    "orang beriman"
+   ],
+   "en": [
+    "believer"
+   ]
+  },
+  {
+   "lemma": "مُسْلِم",
+   "root": "سلم",
+   "category": "faith",
+   "ms": [
+    "muslim",
+    "orang islam"
+   ],
+   "en": [
+    "muslim"
+   ]
+  },
+  {
+   "lemma": "إِسْلام",
+   "root": "سلم",
+   "category": "faith",
+   "ms": [
+    "islam"
+   ],
+   "en": [
+    "islam",
+    "submission"
+   ]
+  },
+  {
+   "lemma": "كُفْر",
+   "root": "كفر",
+   "category": "faith",
+   "ms": [
+    "kufur",
+    "kekufuran"
+   ],
+   "en": [
+    "disbelief"
+   ]
+  },
+  {
+   "lemma": "كافِر",
+   "root": "كفر",
+   "category": "faith",
+   "ms": [
+    "kafir"
+   ],
+   "en": [
+    "disbeliever"
+   ]
+  },
+  {
+   "lemma": "كَفَرَ",
+   "root": "كفر",
+   "category": "faith",
+   "ms": [
+    "ingkar",
+    "kufur"
+   ],
+   "en": [
+    "disbelieve"
+   ]
+  },
+  {
+   "lemma": "مُشْرِك",
+   "root": "شرك",
+   "category": "faith",
+   "ms": [
+    "musyrik"
+   ],
+   "en": [
+    "polytheist"
+   ]
+  },
+  {
+   "lemma": "أَشْرَكَ",
+   "root": "شرك",
+   "category": "faith",
+   "ms": [
+    "syirik",
+    "menyekutukan"
+   ],
+   "en": [
+    "associate partners",
+    "shirk"
+   ]
+  },
+  {
+   "lemma": "تَقْوَى",
+   "root": "وقي",
+   "category": "faith",
+   "ms": [
+    "takwa"
+   ],
+   "en": [
+    "piety",
+    "taqwa"
+   ]
+  },
+  {
+   "lemma": "مُتَّقي",
+   "root": "وقي",
+   "category": "faith",
+   "ms": [
+    "orang bertakwa",
+    "muttaqin"
+   ],
+   "en": [
+    "the pious",
+    "god-fearing"
+   ]
+  },
+  {
+   "lemma": "هُدًى",
+   "root": "هدي",
+   "category": "faith",
+   "ms": [
+    "petunjuk",
+    "hidayah"
+   ],
+   "en": [
+    "guidance"
+   ]
+  },
+  {
+   "lemma": "هَدَى",
+   "root": "هدي",
+   "category": "faith",
+   "ms": [
+    "memberi petunjuk"
+   ],
+   "en": [
+    "guide"
+   ]
+  },
+  {
+   "lemma": "ضَلال",
+   "root": "ضلل",
+   "category": "faith",
+   "ms": [
+    "kesesatan",
+    "sesat"
+   ],
+   "en": [
+    "error",
+    "misguidance"
+   ]
+  },
+  {
+   "lemma": "دِين",
+   "root": "دين",
+   "category": "faith",
+   "ms": [
+    "agama",
+    "din",
+    "pembalasan"
+   ],
+   "en": [
+    "religion",
+    "judgement"
+   ]
+  },
+  {
+   "lemma": "غَيْب",
+   "root": "غيب",
+   "category": "faith",
+   "ms": [
+    "ghaib",
+    "alam ghaib"
+   ],
+   "en": [
+    "unseen"
+   ]
+  },
+  {
+   "lemma": "قُرْءان",
+   "root": "قرأ",
+   "category": "revelation",
+   "ms": [
+    "quran",
+    "al-quran"
+   ],
+   "en": [
+    "quran",
+    "recitation"
+   ]
+  },
+  {
+   "lemma": "كِتاب",
+   "root": "كتب",
+   "category": "revelation",
+   "ms": [
+    "kitab",
+    "buku"
+   ],
+   "en": [
+    "book",
+    "scripture"
+   ]
+  },
+  {
+   "lemma": "آيَة",
+   "root": "أيي",
+   "category": "revelation",
+   "ms": [
+    "ayat",
+    "tanda"
+   ],
+   "en": [
+    "verse",
+    "sign"
+   ]
+  },
+  {
+   "lemma": "تَوْراة",
+   "root": null,
+   "category": "revelation",
+   "ms": [
+    "taurat"
+   ],
+   "en": [
+    "torah"
+   ]
+  },
+  {
+   "lemma": "إِنجِيل",
+   "root": null,
+   "category": "revelation",
+   "ms": [
+    "injil"
+   ],
+   "en": [
+    "gospel"
+   ]
+  },
+  {
+   "lemma": "زَبُور",
+   "root": "زبر",
+   "category": "revelation",
+   "ms": [
+    "zabur"
+   ],
+   "en": [
+    "psalms"
+   ]
+  },
+  {
+   "lemma": "رَسُول",
+   "root": "رسل",
+   "category": "revelation",
+   "ms": [
+    "rasul",
+    "utusan"
+   ],
+   "en": [
+    "messenger"
+   ]
+  },
+  {
+   "lemma": "نَبِيّ",
+   "root": "نبأ",
+   "category": "revelation",
+   "ms": [
+    "nabi"
+   ],
+   "en": [
+    "prophet"
+   ]
+  },
+  {
+   "lemma": "أَوْحَى",
+   "root": "وحي",
+   "category": "revelation",
+   "ms": [
+    "wahyu",
+    "mewahyukan"
+   ],
+   "en": [
+    "reveal",
+    "inspire"
+   ]
+  },
+  {
+   "lemma": "أَنزَلَ",
+   "root": "نزل",
+   "category": "revelation",
+   "ms": [
+    "menurunkan"
+   ],
+   "en": [
+    "send down"
+   ]
+  },
+  {
+   "lemma": "نَذِير",
+   "root": "نذر",
+   "category": "revelation",
+   "ms": [
+    "pemberi peringatan"
+   ],
+   "en": [
+    "warner"
+   ]
+  },
+  {
+   "lemma": "مَلَك",
+   "root": "ملك",
+   "category": "unseen",
+   "ms": [
+    "malaikat"
+   ],
+   "en": [
+    "angel"
+   ]
+  },
+  {
+   "lemma": "شَيْطان",
+   "root": "شطن",
+   "category": "unseen",
+   "ms": [
+    "syaitan",
+    "setan"
+   ],
+   "en": [
+    "satan",
+    "devil"
+   ]
+  },
+  {
+   "lemma": "إِبْلِيس",
+   "root": null,
+   "category": "unseen",
+   "ms": [
+    "iblis"
+   ],
+   "en": [
+    "iblis"
+   ]
+  },
+  {
+   "lemma": "جِنّ",
+   "root": "جنن",
+   "category": "unseen",
+   "ms": [
+    "jin"
+   ],
+   "en": [
+    "jinn"
+   ]
+  },
+  {
+   "lemma": "رُوح",
+   "root": "روح",
+   "category": "unseen",
+   "ms": [
+    "roh",
+    "ruh",
+    "jiwa"
+   ],
+   "en": [
+    "spirit"
+   ]
+  },
+  {
+   "lemma": "عَرْش",
+   "root": "عرش",
+   "category": "unseen",
+   "ms": [
+    "arasy",
+    "singgahsana"
+   ],
+   "en": [
+    "throne"
+   ]
+  },
+  {
+   "lemma": "كُرْسِيّ",
+   "root": "كرس",
+   "category": "unseen",
+   "ms": [
+    "kursi"
+   ],
+   "en": [
+    "footstool",
+    "kursi"
+   ]
+  },
+  {
+   "lemma": "آدَم",
+   "root": "أدم",
+   "category": "people",
+   "ms": [
+    "adam"
+   ],
+   "en": [
+    "adam"
+   ]
+  },
+  {
+   "lemma": "نُوح",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "nuh"
+   ],
+   "en": [
+    "noah"
+   ]
+  },
+  {
+   "lemma": "إِبْراهِيم",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "ibrahim"
+   ],
+   "en": [
+    "abraham"
+   ]
+  },
+  {
+   "lemma": "إِسْماعِيل",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "ismail"
+   ],
+   "en": [
+    "ishmael"
+   ]
+  },
+  {
+   "lemma": "إِسْحاق",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "ishak"
+   ],
+   "en": [
+    "isaac"
+   ]
+  },
+  {
+   "lemma": "يَعْقُوب",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "yaakub",
+    "yakub"
+   ],
+   "en": [
+    "jacob"
+   ]
+  },
+  {
+   "lemma": "يُوسُف",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "yusuf"
+   ],
+   "en": [
+    "joseph"
+   ]
+  },
+  {
+   "lemma": "مُوسَى",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "musa"
+   ],
+   "en": [
+    "moses"
+   ]
+  },
+  {
+   "lemma": "هارُون",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "harun"
+   ],
+   "en": [
+    "aaron"
+   ]
+  },
+  {
+   "lemma": "داوُد",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "daud"
+   ],
+   "en": [
+    "david"
+   ]
+  },
+  {
+   "lemma": "سُلَيْمان",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "sulaiman"
+   ],
+   "en": [
+    "solomon"
+   ]
+  },
+  {
+   "lemma": "عِيسَى",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "isa"
+   ],
+   "en": [
+    "jesus"
+   ]
+  },
+  {
+   "lemma": "مَرْيَم",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "maryam"
+   ],
+   "en": [
+    "mary"
+   ]
+  },
+  {
+   "lemma": "لُوط",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "lut"
+   ],
+   "en": [
+    "lot"
+   ]
+  },
+  {
+   "lemma": "شُعَيْب",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "syuaib"
+   ],
+   "en": [
+    "shuayb"
+   ]
+  },
+  {
+   "lemma": "فِرْعَوْن",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "firaun"
+   ],
+   "en": [
+    "pharaoh"
+   ]
+  },
+  {
+   "lemma": "إِسْرائِيل",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "israil",
+    "bani israil"
+   ],
+   "en": [
+    "israel"
+   ]
+  },
+  {
+   "lemma": "ثَمُود",
+   "root": null,
+   "category": "people",
+   "ms": [
+    "thamud",
+    "samud"
+   ],
+   "en": [
+    "thamud"
+   ]
+  },
+  {
+   "lemma": "صَلاة",
+   "root": "صلو",
+   "category": "worship",
+   "ms": [
+    "solat",
+    "sembahyang",
+    "salat"
+   ],
+   "en": [
+    "prayer",
+    "salah"
+   ]
+  },
+  {
+   "lemma": "زَكاة",
+   "root": "زكو",
+   "category": "worship",
+   "ms": [
+    "zakat"
+   ],
+   "en": [
+    "zakat",
+    "alms"
+   ]
+  },
+  {
+   "lemma": "صِيام",
+   "root": "صوم",
+   "category": "worship",
+   "ms": [
+    "puasa",
+    "siyam"
+   ],
+   "en": [
+    "fasting"
+   ]
+  },
+  {
+   "lemma": "حَجّ",
+   "root": "حجج",
+   "category": "worship",
+   "ms": [
+    "haji"
+   ],
+   "en": [
+    "hajj",
+    "pilgrimage"
+   ]
+  },
+  {
+   "lemma": "مَسْجِد",
+   "root": "سجد",
+   "category": "worship",
+   "ms": [
+    "masjid"
+   ],
+   "en": [
+    "mosque"
+   ]
+  },
+  {
+   "lemma": "سَجَدَ",
+   "root": "سجد",
+   "category": "worship",
+   "ms": [
+    "sujud"
+   ],
+   "en": [
+    "prostrate"
+   ]
+  },
+  {
+   "lemma": "سَبَّحَ",
+   "root": "سبح",
+   "category": "worship",
+   "ms": [
+    "bertasbih",
+    "tasbih"
+   ],
+   "en": [
+    "glorify"
+   ]
+  },
+  {
+   "lemma": "سُبْحان",
+   "root": "سبح",
+   "category": "worship",
+   "ms": [
+    "subhanallah",
+    "maha suci"
+   ],
+   "en": [
+    "glory be"
+   ]
+  },
+  {
+   "lemma": "حَمْد",
+   "root": "حمد",
+   "category": "worship",
+   "ms": [
+    "pujian",
+    "hamdalah"
+   ],
+   "en": [
+    "praise"
+   ]
+  },
+  {
+   "lemma": "ذِكْر",
+   "root": "ذكر",
+   "category": "worship",
+   "ms": [
+    "zikir",
+    "peringatan"
+   ],
+   "en": [
+    "remembrance",
+    "reminder"
+   ]
+  },
+  {
+   "lemma": "ذَكَرَ",
+   "root": "ذكر",
+   "category": "worship",
+   "ms": [
+    "mengingati",
+    "menyebut"
+   ],
+   "en": [
+    "remember",
+    "mention"
+   ]
+  },
+  {
+   "lemma": "دَعا",
+   "root": "دعو",
+   "category": "worship",
+   "ms": [
+    "berdoa",
+    "menyeru"
+   ],
+   "en": [
+    "call",
+    "pray"
+   ]
+  },
+  {
+   "lemma": "دُعاء",
+   "root": "دعو",
+   "category": "worship",
+   "ms": [
+    "doa"
+   ],
+   "en": [
+    "supplication"
+   ]
+  },
+  {
+   "lemma": "عَبَدَ",
+   "root": "عبد",
+   "category": "worship",
+   "ms": [
+    "menyembah",
+    "beribadah"
+   ],
+   "en": [
+    "worship"
+   ]
+  },
+  {
+   "lemma": "عَبْد",
+   "root": "عبد",
+   "category": "worship",
+   "ms": [
+    "hamba"
+   ],
+   "en": [
+    "servant",
+    "slave"
+   ]
+  },
+  {
+   "lemma": "تابَ",
+   "root": "توب",
+   "category": "worship",
+   "ms": [
+    "bertaubat"
+   ],
+   "en": [
+    "repent"
+   ]
+  },
+  {
+   "lemma": "اسْتَغْفَرَ",
+   "root": "غفر",
+   "category": "worship",
+   "ms": [
+    "beristighfar",
+    "memohon ampun"
+   ],
+   "en": [
+    "ask forgiveness"
+   ]
+  },
+  {
+   "lemma": "غَفَرَ",
+   "root": "غفر",
+   "category": "worship",
+   "ms": [
+    "mengampuni"
+   ],
+   "en": [
+    "forgive"
+   ]
+  },
+  {
+   "lemma": "أَنفَقَ",
+   "root": "نفق",
+   "category": "worship",
+   "ms": [
+    "menginfakkan",
+    "membelanjakan"
+   ],
+   "en": [
+    "spend"
+   ]
+  },
+  {
+   "lemma": "صَبْر",
+   "root": "صبر",
+   "category": "character",
+   "ms": [
+    "sabar",
+    "kesabaran"
+   ],
+   "en": [
+    "patience"
+   ]
+  },
+  {
+   "lemma": "صَبَرَ",
+   "root": "صبر",
+   "category": "character",
+   "ms": [
+    "bersabar"
+   ],
+   "en": [
+    "be patient"
+   ]
+  },
+  {
+   "lemma": "شَكَرَ",
+   "root": "شكر",
+   "category": "character",
+   "ms": [
+    "bersyukur"
+   ],
+   "en": [
+    "be grateful"
+   ]
+  },
+  {
+   "lemma": "شاكِر",
+   "root": "شكر",
+   "category": "character",
+   "ms": [
+    "orang bersyukur"
+   ],
+   "en": [
+    "grateful"
+   ]
+  },
+  {
+   "lemma": "تَوَكَّلْ",
+   "root": "وكل",
+   "category": "character",
+   "ms": [
+    "bertawakal",
+    "tawakal"
+   ],
+   "en": [
+    "trust",
+    "rely on"
+   ]
+  },
+  {
+   "lemma": "صادِق",
+   "root": "صدق",
+   "category": "character",
+   "ms": [
+    "benar",
+    "jujur"
+   ],
+   "en": [
+    "truthful"
+   ]
+  },
+  {
+   "lemma": "كَذِب",
+   "root": "كذب",
+   "category": "character",
+   "ms": [
+    "dusta",
+    "bohong"
+   ],
+   "en": [
+    "lie",
+    "falsehood"
+   ]
+  },
+  {
+   "lemma": "كَذَّبَ",
+   "root": "كذب",
+   "category": "character",
+   "ms": [
+    "mendustakan"
+   ],
+   "en": [
+    "deny"
+   ]
+  },
+  {
+   "lemma": "ظُلْم",
+   "root": "ظلم",
+   "category": "character",
+   "ms": [
+    "kezaliman",
+    "zalim"
+   ],
+   "en": [
+    "injustice",
+    "wrongdoing"
+   ]
+  },
+  {
+   "lemma": "ظالِم",
+   "root": "ظلم",
+   "category": "character",
+   "ms": [
+    "orang zalim"
+   ],
+   "en": [
+    "wrongdoer"
+   ]
+  },
+  {
+   "lemma": "عَدْل",
+   "root": "عدل",
+   "category": "character",
+   "ms": [
+    "adil",
+    "keadilan"
+   ],
+   "en": [
+    "justice"
+   ]
+  },
+  {
+   "lemma": "قِسْط",
+   "root": "قسط",
+   "category": "character",
+   "ms": [
+    "saksama"
+   ],
+   "en": [
+    "equity"
+   ]
+  },
+  {
+   "lemma": "حَقّ",
+   "root": "حقق",
+   "category": "character",
+   "ms": [
+    "kebenaran",
+    "hak"
+   ],
+   "en": [
+    "truth",
+    "right"
+   ]
+  },
+  {
+   "lemma": "باطِل",
+   "root": "بطل",
+   "category": "character",
+   "ms": [
+    "batil",
+    "kepalsuan"
+   ],
+   "en": [
+    "falsehood"
+   ]
+  },
+  {
+   "lemma": "خَيْر",
+   "root": "خير",
+   "category": "character",
+   "ms": [
+    "kebaikan",
+    "baik"
+   ],
+   "en": [
+    "good"
+   ]
+  },
+  {
+   "lemma": "شَرّ",
+   "root": "شرر",
+   "category": "character",
+   "ms": [
+    "keburukan",
+    "jahat"
+   ],
+   "en": [
+    "evil"
+   ]
+  },
+  {
+   "lemma": "حَسَنَة",
+   "root": "حسن",
+   "category": "character",
+   "ms": [
+    "kebaikan",
+    "pahala"
+   ],
+   "en": [
+    "good deed"
+   ]
+  },
+  {
+   "lemma": "سَيِّئَة",
+   "root": "سوأ",
+   "category": "character",
+   "ms": [
+    "kejahatan",
+    "dosa"
+   ],
+   "en": [
+    "bad deed"
+   ]
+  },
+  {
+   "lemma": "صالِح",
+   "root": "صلح",
+   "category": "character",
+   "ms": [
+    "soleh",
+    "baik"
+   ],
+   "en": [
+    "righteous"
+   ]
+  },
+  {
+   "lemma": "مُحْسِن",
+   "root": "حسن",
+   "category": "character",
+   "ms": [
+    "orang yang berbuat baik",
+    "muhsin"
+   ],
+   "en": [
+    "doer of good"
+   ]
+  },
+  {
+   "lemma": "ذَنب",
+   "root": "ذنب",
+   "category": "character",
+   "ms": [
+    "dosa"
+   ],
+   "en": [
+    "sin"
+   ]
+  },
+  {
+   "lemma": "إِثْم",
+   "root": "أثم",
+   "category": "character",
+   "ms": [
+    "dosa",
+    "kesalahan"
+   ],
+   "en": [
+    "sin",
+    "crime"
+   ]
+  },
+  {
+   "lemma": "فاسِق",
+   "root": "فسق",
+   "category": "character",
+   "ms": [
+    "fasik"
+   ],
+   "en": [
+    "transgressor"
+   ]
+  },
+  {
+   "lemma": "مُنافِق",
+   "root": "نفق",
+   "category": "character",
+   "ms": [
+    "munafik"
+   ],
+   "en": [
+    "hypocrite"
+   ]
+  },
+  {
+   "lemma": "اسْتَكْبَرَ",
+   "root": "كبر",
+   "category": "character",
+   "ms": [
+    "sombong",
+    "takbur"
+   ],
+   "en": [
+    "be arrogant"
+   ]
+  },
+  {
+   "lemma": "خَشِيَ",
+   "root": "خشي",
+   "category": "character",
+   "ms": [
+    "takut",
+    "gerun"
+   ],
+   "en": [
+    "fear (in awe)"
+   ]
+  },
+  {
+   "lemma": "خَوْف",
+   "root": "خوف",
+   "category": "character",
+   "ms": [
+    "ketakutan",
+    "takut"
+   ],
+   "en": [
+    "fear"
+   ]
+  },
+  {
+   "lemma": "حِكْمَة",
+   "root": "حكم",
+   "category": "character",
+   "ms": [
+    "hikmah",
+    "kebijaksanaan"
+   ],
+   "en": [
+    "wisdom"
+   ]
+  },
+  {
+   "lemma": "عِلْم",
+   "root": "علم",
+   "category": "character",
+   "ms": [
+    "ilmu",
+    "pengetahuan"
+   ],
+   "en": [
+    "knowledge"
+   ]
+  },
+  {
+   "lemma": "عَقَلُ",
+   "root": "عقل",
+   "category": "character",
+   "ms": [
+    "berakal",
+    "memahami"
+   ],
+   "en": [
+    "reason",
+    "understand"
+   ]
+  },
+  {
+   "lemma": "أَحْبَبْ",
+   "root": "حبب",
+   "category": "character",
+   "ms": [
+    "mencintai",
+    "kasih"
+   ],
+   "en": [
+    "love"
+   ]
+  },
+  {
+   "lemma": "رَضِيَ",
+   "root": "رضو",
+   "category": "character",
+   "ms": [
+    "reda",
+    "meredai"
+   ],
+   "en": [
+    "be pleased"
+   ]
+  },
+  {
+   "lemma": "مَعْرُوف",
+   "root": "عرف",
+   "category": "character",
+   "ms": [
+    "makruf",
+    "kebaikan"
+   ],
+   "en": [
+    "what is right",
+    "kindness"
+   ]
+  },
+  {
+   "lemma": "نِعْمَة",
+   "root": "نعم",
+   "category": "character",
+   "ms": [
+    "nikmat"
+   ],
+   "en": [
+    "blessing",
+    "favour"
+   ]
+  },
+  {
+   "lemma": "فَضْل",
+   "root": "فضل",
+   "category": "character",
+   "ms": [
+    "kurnia",
+    "kelebihan"
+   ],
+   "en": [
+    "bounty",
+    "grace"
+   ]
+  },
+  {
+   "lemma": "سَلام",
+   "root": "سلم",
+   "category": "character",
+   "ms": [
+    "salam",
+    "kesejahteraan",
+    "damai"
+   ],
+   "en": [
+    "peace"
+   ]
+  },
+  {
+   "lemma": "فِتْنَة",
+   "root": "فتن",
+   "category": "character",
+   "ms": [
+    "fitnah",
+    "ujian"
+   ],
+   "en": [
+    "trial",
+    "temptation"
+   ]
+  },
+  {
+   "lemma": "آخِر",
+   "root": "أخر",
+   "category": "hereafter",
+   "ms": [
+    "akhirat",
+    "akhir"
+   ],
+   "en": [
+    "hereafter",
+    "last"
+   ]
+  },
+  {
+   "lemma": "دُنْيا",
+   "root": "دنو",
+   "category": "hereafter",
+   "ms": [
+    "dunia"
+   ],
+   "en": [
+    "world",
+    "worldly life"
+   ]
+  },
+  {
+   "lemma": "قِيامَة",
+   "root": "قوم",
+   "category": "hereafter",
+   "ms": [
+    "kiamat"
+   ],
+   "en": [
+    "resurrection"
+   ]
+  },
+  {
+   "lemma": "ساعَة",
+   "root": "سوع",
+   "category": "hereafter",
+   "ms": [
+    "saat",
+    "hari kiamat"
+   ],
+   "en": [
+    "the hour"
+   ]
+  },
+  {
+   "lemma": "جَنَّة",
+   "root": "جنن",
+   "category": "hereafter",
+   "ms": [
+    "syurga",
+    "taman"
+   ],
+   "en": [
+    "paradise",
+    "garden"
+   ]
+  },
+  {
+   "lemma": "نار",
+   "root": "نور",
+   "category": "hereafter",
+   "ms": [
+    "neraka",
+    "api"
+   ],
+   "en": [
+    "fire",
+    "hell"
+   ]
+  },
+  {
+   "lemma": "جَهَنَّم",
+   "root": null,
+   "category": "hereafter",
+   "ms": [
+    "jahanam"
+   ],
+   "en": [
+    "hell",
+    "jahannam"
+   ]
+  },
+  {
+   "lemma": "عَذاب",
+   "root": "عذب",
+   "category": "hereafter",
+   "ms": [
+    "azab",
+    "seksa"
+   ],
+   "en": [
+    "punishment",
+    "torment"
+   ]
+  },
+  {
+   "lemma": "أَجْر",
+   "root": "أجر",
+   "category": "hereafter",
+   "ms": [
+    "pahala",
+    "ganjaran"
+   ],
+   "en": [
+    "reward"
+   ]
+  },
+  {
+   "lemma": "جَزاء",
+   "root": "جزي",
+   "category": "hereafter",
+   "ms": [
+    "balasan"
+   ],
+   "en": [
+    "recompense"
+   ]
+  },
+  {
+   "lemma": "حِساب",
+   "root": "حسب",
+   "category": "hereafter",
+   "ms": [
+    "hisab",
+    "perhitungan"
+   ],
+   "en": [
+    "account",
+    "reckoning"
+   ]
+  },
+  {
+   "lemma": "مَوْت",
+   "root": "موت",
+   "category": "hereafter",
+   "ms": [
+    "mati",
+    "kematian",
+    "maut"
+   ],
+   "en": [
+    "death"
+   ]
+  },
+  {
+   "lemma": "حَياة",
+   "root": "حيي",
+   "category": "hereafter",
+   "ms": [
+    "hidup",
+    "kehidupan"
+   ],
+   "en": [
+    "life"
+   ]
+  },
+  {
+   "lemma": "بَعَثَ",
+   "root": "بعث",
+   "category": "hereafter",
+   "ms": [
+    "membangkitkan",
+    "mengutus"
+   ],
+   "en": [
+    "raise",
+    "send"
+   ]
+  },
+  {
+   "lemma": "خالِد",
+   "root": "خلد",
+   "category": "hereafter",
+   "ms": [
+    "kekal"
+   ],
+   "en": [
+    "abiding",
+    "eternal"
+   ]
+  },
+  {
+   "lemma": "يَوْم",
+   "root": "يوم",
+   "category": "time",
+   "ms": [
+    "hari"
+   ],
+   "en": [
+    "day"
+   ]
+  },
+  {
+   "lemma": "لَيْل",
+   "root": "ليل",
+   "category": "time",
+   "ms": [
+    "malam"
+   ],
+   "en": [
+    "night"
+   ]
+  },
+  {
+   "lemma": "نَهار",
+   "root": "نهر",
+   "category": "time",
+   "ms": [
+    "siang"
+   ],
+   "en": [
+    "daytime"
+   ]
+  },
+  {
+   "lemma": "شَهْر",
+   "root": "شهر",
+   "category": "time",
+   "ms": [
+    "bulan (tempoh)"
+   ],
+   "en": [
+    "month"
+   ]
+  },
+  {
+   "lemma": "سَنَة",
+   "root": "سنو",
+   "category": "time",
+   "ms": [
+    "tahun"
+   ],
+   "en": [
+    "year"
+   ]
+  },
+  {
+   "lemma": "أَجَل",
+   "root": "أجل",
+   "category": "time",
+   "ms": [
+    "ajal",
+    "tempoh"
+   ],
+   "en": [
+    "term",
+    "appointed time"
+   ]
+  },
+  {
+   "lemma": "خَلَقَ",
+   "root": "خلق",
+   "category": "creation",
+   "ms": [
+    "mencipta"
+   ],
+   "en": [
+    "create"
+   ]
+  },
+  {
+   "lemma": "خَلْق",
+   "root": "خلق",
+   "category": "creation",
+   "ms": [
+    "ciptaan",
+    "penciptaan"
+   ],
+   "en": [
+    "creation"
+   ]
+  },
+  {
+   "lemma": "سَماء",
+   "root": "سمو",
+   "category": "creation",
+   "ms": [
+    "langit"
+   ],
+   "en": [
+    "heaven",
+    "sky"
+   ]
+  },
+  {
+   "lemma": "أَرْض",
+   "root": "أرض",
+   "category": "creation",
+   "ms": [
+    "bumi",
+    "tanah"
+   ],
+   "en": [
+    "earth",
+    "land"
+   ]
+  },
+  {
+   "lemma": "شَمْس",
+   "root": "شمس",
+   "category": "creation",
+   "ms": [
+    "matahari"
+   ],
+   "en": [
+    "sun"
+   ]
+  },
+  {
+   "lemma": "قَمَر",
+   "root": "قمر",
+   "category": "creation",
+   "ms": [
+    "bulan"
+   ],
+   "en": [
+    "moon"
+   ]
+  },
+  {
+   "lemma": "نَجْم",
+   "root": "نجم",
+   "category": "creation",
+   "ms": [
+    "bintang"
+   ],
+   "en": [
+    "star"
+   ]
+  },
+  {
+   "lemma": "نُور",
+   "root": "نور",
+   "category": "creation",
+   "ms": [
+    "cahaya",
+    "nur"
+   ],
+   "en": [
+    "light"
+   ]
+  },
+  {
+   "lemma": "ظُلُمَة",
+   "root": "ظلم",
+   "category": "creation",
+   "ms": [
+    "kegelapan"
+   ],
+   "en": [
+    "darkness"
+   ]
+  },
+  {
+   "lemma": "ماء",
+   "root": "موه",
+   "category": "creation",
+   "ms": [
+    "air"
+   ],
+   "en": [
+    "water"
+   ]
+  },
+  {
+   "lemma": "بَحْر",
+   "root": "بحر",
+   "category": "creation",
+   "ms": [
+    "laut"
+   ],
+   "en": [
+    "sea"
+   ]
+  },
+  {
+   "lemma": "نَهَر",
+   "root": "نهر",
+   "category": "creation",
+   "ms": [
+    "sungai"
+   ],
+   "en": [
+    "river"
+   ]
+  },
+  {
+   "lemma": "جَبَل",
+   "root": "جبل",
+   "category": "creation",
+   "ms": [
+    "gunung"
+   ],
+   "en": [
+    "mountain"
+   ]
+  },
+  {
+   "lemma": "رِيح",
+   "root": "روح",
+   "category": "creation",
+   "ms": [
+    "angin"
+   ],
+   "en": [
+    "wind"
+   ]
+  },
+  {
+   "lemma": "مَطَر",
+   "root": "مطر",
+   "category": "creation",
+   "ms": [
+    "hujan"
+   ],
+   "en": [
+    "rain"
+   ]
+  },
+  {
+   "lemma": "سَحاب",
+   "root": "سحب",
+   "category": "creation",
+   "ms": [
+    "awan"
+   ],
+   "en": [
+    "cloud"
+   ]
+  },
+  {
+   "lemma": "شَجَرَة",
+   "root": "شجر",
+   "category": "creation",
+   "ms": [
+    "pokok"
+   ],
+   "en": [
+    "tree"
+   ]
+  },
+  {
+   "lemma": "ثَمَرَة",
+   "root": "ثمر",
+   "category": "creation",
+   "ms": [
+    "buah"
+   ],
+   "en": [
+    "fruit"
+   ]
+  },
+  {
+   "lemma": "نَخْل",
+   "root": "نخل",
+   "category": "creation",
+   "ms": [
+    "kurma",
+    "pohon kurma"
+   ],
+   "en": [
+    "date palm"
+   ]
+  },
+  {
+   "lemma": "زَيْتُون",
+   "root": "زيت",
+   "category": "creation",
+   "ms": [
+    "zaitun"
+   ],
+   "en": [
+    "olive"
+   ]
+  },
+  {
+   "lemma": "عِنَب",
+   "root": "عنب",
+   "category": "creation",
+   "ms": [
+    "anggur"
+   ],
+   "en": [
+    "grape"
+   ]
+  },
+  {
+   "lemma": "حَدِيد",
+   "root": "حدد",
+   "category": "creation",
+   "ms": [
+    "besi"
+   ],
+   "en": [
+    "iron"
+   ]
+  },
+  {
+   "lemma": "ذَهَب",
+   "root": "ذهب",
+   "category": "creation",
+   "ms": [
+    "emas"
+   ],
+   "en": [
+    "gold"
+   ]
+  },
+  {
+   "lemma": "بَقَرَة",
+   "root": "بقر",
+   "category": "animals",
+   "ms": [
+    "lembu"
+   ],
+   "en": [
+    "cow"
+   ]
+  },
+  {
+   "lemma": "نَحْل",
+   "root": "نحل",
+   "category": "animals",
+   "ms": [
+    "lebah"
+   ],
+   "en": [
+    "bee"
+   ]
+  },
+  {
+   "lemma": "نَمْل",
+   "root": "نمل",
+   "category": "animals",
+   "ms": [
+    "semut"
+   ],
+   "en": [
+    "ant"
+   ]
+  },
+  {
+   "lemma": "عَنكَبُوت",
+   "root": "عنكب",
+   "category": "animals",
+   "ms": [
+    "labah-labah"
+   ],
+   "en": [
+    "spider"
+   ]
+  },
+  {
+   "lemma": "فِيل",
+   "root": "فيل",
+   "category": "animals",
+   "ms": [
+    "gajah"
+   ],
+   "en": [
+    "elephant"
+   ]
+  },
+  {
+   "lemma": "كَلْب",
+   "root": "كلب",
+   "category": "animals",
+   "ms": [
+    "anjing"
+   ],
+   "en": [
+    "dog"
+   ]
+  },
+  {
+   "lemma": "طَيْر",
+   "root": "طير",
+   "category": "animals",
+   "ms": [
+    "burung"
+   ],
+   "en": [
+    "bird"
+   ]
+  },
+  {
+   "lemma": "حُوت",
+   "root": "حوت",
+   "category": "animals",
+   "ms": [
+    "ikan paus",
+    "ikan"
+   ],
+   "en": [
+    "whale",
+    "fish"
+   ]
+  },
+  {
+   "lemma": "ذِئْب",
+   "root": "ذأب",
+   "category": "animals",
+   "ms": [
+    "serigala"
+   ],
+   "en": [
+    "wolf"
+   ]
+  },
+  {
+   "lemma": "غُراب",
+   "root": "غرب",
+   "category": "animals",
+   "ms": [
+    "gagak"
+   ],
+   "en": [
+    "crow"
+   ]
+  },
+  {
+   "lemma": "إِنسان",
+   "root": "أنس",
+   "category": "people",
+   "ms": [
+    "manusia",
+    "insan"
+   ],
+   "en": [
+    "human",
+    "man"
+   ]
+  },
+  {
+   "lemma": "ناس",
+   "root": "أنس",
+   "category": "people",
+   "ms": [
+    "manusia",
+    "orang ramai"
+   ],
+   "en": [
+    "people",
+    "mankind"
+   ]
+  },
+  {
+   "lemma": "بَشَر",
+   "root": "بشر",
+   "category": "people",
+   "ms": [
+    "manusia",
+    "basyar"
+   ],
+   "en": [
+    "human being"
+   ]
+  },
+  {
+   "lemma": "قَوْم",
+   "root": "قوم",
+   "category": "people",
+   "ms": [
+    "kaum"
+   ],
+   "en": [
+    "people",
+    "nation"
+   ]
+  },
+  {
+   "lemma": "أُمَّة",
+   "root": "أمم",
+   "category": "people",
+   "ms": [
+    "umat"
+   ],
+   "en": [
+    "nation",
+    "community"
+   ]
+  },
+  {
+   "lemma": "رَجُل",
+   "root": "رجل",
+   "category": "people",
+   "ms": [
+    "lelaki"
+   ],
+   "en": [
+    "man"
+   ]
+  },
+  {
+   "lemma": "امْرَأَت",
+   "root": "مرأ",
+   "category": "people",
+   "ms": [
+    "perempuan",
+    "wanita",
+    "isteri"
+   ],
+   "en": [
+    "woman",
+    "wife"
+   ]
+  },
+  {
+   "lemma": "نِساء",
+   "root": "نسو",
+   "category": "people",
+   "ms": [
+    "wanita",
+    "kaum perempuan"
+   ],
+   "en": [
+    "women"
+   ]
+  },
+  {
+   "lemma": "زَوْج",
+   "root": "زوج",
+   "category": "people",
+   "ms": [
+    "pasangan",
+    "suami",
+    "isteri"
+   ],
+   "en": [
+    "spouse",
+    "pair"
+   ]
+  },
+  {
+   "lemma": "وَلَد",
+   "root": "ولد",
+   "category": "people",
+   "ms": [
+    "anak"
+   ],
+   "en": [
+    "child"
+   ]
+  },
+  {
+   "lemma": "ابْن",
+   "root": "بني",
+   "category": "people",
+   "ms": [
+    "anak lelaki",
+    "putera"
+   ],
+   "en": [
+    "son"
+   ]
+  },
+  {
+   "lemma": "أَب",
+   "root": "أبو",
+   "category": "people",
+   "ms": [
+    "bapa",
+    "ayah"
+   ],
+   "en": [
+    "father"
+   ]
+  },
+  {
+   "lemma": "أُمّ",
+   "root": "أمم",
+   "category": "people",
+   "ms": [
+    "ibu"
+   ],
+   "en": [
+    "mother"
+   ]
+  },
+  {
+   "lemma": "أَخ",
+   "root": "أخو",
+   "category": "people",
+   "ms": [
+    "saudara"
+   ],
+   "en": [
+    "brother"
+   ]
+  },
+  {
+   "lemma": "يَتِيم",
+   "root": "يتم",
+   "category": "people",
+   "ms": [
+    "anak yatim"
+   ],
+   "en": [
+    "orphan"
+   ]
+  },
+  {
+   "lemma": "مِسْكِين",
+   "root": "سكن",
+   "category": "people",
+   "ms": [
+    "miskin"
+   ],
+   "en": [
+    "needy"
+   ]
+  },
+  {
+   "lemma": "فَقِير",
+   "root": "فقر",
+   "category": "people",
+   "ms": [
+    "fakir",
+    "miskin"
+   ],
+   "en": [
+    "poor"
+   ]
+  },
+  {
+   "lemma": "غَنِيّ",
+   "root": "غني",
+   "category": "people",
+   "ms": [
+    "kaya"
+   ],
+   "en": [
+    "rich"
+   ]
+  },
+  {
+   "lemma": "عَدُوّ",
+   "root": "عدو",
+   "category": "people",
+   "ms": [
+    "musuh"
+   ],
+   "en": [
+    "enemy"
+   ]
+  },
+  {
+   "lemma": "وَلِيّ",
+   "root": "ولي",
+   "category": "people",
+   "ms": [
+    "wali",
+    "pelindung"
+   ],
+   "en": [
+    "protector",
+    "ally"
+   ]
+  },
+  {
+   "lemma": "مال",
+   "root": "مول",
+   "category": "society",
+   "ms": [
+    "harta"
+   ],
+   "en": [
+    "wealth"
+   ]
+  },
+  {
+   "lemma": "رِزْق",
+   "root": "رزق",
+   "category": "society",
+   "ms": [
+    "rezeki"
+   ],
+   "en": [
+    "provision"
+   ]
+  },
+  {
+   "lemma": "بَيْت",
+   "root": "بيت",
+   "category": "society",
+   "ms": [
+    "rumah"
+   ],
+   "en": [
+    "house"
+   ]
+  },
+  {
+   "lemma": "قَرْيَة",
+   "root": "قري",
+   "category": "society",
+   "ms": [
+    "kampung",
+    "negeri"
+   ],
+   "en": [
+    "town"
+   ]
+  },
+  {
+   "lemma": "مُلْك",
+   "root": "ملك",
+   "category": "society",
+   "ms": [
+    "kerajaan",
+    "pemilikan"
+   ],
+   "en": [
+    "dominion",
+    "kingdom"
+   ]
+  },
+  {
+   "lemma": "حُكْم",
+   "root": "حكم",
+   "category": "society",
+   "ms": [
+    "hukum",
+    "keputusan"
+   ],
+   "en": [
+    "judgement",
+    "rule"
+   ]
+  },
+  {
+   "lemma": "قَتَلَ",
+   "root": "قتل",
+   "category": "society",
+   "ms": [
+    "membunuh"
+   ],
+   "en": [
+    "kill"
+   ]
+  },
+  {
+   "lemma": "قاتَلَ",
+   "root": "قتل",
+   "category": "society",
+   "ms": [
+    "berperang"
+   ],
+   "en": [
+    "fight"
+   ]
+  },
+  {
+   "lemma": "حَرْب",
+   "root": "حرب",
+   "category": "society",
+   "ms": [
+    "perang"
+   ],
+   "en": [
+    "war"
+   ]
+  },
+  {
+   "lemma": "عَهْد",
+   "root": "عهد",
+   "category": "society",
+   "ms": [
+    "perjanjian"
+   ],
+   "en": [
+    "covenant"
+   ]
+  },
+  {
+   "lemma": "قَلْب",
+   "root": "قلب",
+   "category": "body",
+   "ms": [
+    "hati"
+   ],
+   "en": [
+    "heart"
+   ]
+  },
+  {
+   "lemma": "نَفْس",
+   "root": "نفس",
+   "category": "body",
+   "ms": [
+    "diri",
+    "jiwa",
+    "nafsu"
+   ],
+   "en": [
+    "soul",
+    "self"
+   ]
+  },
+  {
+   "lemma": "عَيْن",
+   "root": "عين",
+   "category": "body",
+   "ms": [
+    "mata"
+   ],
+   "en": [
+    "eye"
+   ]
+  },
+  {
+   "lemma": "يَد",
+   "root": "يدي",
+   "category": "body",
+   "ms": [
+    "tangan"
+   ],
+   "en": [
+    "hand"
+   ]
+  },
+  {
+   "lemma": "وَجْه",
+   "root": "وجه",
+   "category": "body",
+   "ms": [
+    "wajah",
+    "muka"
+   ],
+   "en": [
+    "face"
+   ]
+  },
+  {
+   "lemma": "صَدْر",
+   "root": "صدر",
+   "category": "body",
+   "ms": [
+    "dada"
+   ],
+   "en": [
+    "chest"
+   ]
+  },
+  {
+   "lemma": "لِسان",
+   "root": "لسن",
+   "category": "body",
+   "ms": [
+    "lidah",
+    "bahasa"
+   ],
+   "en": [
+    "tongue",
+    "language"
+   ]
+  },
+  {
+   "lemma": "سَمْع",
+   "root": "سمع",
+   "category": "body",
+   "ms": [
+    "pendengaran"
+   ],
+   "en": [
+    "hearing"
+   ]
+  },
+  {
+   "lemma": "بَصَر",
+   "root": "بصر",
+   "category": "body",
+   "ms": [
+    "penglihatan"
+   ],
+   "en": [
+    "sight"
+   ]
+  }
+ ]
+}
