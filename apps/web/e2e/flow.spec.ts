@@ -107,7 +107,27 @@ test('ask: Arabic input matches by letters, and invalid permalink values are ign
   await expect(page.getByTestId('ask-count')).toHaveCount(0)
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
+test('discover: every module shows its result next to a baseline', async ({ page }) => {
+  await page.goto('/#/discover')
+  await expect(page.getByTestId('pairs-equal-default')).toHaveText('1 / 24')
+
+  await page.getByTestId('discover-tab-rhyme').click()
+  await expect(page.getByTestId('rhyme-strip').getByRole('button')).toHaveCount(114)
+  await expect(page.getByTestId('rhyme-same')).toContainText('%')
+
+  await page.getByTestId('discover-tab-ring').click()
+  await page.getByTestId('ring-surah').selectOption('11')
+  await expect(page).toHaveURL(/m=ring&s=11/)
+  await expect(page.getByTestId('ring-observed')).toBeVisible()
+
+  await page.getByTestId('discover-tab-adjacent').click()
+  await expect(page.getByTestId('adjacent-distance').locator('li')).toHaveCount(8)
+
+  await page.getByTestId('discover-tab-letters').click()
+  await expect(page.getByTestId('letters-table').locator('tbody tr')).toHaveCount(29)
+})
+
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

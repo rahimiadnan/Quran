@@ -10,6 +10,7 @@
     "learn": "Learn",
     "claims": "Claims",
     "ask": "Ask",
+    "discover": "Discover",
     "lab": "Formula Lab",
     "kursi": "Ayat al-Kursi",
     "timeline": "History",
@@ -56,6 +57,10 @@
       "ask": {
         "title": "Ask",
         "desc": "Build your own counting question."
+      },
+      "discover": {
+        "title": "Discover",
+        "desc": "Patterns with random baselines: rhyme, rings, letters."
       }
     }
   },
@@ -180,6 +185,78 @@
       "family": "Family",
       "society": "Society",
       "body": "Body"
+    }
+  },
+  "discover": {
+    "title": "Discover",
+    "lead": "Patterns you can explore yourself. Each one is compared with a random baseline, so you can judge whether it is unusual.",
+    "caveat": "Exploration, not claims: when many patterns are tested, about 1 in 20 will look \"significant\" by chance alone.",
+    "surah": "Surah",
+    "tabs": {
+      "pairs": "Word pairs",
+      "rhyme": "Verse-ending rhyme",
+      "ring": "Ring structure",
+      "adjacent": "Adjacent surahs",
+      "letters": "Muqattaʿat letters"
+    },
+    "pairs": {
+      "title": "Are opposite pairs balanced?",
+      "lead": "24 control pairs (e.g. night/day) counted with {{recipes}} recipes. Baseline: every pair of lemmas that occur at least {{min}} times with counts within a factor of 2.",
+      "equalDefault": "Exactly equal (default recipe)",
+      "equalSome": "Equal under at least 1 of {{recipes}} recipes",
+      "vsRandom": "Comparable random pairs: {{p}}",
+      "verdict": "Control pairs are exactly equal in {{a}} of cases, or {{b}} if we may choose the recipe — about the same as random pairs ({{c}}). More recipe choices = more \"balances\".",
+      "pair": "Pair",
+      "defaultCounts": "Counts (default)",
+      "recipesEqual": "Recipes with equal counts (of {{recipes}})"
+    },
+    "rhyme": {
+      "title": "The last letter of every verse",
+      "lead": "The last written letter of each verse (Tanzil text, marks removed). Baseline: the same verses in random order within the same surah.",
+      "sameNext": "Consecutive verses with the same final letter",
+      "shuffled": "If shuffled: {{p}}",
+      "topLetter": "Verses ending in {{l}}",
+      "wordFinal": "Other words ending in this letter: {{p}}",
+      "verdict": "Verse-ending rhyme (fawasil) is clearly above the baseline. This is a well-known feature of Quranic style, not a numerical pattern.",
+      "distribution": "Verse-final letters vs. other word-final letters",
+      "legend": "Top bar: verse endings. Bottom bar: other word endings.",
+      "strip": "114 surahs: brighter = more verses share one final letter",
+      "stripLegend": "Pick a cell to see that surah's sequence of final letters.",
+      "cell": "Surah {{s}}: {{l}} {{p}}",
+      "selected": "Surah {{s}} ({{n}} verses): most common final letter {{l}} ({{p}})."
+    },
+    "ring": {
+      "title": "Does verse i mirror verse n+1−i?",
+      "lead": "Ring score: average shared lemmas (nouns and verbs) between the first & last verse, second & second-last, and so on. Baseline: {{trials}} random orders of the same verses.",
+      "aria": "Observed score {{o}}; 95% random range {{lo}} to {{hi}}",
+      "legend": "Dot: actual score. Band: 95% of random orders.",
+      "observed": "Actual score",
+      "range": "95% random range",
+      "p": "p-value",
+      "summary": "Across all surahs with at least {{min}} verses: {{above}} of {{total}} have p ≤ 0.05. By chance alone we expect about {{expected}}.",
+      "list": "Those surahs:"
+    },
+    "adjacent": {
+      "title": "Do neighbouring surahs share vocabulary?",
+      "lead": "Similarity = shared lemmas ÷ all lemmas (nouns and verbs). Surahs are roughly ordered longest first, and surahs of similar length share more words — so we also compare against surahs of similar size.",
+      "distance": "Distance {{d}}",
+      "allPairs": "All pairs",
+      "percentile": "Neighbour vs. all other surahs",
+      "percentileSized": "Neighbour vs. surahs of similar size",
+      "expected": "Average percentile; 50% = no neighbour effect",
+      "verdict": "Neighbours look similar ({{a}}), but mostly because of size. After controlling for size a modest effect remains ({{b}}), consistent with known thematic groups such as the Ha-Mim surahs."
+    },
+    "letters": {
+      "title": "Are the opening letters more frequent in their surah?",
+      "lead": "29 surahs open with disjointed letters (e.g. ق, ن, الم). For each letter: its share in that surah vs. the whole Quran, and the surah's rank among all 114. Tanzil written letters; alif includes hamza forms.",
+      "above": "Letters above their Quran-wide share in their surah",
+      "aboveExpected": "With no link, about half",
+      "medianRank": "Median rank of the surah",
+      "rankExpected": "With no link, about {{r}}",
+      "verdict": "Overall close to chance. A few cases stand out (e.g. ق in Surah 50, ن in Surah 68), but with 78 comparisons a few standouts are expected.",
+      "initials": "Letters",
+      "perLetter": "Ratio to average · rank",
+      "legend": "×1.00 = same as the Quran-wide share. #1 = highest share among 114 surahs. Gold = top 10."
     }
   },
   "reasons": {
@@ -334,7 +411,7 @@
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 5: Ask",
+    "phase": "Phase 6: Discover",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   }
 }

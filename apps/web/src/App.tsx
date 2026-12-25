@@ -4,6 +4,7 @@ import { useRoute } from './lib/router'
 import { Ask } from './pages/Ask'
 import { ClaimDetail } from './pages/ClaimDetail'
 import { ClaimsWall } from './pages/ClaimsWall'
+import { Discover } from './pages/Discover'
 import { FormulaLab } from './pages/FormulaLab'
 import { Home } from './pages/Home'
 import { Kursi } from './pages/Kursi'
@@ -25,6 +26,8 @@ function Page() {
       return <ClaimDetail key={path[1]} id={path[1] ?? ''} />
     case 'ask':
       return <Ask />
+    case 'discover':
+      return <Discover />
     case 'lab':
       return <FormulaLab />
     case 'kursi':

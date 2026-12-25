@@ -1,6 +1,11 @@
 # Changelog
 
 ## Unreleased
+### Phase 6 — Teroka / Discover (#7)
+- `#/discover` with five modules, each next to a baseline and a plain-language verdict: word pairs under 12 recipes vs all comparable lemma pairs; verse-ending rhyme vs shuffled order (with a 114-surah strip); ring structure vs 200 seeded shuffles per surah, summarised across surahs; adjacent-surah vocabulary similarity, controlled for size; Muqaṭṭaʿāt letter shares and ranks.
+- Findings on the pinned data: pairs balance about as often as random pairs; rhyme is well above baseline (a known stylistic feature); ring hits match chance; neighbour similarity is mostly size with a modest remainder; opening letters are close to chance overall (ق in 50 and ن in 68 stand out).
+- Tests: pair table vs recipe engine, deterministic ring test, and guards that keep each verdict text true for the data.
+
 ### Phase 5 — Tanya / Ask (#6)
 - `data/curated/ask_dictionary.json`: 233 everyday Malay/English keywords → exact QAC lemmas in 15 themes, reviewed by the project owner; usage notes where everyday Malay differs from the Quranic sense (e.g. fitnah). QAC citation forms are kept (e.g. عَقَلُ, أَحْبَبْ); "al-akhirah" is counted under آخِر as QAC lemmatises it.
 - `#/ask`: search in Malay, English or Arabic (marks optional; Arabic matches any corpus lemma by letters or root), theme browser, lemma/whole-root choice, recipe toggles, animated count, surah barcode, root family, evidence list and a validated permalink.

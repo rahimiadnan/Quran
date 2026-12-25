@@ -137,7 +137,7 @@ Tone: write "Kiraan ini tidak menghasilkan 365 menggunakan resipi yang dinyataka
 **Later**
 - Phase 4 (done): Tawafuq Map — Atlas heatmap, Pages viewer, 3D needle stack, Statistics with random baselines and a multiple-comparison summary. See `docs/issues/05-phase4-tawafuq-map.md`.
 - Phase 5 (done): Tanya (Ask) — keyword dictionary (Malay/English → QAC lemma), Arabic lemma/root search, theme browser, recipe toggles, evidence and permalink. Saving as a community claim is deferred (needs a backend). See `docs/issues/06-phase5-ask.md`.
-- Phase 6: Discover — antonym scanner, verse-ending rhyme map, ring detector, adjacent-surah similarity, prophet-name alignment, Muqaṭṭaʿāt frequencies.
+- Phase 6 (done): Teroka (Discover) — word pairs under 12 recipes, verse-ending rhyme map, ring detector, adjacent-surah similarity (size-controlled), Muqaṭṭaʿāt letter frequencies; each with a baseline. Prophet-name alignment deferred. See `docs/issues/07-phase6-discover.md`.
 
 ## 10. Tech stack
 - React + Vite + TypeScript, Tailwind CSS; charts are hand-written SVG (D3 not needed so far); Three.js or CSS 3D (Phase 4).

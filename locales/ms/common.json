@@ -10,6 +10,7 @@
     "learn": "Belajar",
     "claims": "Dakwaan",
     "ask": "Tanya",
+    "discover": "Teroka",
     "lab": "Makmal Formula",
     "kursi": "Ayat Kursi",
     "timeline": "Sejarah",
@@ -56,6 +57,10 @@
       "ask": {
         "title": "Tanya",
         "desc": "Bina soalan kiraan anda sendiri."
+      },
+      "discover": {
+        "title": "Teroka",
+        "desc": "Corak dengan garis dasar rawak: rima, cincin, huruf."
       }
     }
   },
@@ -180,6 +185,78 @@
       "family": "Keluarga",
       "society": "Masyarakat",
       "body": "Tubuh"
+    }
+  },
+  "discover": {
+    "title": "Teroka",
+    "lead": "Corak yang boleh anda teroka sendiri. Setiap satu dibandingkan dengan garis dasar rawak, supaya anda boleh menilai sama ada ia luar biasa.",
+    "caveat": "Penerokaan, bukan dakwaan: apabila banyak corak diuji, kira-kira 1 daripada 20 akan kelihatan \"signifikan\" secara kebetulan.",
+    "surah": "Surah",
+    "tabs": {
+      "pairs": "Pasangan kata",
+      "rhyme": "Rima hujung ayat",
+      "ring": "Struktur cincin",
+      "adjacent": "Surah berjiran",
+      "letters": "Huruf Muqattaʿat"
+    },
+    "pairs": {
+      "title": "Adakah pasangan berlawanan seimbang?",
+      "lead": "24 pasangan kawalan (cth. malam/siang) dikira dengan {{recipes}} resipi. Garis dasar: semua pasangan lema yang muncul sekurang-kurangnya {{min}} kali dan kiraannya tidak berbeza lebih 2 kali ganda.",
+      "equalDefault": "Sama tepat (resipi lalai)",
+      "equalSome": "Sama dalam sekurang-kurangnya 1 daripada {{recipes}} resipi",
+      "vsRandom": "Pasangan rawak setanding: {{p}}",
+      "verdict": "Pasangan kawalan sama tepat dalam {{a}} kes, atau {{b}} jika kita boleh memilih resipi — hampir sama dengan pasangan rawak ({{c}}). Lebih banyak pilihan resipi = lebih banyak \"keseimbangan\".",
+      "pair": "Pasangan",
+      "defaultCounts": "Kiraan (lalai)",
+      "recipesEqual": "Resipi yang sama (daripada {{recipes}})"
+    },
+    "rhyme": {
+      "title": "Huruf terakhir setiap ayat",
+      "lead": "Huruf bertulis terakhir setiap ayat (teks Tanzil, tanpa baris). Garis dasar: susunan ayat yang sama dirombak secara rawak dalam surah yang sama.",
+      "sameNext": "Ayat berturutan dengan huruf akhir yang sama",
+      "shuffled": "Jika susunan rawak: {{p}}",
+      "topLetter": "Ayat yang berakhir dengan {{l}}",
+      "wordFinal": "Perkataan lain yang berakhir dengan huruf ini: {{p}}",
+      "verdict": "Rima hujung ayat (fawasil) jelas melebihi garis dasar. Ini ciri gaya bahasa al-Quran yang memang terkenal, bukan corak nombor.",
+      "distribution": "Huruf akhir ayat berbanding huruf akhir perkataan lain",
+      "legend": "Bar atas: hujung ayat. Bar bawah: hujung perkataan lain.",
+      "strip": "114 surah: warna lebih terang = lebih banyak ayat berkongsi huruf akhir yang sama",
+      "stripLegend": "Pilih petak untuk melihat urutan huruf akhir surah itu.",
+      "cell": "Surah {{s}}: {{l}} {{p}}",
+      "selected": "Surah {{s}} ({{n}} ayat): huruf akhir paling kerap {{l}} ({{p}})."
+    },
+    "ring": {
+      "title": "Adakah ayat i mencerminkan ayat n+1−i?",
+      "lead": "Skor cincin: purata perkongsian lema (kata nama dan kata kerja) antara ayat pertama & terakhir, kedua & kedua terakhir, dan seterusnya. Garis dasar: {{trials}} susunan rawak ayat yang sama.",
+      "aria": "Skor diperhatikan {{o}}; julat rawak 95% {{lo}} hingga {{hi}}",
+      "legend": "Titik: skor sebenar. Jalur: 95% susunan rawak.",
+      "observed": "Skor sebenar",
+      "range": "Julat rawak 95%",
+      "p": "Nilai p",
+      "summary": "Merentas semua surah dengan sekurang-kurangnya {{min}} ayat: {{above}} daripada {{total}} mempunyai p ≤ 0.05. Secara kebetulan sahaja kita jangka kira-kira {{expected}}.",
+      "list": "Surah tersebut:"
+    },
+    "adjacent": {
+      "title": "Adakah surah berjiran berkongsi perbendaharaan kata?",
+      "lead": "Persamaan = lema dikongsi ÷ semua lema (kata nama dan kata kerja). Surah lebih kurang disusun dari panjang ke pendek, dan surah yang sama panjang berkongsi lebih banyak perkataan — jadi kita juga bandingkan dengan surah yang sama saiz.",
+      "distance": "Jarak {{d}}",
+      "allPairs": "Semua pasangan",
+      "percentile": "Jiran berbanding semua surah lain",
+      "percentileSized": "Jiran berbanding surah yang sama saiz",
+      "expected": "Persentil purata; 50% = tiada kesan jiran",
+      "verdict": "Jiran kelihatan serupa ({{a}}), tetapi kebanyakannya kerana saiz. Selepas kawalan saiz tinggal kesan sederhana ({{b}}), selaras dengan kumpulan bertema yang diketahui seperti surah Ha-Mim."
+    },
+    "letters": {
+      "title": "Adakah huruf pembuka lebih kerap dalam surahnya?",
+      "lead": "29 surah bermula dengan huruf terputus (cth. ق, ن, الم). Bagi setiap huruf: bahagiannya dalam surah itu berbanding seluruh al-Quran, dan kedudukan surah itu antara 114 surah. Huruf bertulis Tanzil; alif termasuk bentuk hamzah.",
+      "above": "Huruf di atas purata al-Quran dalam surahnya",
+      "aboveExpected": "Tanpa kaitan, kira-kira separuh",
+      "medianRank": "Kedudukan median surah",
+      "rankExpected": "Tanpa kaitan, kira-kira {{r}}",
+      "verdict": "Secara keseluruhan hampir sama dengan kebetulan. Beberapa kes menonjol (cth. ق dalam Surah 50, ن dalam Surah 68), tetapi dengan 78 perbandingan beberapa kes menonjol memang dijangka.",
+      "initials": "Huruf",
+      "perLetter": "Nisbah kepada purata · kedudukan",
+      "legend": "×1.00 = sama dengan purata al-Quran. #1 = bahagian tertinggi antara 114 surah. Emas = 10 teratas."
     }
   },
   "reasons": {
@@ -334,7 +411,7 @@
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 5: Tanya",
+    "phase": "Fasa 6: Teroka",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   }
 }
