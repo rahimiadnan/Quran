@@ -1768,19 +1768,19 @@
       },
       "checks": [],
       "declared": {
-        "verdict": "pending",
+        "verdict": "needs_external_check",
         "reason": {
-          "ms": "Akan diuji dalam Fasa 4 (Peta Tawafuq). Ujian awal pada Layout B (Madani 15 baris) berada dalam julat kebetulan; susun atur Hayrat belum diuji.",
-          "en": "To be tested in Phase 4 (Tawafuq Map). A first test on Layout B (Madani 15-line) was within chance; the Hayrat layout is not yet tested.",
-          "ar": "سيُختبر في المرحلة 4 (خريطة التوافق). اختبار أولي على التخطيط B (مصحف المدينة 15 سطرًا) كان ضمن المصادفة؛ ولم يُختبر تخطيط حيرات بعد."
+          "ms": "Dakwaan ini merujuk mushaf Hayrat; data susun atur Hayrat belum tersedia [NEEDS EXTERNAL CHECK]. Dalam Layout B (Madani 15 baris), hanya sebahagian kemunculan \"Allah\" mempunyai pasangan sejajar, dan kadarnya hampir sama dengan perkataan rawak; lihat Peta Tawafuq → Statistik.",
+          "en": "This claim refers to the Hayrat mushaf; Hayrat layout data is not yet available [NEEDS EXTERNAL CHECK]. In Layout B (Madani 15-line), only a minority of \"Allah\" occurrences have an aligned partner, at rates close to random words; see Tawafuq Map → Statistics.",
+          "ar": "يخص هذا الادعاء مصحف حيرات؛ وبيانات تخطيط حيرات غير متاحة بعد [NEEDS EXTERNAL CHECK]. في التخطيط B (مصحف المدينة 15 سطرًا)، لا يملك نظيرًا متحاذيًا إلا جزء من مواضع «الله»، وبنسب قريبة من الكلمات العشوائية؛ انظر خريطة التوافق ← الإحصاءات."
         }
       },
       "chance": {
         "type": "none",
         "reason": {
-          "ms": "Garis dasar susun atur rawak dalam Fasa 4.",
-          "en": "Shuffled-layout baseline in Phase 4.",
-          "ar": "خط أساس بتخطيط عشوائي في المرحلة 4."
+          "ms": "Garis dasar perkataan rawak bagi Layout B ada dalam Peta Tawafuq → Statistik.",
+          "en": "The random-word baseline for Layout B is in Tawafuq Map → Statistics.",
+          "ar": "خط الأساس للكلمات العشوائية في التخطيط B موجود في خريطة التوافق ← الإحصاءات."
         }
       }
     }

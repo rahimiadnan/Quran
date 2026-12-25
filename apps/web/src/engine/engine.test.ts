@@ -162,7 +162,7 @@ describe('claim registry', () => {
     'math-planck': 'reproduced',
     'math-speed-of-light': 'reproduced',
     'twf-allah-2806': 'source_conflict',
-    'twf-allah-alignment': 'pending',
+    'twf-allah-alignment': 'needs_external_check',
   }
 
   it('has unique ids and covers every expected claim', () => {

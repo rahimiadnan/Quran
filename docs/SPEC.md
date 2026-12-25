@@ -135,7 +135,7 @@ Tone: write "Kiraan ini tidak menghasilkan 365 menggunakan resipi yang dinyataka
 - **Tawafuq teaser**: 3 curated Layout B spreads with glowing alignment lines and an honest caption.
 
 **Later**
-- Phase 4: Tawafuq Map — 604-cell Atlas heatmap, Page Spread, Isometric Stack ("needle"), alignment detector with tolerance slider and shuffled baseline.
+- Phase 4 (done): Tawafuq Map — Atlas heatmap, Pages viewer, 3D needle stack, Statistics with random baselines and a multiple-comparison summary. See `docs/issues/05-phase4-tawafuq-map.md`.
 - Phase 5: Tanya (Ask) — guided builder and keyword dictionary; save as a community claim.
 - Phase 6: Discover — antonym scanner, verse-ending rhyme map, ring detector, adjacent-surah similarity, prophet-name alignment, Muqaṭṭaʿāt frequencies.
 

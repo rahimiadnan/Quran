@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+### Phase 4 — Tawafuq Map (#5)
+- One closed-book geometry for four alignment types: vertical, facing (1|2), back-to-back on the same leaf (2|3) and a needle through up to 6 pages; shared by the build (`scripts/tawafuq-stats.mjs`) and the browser (`apps/web/src/tawafuq/align.ts`), with matching tests.
+- Build-time statistics for 21 words (`data/curated/tawafuq_words.json`): observed alignment vs. a seeded random-word baseline (200 trials, 95% range) at 2% and 4% tolerance, plus per-page density; cached by input hash (`tawafuq_map.json`).
+- `#/tawafuq` map hub: Atlas of all 604 pages, Pages viewer for any spread (alignment lines, cross-page rings, TWF presets), 3D needle stack (Three.js, lazy-loaded), and Statistics with an all-words matrix and a multiple-comparison summary.
+- Finding (Layout B): most comparisons are within the random range; the few above it include the control word قال, consistent with what chance and text structure would produce. TWF's claim concerns the Hayrat mushaf and still needs Hayrat layout data; `twf-allah-alignment` is now "Needs external check".
+
 ### Polish
 - CI: GitHub Actions moved to v7 (Node 24 runtime); removes the Node.js 20 deprecation warning.
 - Arabic (`ar`) added to every claim title, note, reason and variant label in `data/claims.json`, and to the control-pair labels; a test enforces MS/EN/AR completeness. The ℏ claim's outdated "Phase 3" note was corrected.

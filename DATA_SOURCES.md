@@ -32,7 +32,8 @@ Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 | `data/control_pairs.json` | 24 opposite/complementary word pairs chosen by this project as a Chance Meter control set |
 | `data/curated/ayat_kursi.json` | Sentence boundaries of 2:255 for the ring diagram, curated from the article's description |
 | `data/curated/golden_age.json` | Golden Age mathematicians as described in the article (not verified; [NEEDS EXTERNAL CHECK]) |
-| `data/curated/tawafuq_teaser.json` | Layout B spreads for passages discussed by TWF, highlight lemmas and baseline settings |
+| `data/curated/tawafuq_teaser.json` | Layout B spreads for passages discussed by TWF (presets in the Tawafuq Map) |
+| `data/curated/tawafuq_words.json` | Words analysed on the Tawafuq Map (exact QAC lemmas), tolerances and baseline settings |
 
 ## Evaluated, not used
 | Dataset | Reason |
