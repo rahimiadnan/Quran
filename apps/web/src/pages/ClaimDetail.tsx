@@ -112,6 +112,14 @@ function Detail({ corpus, claim }: { corpus: Corpus; claim: Claim }) {
         <p className="mt-2 text-sm text-muted">
           — {t(`sources.${claim.source}`)}
           {claim.page && `, ${t('common.sourcePage', { page: claim.page })}`}
+          {claim.url && (
+            <>
+              {' · '}
+              <a href={claim.url} target="_blank" rel="noopener noreferrer" className="break-all text-teal underline" dir="ltr">
+                {claim.url}
+              </a>
+            </>
+          )}
         </p>
         {claim.declared && <p className="mt-3 rounded-xl bg-white/5 p-3 text-sm">{loc(claim.declared.reason, lang)}</p>}
         {official.flags.some((f) => f.reason) && (

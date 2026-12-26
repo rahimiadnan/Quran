@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { LANGUAGES } from '../i18n'
 import { href, useRoute } from '../lib/router'
 
-const NAV = ['learn', 'claims', 'ask', 'discover', 'lab', 'kursi', 'tawafuq', 'timeline'] as const
+const NAV = ['learn', 'claims', 'ask', 'discover', 'scan', 'signs', 'lab', 'kursi', 'tawafuq', 'timeline'] as const
 
 export function Layout({ children }: { children: ReactNode }) {
   const { t, i18n } = useTranslation()

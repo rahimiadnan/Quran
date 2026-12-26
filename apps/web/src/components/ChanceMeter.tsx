@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { ChanceResult } from '../engine'
 import { fmt, fmtSci, loc, useLang } from '../lib/format'
+import { href } from '../lib/router'
 
 const pct = (x: number, lang: 'ms' | 'en' | 'ar') => fmt(x * 100, lang, 2)
 
@@ -49,6 +50,28 @@ export function ChanceMeter({ chance }: { chance: ChanceResult }) {
               </li>
             ))}
           </ul>
+        </div>
+      )
+    case 'distance_hits':
+      return (
+        <div className="space-y-2 text-sm">
+          <p>{t('chance.distance_hits', { value: fmt(chance.value, lang), count: fmt(chance.count, lang), scope: chance.scope === 'all' ? t('scan.inQuran') : t('scan.inSurah', { s: chance.scope }), tokens: fmt(chance.tokens, lang), mean: fmt(chance.neighbourMean, lang, 1) })}</p>
+          <a href={href('scan', { m: 'hunt', n: String(chance.value), s: String(chance.scope) })} className="text-teal underline">
+            {t('chance.openScanner')}
+          </a>
+        </div>
+      )
+    case 'ratio_hits':
+      return (
+        <div className="space-y-2 text-sm">
+          <Meter share={chance.randomShare} />
+          <p>{t('chance.ratio_hits', { count: chance.hits.length, total: fmt(chance.total, lang), target: chance.target, tol: fmt(chance.relTolerance * 100, lang, 2), p: fmt(chance.randomShare * 100, lang, 1) })}</p>
+          <p className="font-mono text-xs text-muted" dir="ltr">
+            {chance.hits.slice(0, 8).map((h) => `${h.a}/${h.b} = ${h.ratio.toFixed(4)}`).join(' · ')}
+          </p>
+          <a href={href('scan', { m: 'ratio', x: String(chance.target), tol: String(Number((chance.relTolerance * 100).toPrecision(6))), set: chance.set })} className="text-teal underline">
+            {t('chance.openScanner')}
+          </a>
         </div>
       )
     case 'none':

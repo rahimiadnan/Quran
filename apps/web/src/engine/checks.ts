@@ -1,4 +1,5 @@
 import { evaluate } from './arith'
+import { parseRef, wordDistance } from './distance'
 import { gravity, matchingSignificantDigits, planck } from './formulas'
 import { runRecipe } from './recipe'
 import { letterPosition, normalize, skeletonLetters } from './text'
@@ -204,6 +205,23 @@ export function runCheck(corpus: Corpus, check: Check): CheckResult {
         expected: check.claimedDigits,
         detail: { value: check.value, reference: check.reference },
       }
+    }
+    case 'word_distance': {
+      const a = parseRef(check.a)
+      const b = parseRef(check.b)
+      const v = a && b ? wordDistance(corpus, a, b, check.unit, check) : null
+      return {
+        type: check.type,
+        pass: v === check.expected,
+        value: v ?? '—',
+        expected: check.expected,
+        detail: { a: check.a, b: check.b, unit: check.unit, position: check.position, spaces: check.spaces, small: check.small, basmala: check.basmala },
+      }
+    }
+    case 'word_root': {
+      const w = corpus.words.find((x) => x.surah === check.surah && x.ayah === check.ayah && x.word === check.word)
+      const v = w?.root ?? '—'
+      return { type: check.type, pass: v === check.expected, value: v, expected: check.expected, detail: { ref: `${check.surah}:${check.ayah}:${check.word}`, form: w?.form } }
     }
   }
 }

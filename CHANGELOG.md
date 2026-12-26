@@ -1,6 +1,13 @@
 # Changelog
 
 ## Unreleased
+### Phase 7 — Ayat & Sains / Signs & Science, Pengimbas / Scanner (#8)
+- `data/curated/signs.json`: 45 signs (the 44 cards of dailymuslim.org/quran-miracles plus aṭ-Ṭāriq 86:1–3), written in our own words: the modern claim, the classical reading and a label (14 descriptive, 27 interpretive, 4 disputed). Each links to its source and to quran.com.
+- `#/signs` and `#/signs/<id>`: filters by field and label; the verse text (verbatim Tanzil) with the key root highlighted, the Malay/English translation, and live root statistics with links into Tanya.
+- `#/scan`: distance between any two words in letters (24 recipes: position × small letters × spaces × Basmala), words and verses; the number hunter (pairs exactly N apart in a surah or the whole Quran, next to the 20 neighbouring numbers); the ratio checker (surah numbers, verse counts or word counts within a tolerance, with a random-target baseline).
+- Claims: `web-sirius-861` (not reproduced: 860, range 854–1,144; 27 other pairs in surah 53 are 861 apart), `web-sirius-radius` (91/53 is 0.35% from 1.711; 27 surah pairs as close, 77/45 closer) and `web-tariq-root` (root ط ر ق confirmed, meaning explained). New source `WEB` with a per-claim URL; new checks `word_distance` and `word_root`; new chance tests `distance_hits` and `ratio_hits`. `math-golden-ratio` now has its baseline: among surah numbers alone, 89/55 is as close to φ as the claimed 114/70.449.
+- Tests: the hunter's binary search against brute force for every unit and position, Sirius anchors, ratio baseline, every sign's root found in its passage.
+
 ### Phase 6 — Teroka / Discover (#7)
 - `#/discover` with five modules, each next to a baseline and a plain-language verdict: word pairs under 12 recipes vs all comparable lemma pairs; verse-ending rhyme vs shuffled order (with a 114-surah strip); ring structure vs 200 seeded shuffles per surah, summarised across surahs; adjacent-surah vocabulary similarity, controlled for size; Muqaṭṭaʿāt letter shares and ranks.
 - Findings on the pinned data: pairs balance about as often as random pairs; rhyme is well above baseline (a known stylistic feature); ring hits match chance; neighbour similarity is mostly size with a modest remainder; opening letters are close to chance overall (ق in 50 and ن in 68 stand out).

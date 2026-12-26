@@ -30,6 +30,7 @@ Core principle: **show your work.** Every number links to its recipe and to ever
 | `ART` | The article supplied by the project owner (number 19, word balances, Surah 112, Golden Age mathematicians) |
 | `MATH` | Al-Faqih (2024), *The Divine Blueprint…*, JQSR 5(1) 80–103 — `math quran.pdf` |
 | `TWF` | Hussain (2023), *Tawafuq (Miraculous Visual Alignments) in the Quran*, Al-Afkar 6(4) 735–752 — `alignment quran tawaquf.pdf` |
+| `WEB` | Web articles; each claim carries its own `url` (Phase 7: miracles-of-quran.com on Sirius, questionsonislam.com on aṭ-Ṭāriq) |
 
 Rules:
 - Do not cite external studies from memory. Claims that need outside facts are tagged **[NEEDS EXTERNAL CHECK]**.
@@ -138,6 +139,7 @@ Tone: write "Kiraan ini tidak menghasilkan 365 menggunakan resipi yang dinyataka
 - Phase 4 (done): Tawafuq Map — Atlas heatmap, Pages viewer, 3D needle stack, Statistics with random baselines and a multiple-comparison summary. See `docs/issues/05-phase4-tawafuq-map.md`.
 - Phase 5 (done): Tanya (Ask) — keyword dictionary (Malay/English → QAC lemma), Arabic lemma/root search, theme browser, recipe toggles, evidence and permalink. Saving as a community claim is deferred (needs a backend). See `docs/issues/06-phase5-ask.md`.
 - Phase 6 (done): Teroka (Discover) — word pairs under 12 recipes, verse-ending rhyme map, ring detector, adjacent-surah similarity (size-controlled), Muqaṭṭaʿāt letter frequencies; each with a baseline. Prophet-name alignment deferred. See `docs/issues/07-phase6-discover.md`.
+- Phase 7 (done): Ayat & Sains (Signs & Science) — 45 verses often linked to science (the 44 Daily Muslim cards plus aṭ-Ṭāriq), in our own words, with the classical reading and an honest label (descriptive / interpretive / disputed); verse text and root statistics are live. Pengimbas Jarak (Distance Scanner) — letters, words and verses between any two words under 24 letter recipes, a number hunter (how many other pairs give the same number) and a ratio checker for surah numbers, verse counts and word counts. Three WEB claims added. See `docs/issues/08-phase7-signs-scanner.md`.
 
 ## 10. Tech stack
 - React + Vite + TypeScript, Tailwind CSS; charts are hand-written SVG (D3 not needed so far); Three.js or CSS 3D (Phase 4).

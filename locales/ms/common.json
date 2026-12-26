@@ -14,7 +14,9 @@
     "lab": "Makmal Formula",
     "kursi": "Ayat Kursi",
     "timeline": "Sejarah",
-    "tawafuq": "Peta Tawafuq"
+    "tawafuq": "Peta Tawafuq",
+    "scan": "Pengimbas",
+    "signs": "Ayat & Sains"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -36,7 +38,8 @@
   "sources": {
     "ART": "Artikel",
     "MATH": "Al-Faqih (2024)",
-    "TWF": "Hussain (2023)"
+    "TWF": "Hussain (2023)",
+    "WEB": "Artikel web"
   },
   "home": {
     "title": "Tunjukkan kiraannya.",
@@ -61,6 +64,14 @@
       "discover": {
         "title": "Teroka",
         "desc": "Corak dengan garis dasar rawak: rima, cincin, huruf."
+      },
+      "scan": {
+        "title": "Imbas",
+        "desc": "Jarak huruf antara mana-mana dua perkataan, dengan garis dasar."
+      },
+      "signs": {
+        "title": "Ayat & Sains",
+        "desc": "45 dakwaan sains, dengan label jujur dan bacaan klasik."
       }
     }
   },
@@ -293,7 +304,9 @@
     "structure": "Struktur",
     "golden_ratio": "Nisbah emas",
     "constants": "Pemalar fizik",
-    "tawafuq": "Tawafuq"
+    "tawafuq": "Tawafuq",
+    "distance": "Jarak perkataan",
+    "language": "Bahasa"
   },
   "check": {
     "count": "Kiraan perkataan",
@@ -311,7 +324,9 @@
     "formula_g": "Formula G",
     "formula_h": "Formula ℏ",
     "sig_figs": "Angka bererti yang sepadan",
-    "ayah_stats": "Perkataan / huruf ayat"
+    "ayah_stats": "Perkataan / huruf ayat",
+    "word_distance": "Jarak antara dua perkataan",
+    "word_root": "Akar perkataan (QAC)"
   },
   "chance": {
     "divisible": "Sebarang nombor rawak mempunyai peluang 1 dalam {{by}} ({{p}}%) untuk boleh dibahagi dengan {{by}}.",
@@ -319,7 +334,10 @@
     "pair": "Dalam set kawalan {{total}} pasangan perkataan berlawanan, {{balanced}} ({{share}}%) mempunyai kiraan yang sama.",
     "spread": "Resipi munasabah memberi {{n}} jawapan berbeza: {{values}}.",
     "sensitivity": "Kepekaan G apabila satu input berubah sedikit:",
-    "none": "Tiada ujian kebetulan"
+    "none": "Tiada ujian kebetulan",
+    "distance_hits": "{{count}} pasangan perkataan {{scope}} juga berjarak tepat {{value}} ({{tokens}} perkataan dalam skop). Nombor berdekatan purata {{mean}} pasangan.",
+    "ratio_hits": "{{count}} daripada {{total}} nisbah nombor surah berada dalam ±{{tol}}% daripada {{target}}. {{p}}% nilai rawak di sekitarnya juga menemui padanan.",
+    "openScanner": "Buka dalam Pengimbas"
   },
   "barcode": {
     "title": "Taburan merentas 114 surah",
@@ -411,7 +429,122 @@
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 6: Teroka",
+    "phase": "Fasa 7: Ayat & Sains, Pengimbas",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
+  },
+  "signs": {
+    "title": "Ayat & Sains",
+    "lead": "Ayat-ayat yang sering dikaitkan dengan penemuan sains. Setiap kad menunjukkan teks ayat dan statistik akar secara langsung daripada data, dakwaan moden dalam kata-kata kami sendiri, bacaan klasik dan label yang jujur.",
+    "legend": "Maksud label",
+    "labels": {
+      "descriptive": {
+        "name": "Selari dengan pemerhatian",
+        "desc": "Ayat menggambarkan sesuatu yang boleh diperhatikan, tanpa memberi makna baru kepada perkataannya."
+      },
+      "interpretive": {
+        "name": "Tafsiran moden",
+        "desc": "Bergantung pada bacaan moden bagi sesuatu perkataan atau frasa; mufassir klasik memahaminya secara berbeza."
+      },
+      "disputed": {
+        "name": "Dipertikaikan",
+        "desc": "Bacaan itu bercanggah dengan tatabahasa, konteks atau sains."
+      }
+    },
+    "field": "Bidang",
+    "label": "Label",
+    "fields": {
+      "astronomy": "Astronomi",
+      "physics": "Fizik",
+      "mathematics": "Matematik",
+      "geology": "Geologi",
+      "meteorology": "Meteorologi",
+      "chemistry": "Kimia",
+      "biology": "Biologi",
+      "zoology": "Zoologi",
+      "physiology": "Fisiologi",
+      "embryology": "Embriologi"
+    },
+    "count": "{{n}} ayat",
+    "back": "Semua ayat",
+    "quran": "Al-Quran",
+    "passage": "Ayat",
+    "textNote": "Teks Tanzil Uthmani tanpa diubah. Perkataan berwarna emas mempunyai akar utama.",
+    "claim": "Dakwaan moden",
+    "reading": "Bacaan klasik & catatan",
+    "live": "Data langsung",
+    "rootLine": "Akar ini muncul {{count}} kali dalam {{surahs}} surah:",
+    "lemmas": "Lema bagi akar ini",
+    "askHint": "Klik lema untuk mengiranya dalam Tanya.",
+    "sources": "Sumber",
+    "sourceNote": "dakwaan asal dan rujukan saintifiknya",
+    "relatedClaim": "Lihat dakwaan berkaitan di Dinding Dakwaan"
+  },
+  "scan": {
+    "title": "Pengimbas Jarak",
+    "lead": "Kira jarak antara mana-mana dua perkataan dalam huruf, perkataan dan ayat, di bawah setiap resipi kiraan. Kemudian semak berapa banyak pasangan lain memberi nombor yang sama.",
+    "caveat": "Dengan 77,000 perkataan, hampir setiap nombor muncul sebagai jarak antara beberapa pasangan perkataan. Padanan hanya bermakna jika ia jarang berlaku berbanding garis dasar.",
+    "tabs": {
+      "distance": "Jarak",
+      "hunt": "Pemburu nombor",
+      "ratio": "Nisbah"
+    },
+    "pick": "Pilih dua perkataan",
+    "wordA": "Perkataan A",
+    "wordB": "Perkataan B",
+    "verse": "Ayat (surah:ayat)",
+    "badVerse": "Ayat tidak wujud.",
+    "pickWord": "Pilih perkataan",
+    "example": "Contoh: dakwaan Sirius, النجم (53:1) ke الأرض (53:32).",
+    "recipe": "Resipi",
+    "position": "Kedudukan",
+    "positions": {
+      "start": "Awal A → awal B",
+      "between": "Di antara sahaja",
+      "inclusive": "Termasuk A dan B"
+    },
+    "small": "Kira huruf kecil (ٰ ۥ ۦ)",
+    "smallShort": "huruf kecil",
+    "spaces": "Kira ruang",
+    "spacesShort": "ruang",
+    "basmala": "Masukkan Basmalah awal surah",
+    "basmalaShort": "Basmalah",
+    "result": "Keputusan",
+    "units": {
+      "letters": "Huruf",
+      "words": "Perkataan",
+      "verses": "Ayat"
+    },
+    "unit": "Unit",
+    "value": "Nilai",
+    "badWord": "Perkataan tidak ditemui.",
+    "spread": "24 resipi huruf memberi {{n}} jawapan berbeza, dari {{min}} hingga {{max}}.",
+    "huntThis": "Berapa pasangan lain berjarak {{n}}?",
+    "allRecipes": "Setiap resipi",
+    "target": "Nombor sasaran",
+    "matches": "{{k}} daripada {{n}} resipi huruf memberi {{target}}.",
+    "span": "Tunjuk teks dari A ke B ({{n}} perkataan)",
+    "huntSetup": "Cari nombor",
+    "number": "Nombor",
+    "wholeQuran": "Seluruh Al-Quran",
+    "inQuran": "dalam seluruh Al-Quran",
+    "inSurah": "dalam surah {{s}}",
+    "surah": "Surah",
+    "huntResult": "pasangan perkataan berjarak tepat {{n}} ({{unit}}) {{scope}}, daripada {{tokens}} perkataan.",
+    "neighbours": "Nombor berdekatan {{from}}–{{to}}: purata {{mean}} pasangan; {{k}} daripada {{total}} mempunyai sekurang-kurangnya satu.",
+    "chartNote": "Bar emas: nombor anda. Bar lain: nombor berdekatan.",
+    "badNumber": "Masukkan nombor yang sah.",
+    "examples": "Contoh ({{n}} pertama)",
+    "ratioSetup": "Nisbah sasaran",
+    "ratioTarget": "Nilai",
+    "tolerance": "Toleransi (%)",
+    "ratioSet": "Nombor yang dibandingkan",
+    "sets": {
+      "surah": "Nombor surah",
+      "ayahs": "Bilangan ayat",
+      "words": "Bilangan perkataan"
+    },
+    "ratioHelp": "Setiap pasangan surah A/B (A ≠ B) diuji: 114 × 113 = 12,882 nisbah.",
+    "ratioResult": "daripada {{total}} nisbah berada dalam ±{{tol}}% daripada {{x}}.",
+    "ratioRandom": "Garis dasar: {{p}}% nilai rawak dalam ±20% di sekitar sasaran juga menemui sekurang-kurangnya satu padanan."
   }
 }

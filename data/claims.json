@@ -1,5 +1,5 @@
 {
-  "$comment": "Claim registry. `quote` is copied exactly from the source. Each check's `expected` is the value the source claims; the engine computes the actual value from data/build. Verdicts are computed unless `declared` (with a reason). Sources: ART = article supplied by the project owner; MATH = Al-Faqih (2024) JQSR 5(1); TWF = Hussain (2023) Al-Afkar 6(4).",
+  "$comment": "Claim registry. `quote` is copied exactly from the source. Each check's `expected` is the value the source claims; the engine computes the actual value from data/build. Verdicts are computed unless `declared` (with a reason). Sources: ART = article supplied by the project owner; MATH = Al-Faqih (2024) JQSR 5(1); TWF = Hussain (2023) Al-Afkar 6(4); WEB = web articles (url given per claim).",
   "claims": [
     {
       "id": "art-114-chapters",
@@ -1395,12 +1395,10 @@
         "ar": "الحساب صحيح؛ والقيمة تختلف عن φ (1.6180340) بنحو 0.0096%. القيمة الأبجدية 23,506,544 لم يُتحقق منها بعد: فهي تعتمد على قواعد المؤلف في عدّ الحروف."
       },
       "chance": {
-        "type": "none",
-        "reason": {
-          "ms": "Belum diuji: berapa banyak nisbah mudah daripada nombor Al-Quran jatuh hampir φ secara kebetulan (Fasa 6).",
-          "en": "Not yet tested: how many simple ratios of Quran numbers land near φ by chance (Phase 6).",
-          "ar": "لم يُختبر بعد: كم نسبة بسيطة من أعداد القرآن تقع قرب φ مصادفة (المرحلة 6)."
-        }
+        "type": "ratio_hits",
+        "target": 1.6180339887,
+        "relTolerance": 0.000096,
+        "set": "surah"
       }
     },
     {
@@ -1781,6 +1779,192 @@
           "ms": "Garis dasar perkataan rawak bagi Layout B ada dalam Peta Tawafuq → Statistik.",
           "en": "The random-word baseline for Layout B is in Tawafuq Map → Statistics.",
           "ar": "خط الأساس للكلمات العشوائية في التخطيط B موجود في خريطة التوافق ← الإحصاءات."
+        }
+      }
+    },
+    {
+      "id": "web-sirius-861",
+      "source": "WEB",
+      "url": "https://www.miracles-of-quran.com/",
+      "category": "distance",
+      "quote": "It turned out that between the word \"Star\" in the first verse and the word \"Earth\" in verse 32 there are 861 letters.",
+      "title": {
+        "ms": "Sirius: 861 huruf antara \"bintang\" dan \"bumi\" (53:1 → 53:32)",
+        "en": "Sirius: 861 letters between \"star\" and \"earth\" (53:1 → 53:32)",
+        "ar": "الشعرى: 861 حرفًا بين «النجم» و«الأرض»"
+      },
+      "checks": [
+        {
+          "a": "53:1:1",
+          "b": "53:32:18",
+          "unit": "letters",
+          "position": "start",
+          "spaces": false,
+          "small": false,
+          "basmala": false,
+          "type": "word_distance",
+          "expected": 861
+        }
+      ],
+      "variants": [
+        {
+          "label": {
+            "ms": "Huruf di antara sahaja",
+            "en": "Letters strictly between",
+            "ar": "الحروف بينهما فقط"
+          },
+          "override": {
+            "params": {
+              "position": "between"
+            }
+          }
+        },
+        {
+          "label": {
+            "ms": "Termasuk kedua-dua perkataan",
+            "en": "Both words included",
+            "ar": "مع الكلمتين"
+          },
+          "override": {
+            "params": {
+              "position": "inclusive"
+            }
+          }
+        },
+        {
+          "label": {
+            "ms": "Huruf kecil (ٰ ۥ ۦ) dikira",
+            "en": "Small letters (ٰ ۥ ۦ) counted",
+            "ar": "مع الحروف الصغيرة"
+          },
+          "override": {
+            "params": {
+              "small": true
+            }
+          }
+        },
+        {
+          "label": {
+            "ms": "Huruf kecil, termasuk kedua-dua perkataan",
+            "en": "Small letters, both words included",
+            "ar": "مع الحروف الصغيرة والكلمتين"
+          },
+          "override": {
+            "params": {
+              "small": true,
+              "position": "inclusive"
+            }
+          }
+        },
+        {
+          "label": {
+            "ms": "Ruang dikira",
+            "en": "Spaces counted",
+            "ar": "مع المسافات"
+          },
+          "override": {
+            "params": {
+              "spaces": true
+            }
+          }
+        }
+      ],
+      "flags": [
+        {
+          "flag": "free_parameter",
+          "reason": {
+            "ms": "Unit dipilih selepas melihat nombor: 8.61 tahun cahaya = 861 \"senti-tahun cahaya\". Dalam parsec jaraknya 2.64; dalam km kira-kira 8.1 × 10¹³. Perkataan \"bintang\" (bukan \"Sirius\", 53:49) dan \"bumi\" juga dipilih daripada banyak pilihan.",
+            "en": "The unit was chosen after seeing the number: 8.61 light-years = 861 \"centi-light-years\". In parsecs it is 2.64; in km about 8.1 × 10¹³. The words \"star\" (not \"Sirius\", 53:49) and \"earth\" were also picked from many options.",
+            "ar": "اختيرت الوحدة بعد رؤية العدد: 8.61 سنة ضوئية = 861 «سنتي سنة ضوئية». وبالفرسخ الفلكي 2.64، وبالكيلومتر نحو 8.1 × 10¹³. واختيرت كلمتا «النجم» (لا «الشعرى» 53:49) و«الأرض» من خيارات كثيرة."
+          }
+        }
+      ],
+      "note": {
+        "ms": "Sumber menggunakan pembilang huruf kaheel7 (286099 − 285238 = 861) dengan teks dan cara kiraan yang tidak dinyatakan. Dengan teks Tanzil Uthmani kami mendapat 860; tiada satu pun daripada 24 resipi memberi 861 (julat 854–1,144). Walaupun teks lain memberi 861, terdapat 27 pasangan perkataan dalam surah 53 sahaja yang jaraknya tepat 861 huruf. Nombor berdekatan (851–871) purata 36 pasangan, jadi 861 bukan luar biasa. Cuba sendiri dalam Pengimbas.",
+        "en": "The source used the kaheel7 letter counter (286099 − 285238 = 861) with an unstated text and counting rule. With the Tanzil Uthmani text we get 860; none of 24 recipes gives 861 (range 854–1,144). Even if another text gives 861, surah 53 alone has 27 word pairs exactly 861 letters apart; nearby numbers (851–871) average 36 pairs, so 861 is ordinary. Try it yourself in the Scanner.",
+        "ar": "استخدم المصدر عدّاد حروف موقع الكحيل (286099 − 285238 = 861) بنص وطريقة عدّ غير مذكورين. بنص تنزيل العثماني نحصل على 860، ولا تعطي أيٌّ من الطرق الـ24 العدد 861 (المدى 854–1,144). وحتى لو أعطى نص آخر 861، ففي سورة النجم وحدها 27 زوجًا من الكلمات بينها 861 حرفًا بالضبط، ومتوسط الأعداد المجاورة (851–871) 36 زوجًا، فالعدد 861 عادي."
+      },
+      "chance": {
+        "type": "distance_hits",
+        "value": 861,
+        "scope": 53
+      }
+    },
+    {
+      "id": "web-sirius-radius",
+      "source": "WEB",
+      "url": "https://www.miracles-of-quran.com/",
+      "category": "constants",
+      "quote": "This ratio \"1.711\" turned-out to be the same ratio of chapter \"the sun\" / chapter \"The star\" = 91/53 = 1.71698113208",
+      "title": {
+        "ms": "Jejari Sirius 1.711 = surah 91 / surah 53",
+        "en": "Sirius radius 1.711 = surah 91 / surah 53",
+        "ar": "نصف قطر الشعرى 1.711 = 91 / 53"
+      },
+      "checks": [
+        {
+          "type": "expr",
+          "expr": "91/53",
+          "expected": 1.71698113208,
+          "tolerance": 1e-10
+        },
+        {
+          "type": "sig_figs",
+          "value": 1.71698113208,
+          "reference": 1.711,
+          "claimedDigits": 4
+        }
+      ],
+      "note": {
+        "ms": "Aritmetik betul, tetapi 1.71698 bukan \"sama\" dengan 1.711 (beza 0.35%). Pada ketepatan itu, 27 pasangan nombor surah memberi nisbah yang sama dekat, dan 77/45 = 1.7111 jauh lebih dekat. 99% nilai rawak di sekitar 1.711 juga menemui sekurang-kurangnya satu pasangan surah. Cuba dalam Pengimbas → Nisbah.",
+        "en": "The arithmetic is right, but 1.71698 is not \"the same\" as 1.711 (0.35% apart). At that tolerance, 27 pairs of surah numbers come as close, and 77/45 = 1.7111 is much closer. 99% of random values around 1.711 would also find at least one surah pair. Try it in the Scanner → Ratios.",
+        "ar": "الحساب صحيح، لكن 1.71698 ليس «مساويًا» لـ 1.711 (فرق 0.35%). وبهذه الدقة تقترب 27 نسبة بين أرقام السور، و77/45 = 1.7111 أقرب بكثير. و99% من القيم العشوائية حول 1.711 تجد زوجًا واحدًا على الأقل."
+      },
+      "chance": {
+        "type": "ratio_hits",
+        "target": 1.711,
+        "relTolerance": 0.0035,
+        "set": "surah"
+      }
+    },
+    {
+      "id": "web-tariq-root",
+      "source": "WEB",
+      "url": "https://questionsonislam.com/video/scientific-miracles-quran-20-star-knocks-door",
+      "category": "language",
+      "quote": "In fact, the word TARIQ stems from the root of the verb \"tarq\". Tarq means knocking strongly, slamming audibly.",
+      "title": {
+        "ms": "Aṭ-Ṭāriq berasal daripada akar ط ر ق (mengetuk)",
+        "en": "Aṭ-Ṭāriq comes from the root ط ر ق (to knock)",
+        "ar": "الطارق من جذر ط ر ق"
+      },
+      "checks": [
+        {
+          "type": "word_root",
+          "surah": 86,
+          "ayah": 1,
+          "word": 2,
+          "expected": "طرق"
+        },
+        {
+          "type": "word_root",
+          "surah": 86,
+          "ayah": 2,
+          "word": 4,
+          "expected": "طرق"
+        }
+      ],
+      "note": {
+        "ms": "Akar perkataan disahkan oleh Quranic Arabic Corpus. Maknanya pula perlu dibaca dengan teliti: dalam bahasa Arab klasik ṭāriq ialah \"tetamu yang datang pada waktu malam\" (dan mengetuk pintu), dan ayat 3 sendiri menjelaskannya sebagai \"bintang yang menembus\". Pulsar tidak mengeluarkan bunyi di angkasa; \"bunyi ketukan\" ialah denyutan radio yang ditukar kepada audio. Lihat Ayat & Sains.",
+        "en": "The root is confirmed by the Quranic Arabic Corpus. The meaning needs care: in classical Arabic ṭāriq is \"one who comes at night\" (and knocks), and verse 3 itself explains it as \"the piercing star\". Pulsars make no sound in space; the \"knocking sound\" is radio pulses converted to audio. See Signs & Science.",
+        "ar": "الجذر مؤكد في المدونة القرآنية العربية. أما المعنى فيحتاج إلى عناية: الطارق في العربية هو الآتي ليلًا (فيطرق الباب)، والآية الثالثة نفسها تفسّره بـ«النجم الثاقب». والنجوم النابضة لا تُصدر صوتًا في الفضاء؛ و«صوت الطرق» نبضات راديوية حُوّلت إلى صوت."
+      },
+      "chance": {
+        "type": "none",
+        "reason": {
+          "ms": "Akar perkataan ialah fakta bahasa, bukan kiraan.",
+          "en": "A word's root is a fact of language, not a count.",
+          "ar": "جذر الكلمة حقيقة لغوية لا عدّ."
         }
       }
     }

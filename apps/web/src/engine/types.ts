@@ -122,6 +122,19 @@ export type Check =
   | { type: 'formula_h'; expected: number; relTolerance: number }
   | { type: 'sig_figs'; value: number; reference: number; claimedDigits: number }
   | { type: 'ayah_stats'; surah: number; ayah: number; expected: { words: number; letters: number } }
+  | {
+      type: 'word_distance'
+      /** surah:ayah:word, word = Tanzil token in the verse (after any Basmala prefix). */
+      a: string
+      b: string
+      unit: 'letters' | 'words' | 'verses'
+      position: 'between' | 'start' | 'inclusive'
+      spaces: boolean
+      small: boolean
+      basmala: boolean
+      expected: number
+    }
+  | { type: 'word_root'; surah: number; ayah: number; word: number; expected: string }
 
 export interface CheckResult {
   type: Check['type']
@@ -147,12 +160,18 @@ export type Chance =
   | { type: 'pair_balance'; recipe: Partial<Recipe> }
   | { type: 'recipe_spread' }
   | { type: 'sensitivity_g' }
+  /** How many word pairs in scope are exactly `value` apart under the first word_distance check's recipe. */
+  | { type: 'distance_hits'; value: number; scope: number | 'all' }
+  /** How many ratios of surah values land within relTolerance of target. */
+  | { type: 'ratio_hits'; target: number; relTolerance: number; set: 'surah' | 'ayahs' | 'words' }
   | { type: 'none'; reason: Localized }
 
 export interface Claim {
   id: string
-  source: 'ART' | 'MATH' | 'TWF'
+  source: 'ART' | 'MATH' | 'TWF' | 'WEB'
   page?: number
+  /** Web address of the source (WEB claims). */
+  url?: string
   category: string
   quote: string
   title: Localized

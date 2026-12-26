@@ -28,13 +28,14 @@ Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 ## Project-authored data
 | File | Contents |
 |---|---|
-| `data/claims.json` | Claims quoted from the article (ART), Al-Faqih 2024 (MATH) and Hussain 2023 (TWF), with recipes, variants and reasons |
+| `data/claims.json` | Claims quoted from the article (ART), Al-Faqih 2024 (MATH), Hussain 2023 (TWF) and web articles (WEB, with URL), with recipes, variants and reasons |
 | `data/control_pairs.json` | 24 opposite/complementary word pairs chosen by this project as a Chance Meter control set |
 | `data/curated/ayat_kursi.json` | Sentence boundaries of 2:255 for the ring diagram, curated from the article's description |
 | `data/curated/golden_age.json` | Golden Age mathematicians as described in the article (not verified; [NEEDS EXTERNAL CHECK]) |
 | `data/curated/tawafuq_teaser.json` | Layout B spreads for passages discussed by TWF (presets in the Tawafuq Map) |
 | `data/curated/tawafuq_words.json` | Words analysed on the Tawafuq Map (exact QAC lemmas), tolerances and baseline settings |
 | `data/curated/ask_dictionary.json` | Everyday Malay/English keywords mapped to exact QAC lemmas for Tanya (Ask), with themes and usage notes; reviewed by the project owner, every lemma checked against the corpus by a test |
+| `data/curated/signs.json` | Ayat & Sains: 45 verses often linked to science. Field, verse reference and link follow the cards of dailymuslim.org/quran-miracles (and questionsonislam.com for aṭ-Ṭāriq); all wording (claim, classical reading, label) is this project's own summary. Scientific statements are summaries [NEEDS EXTERNAL CHECK against the linked sources]. A test checks every key root occurs in its passage |
 
 ## Evaluated, not used
 | Dataset | Reason |

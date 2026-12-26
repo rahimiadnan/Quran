@@ -14,7 +14,9 @@
     "lab": "Formula Lab",
     "kursi": "Ayat al-Kursi",
     "timeline": "History",
-    "tawafuq": "Tawafuq Map"
+    "tawafuq": "Tawafuq Map",
+    "scan": "Scanner",
+    "signs": "Signs & Science"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -36,7 +38,8 @@
   "sources": {
     "ART": "Article",
     "MATH": "Al-Faqih (2024)",
-    "TWF": "Hussain (2023)"
+    "TWF": "Hussain (2023)",
+    "WEB": "Web article"
   },
   "home": {
     "title": "Show the count.",
@@ -61,6 +64,14 @@
       "discover": {
         "title": "Discover",
         "desc": "Patterns with random baselines: rhyme, rings, letters."
+      },
+      "scan": {
+        "title": "Scan",
+        "desc": "Letter distance between any two words, with a baseline."
+      },
+      "signs": {
+        "title": "Signs & Science",
+        "desc": "45 science claims, with honest labels and the classical reading."
       }
     }
   },
@@ -293,7 +304,9 @@
     "structure": "Structure",
     "golden_ratio": "Golden ratio",
     "constants": "Physical constants",
-    "tawafuq": "Tawafuq"
+    "tawafuq": "Tawafuq",
+    "distance": "Word distances",
+    "language": "Language"
   },
   "check": {
     "count": "Word count",
@@ -311,7 +324,9 @@
     "formula_g": "G formula",
     "formula_h": "ℏ formula",
     "sig_figs": "Matching significant figures",
-    "ayah_stats": "Verse words / letters"
+    "ayah_stats": "Verse words / letters",
+    "word_distance": "Distance between two words",
+    "word_root": "Word root (QAC)"
   },
   "chance": {
     "divisible": "Any random number has a 1 in {{by}} ({{p}}%) chance of being divisible by {{by}}.",
@@ -319,7 +334,10 @@
     "pair": "In a control set of {{total}} opposite word pairs, {{balanced}} ({{share}}%) have equal counts.",
     "spread": "Reasonable recipes give {{n}} different answers: {{values}}.",
     "sensitivity": "How G responds when one input changes slightly:",
-    "none": "No chance test"
+    "none": "No chance test",
+    "distance_hits": "{{count}} word pairs {{scope}} are also exactly {{value}} apart ({{tokens}} words in scope). Nearby numbers average {{mean}} pairs.",
+    "ratio_hits": "{{count}} of {{total}} surah-number ratios fall within ±{{tol}}% of {{target}}. {{p}}% of random values nearby also find a match.",
+    "openScanner": "Open in the Scanner"
   },
   "barcode": {
     "title": "Spread across 114 surahs",
@@ -411,7 +429,122 @@
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 6: Discover",
+    "phase": "Phase 7: Signs & Science, Scanner",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
+  },
+  "signs": {
+    "title": "Signs & Science",
+    "lead": "Verses often linked to scientific discoveries. Each card shows the verse text and root statistics live from the data, the modern claim in our own words, the classical reading and an honest label.",
+    "legend": "What the labels mean",
+    "labels": {
+      "descriptive": {
+        "name": "Descriptive match",
+        "desc": "The verse describes something observable, without giving its words a new meaning."
+      },
+      "interpretive": {
+        "name": "Modern interpretation",
+        "desc": "Depends on a modern reading of a word or phrase; classical exegetes understood it differently."
+      },
+      "disputed": {
+        "name": "Disputed",
+        "desc": "The reading conflicts with the grammar, the context or the science."
+      }
+    },
+    "field": "Field",
+    "label": "Label",
+    "fields": {
+      "astronomy": "Astronomy",
+      "physics": "Physics",
+      "mathematics": "Mathematics",
+      "geology": "Geology",
+      "meteorology": "Meteorology",
+      "chemistry": "Chemistry",
+      "biology": "Biology",
+      "zoology": "Zoology",
+      "physiology": "Physiology",
+      "embryology": "Embryology"
+    },
+    "count": "{{n}} signs",
+    "back": "All signs",
+    "quran": "Quran",
+    "passage": "The passage",
+    "textNote": "Unchanged Tanzil Uthmani text. Gold words carry the key root.",
+    "claim": "The modern claim",
+    "reading": "Classical reading & notes",
+    "live": "Live data",
+    "rootLine": "This root occurs {{count}} times in {{surahs}} surahs:",
+    "lemmas": "Lemmas of this root",
+    "askHint": "Click a lemma to count it in Ask.",
+    "sources": "Sources",
+    "sourceNote": "the original claim and its scientific references",
+    "relatedClaim": "See the related claim on the Claims Wall"
+  },
+  "scan": {
+    "title": "Distance Scanner",
+    "lead": "Measure the distance between any two words in letters, words and verses, under every counting recipe. Then check how many other pairs give the same number.",
+    "caveat": "With 77,000 words, almost every number appears as the distance between some word pairs. A match only means something if it is rare compared with the baseline.",
+    "tabs": {
+      "distance": "Distance",
+      "hunt": "Number hunter",
+      "ratio": "Ratios"
+    },
+    "pick": "Pick two words",
+    "wordA": "Word A",
+    "wordB": "Word B",
+    "verse": "Verse (surah:verse)",
+    "badVerse": "No such verse.",
+    "pickWord": "Pick a word",
+    "example": "Example: the Sirius claim, النجم (53:1) to الأرض (53:32).",
+    "recipe": "Recipe",
+    "position": "Position",
+    "positions": {
+      "start": "Start of A → start of B",
+      "between": "Strictly between",
+      "inclusive": "Including A and B"
+    },
+    "small": "Count small letters (ٰ ۥ ۦ)",
+    "smallShort": "small letters",
+    "spaces": "Count spaces",
+    "spacesShort": "spaces",
+    "basmala": "Include the Basmala at surah starts",
+    "basmalaShort": "Basmala",
+    "result": "Result",
+    "units": {
+      "letters": "Letters",
+      "words": "Words",
+      "verses": "Verses"
+    },
+    "unit": "Unit",
+    "value": "Value",
+    "badWord": "Word not found.",
+    "spread": "The 24 letter recipes give {{n}} different answers, from {{min}} to {{max}}.",
+    "huntThis": "How many other pairs are {{n}} apart?",
+    "allRecipes": "Every recipe",
+    "target": "Target number",
+    "matches": "{{k}} of {{n}} letter recipes give {{target}}.",
+    "span": "Show the text from A to B ({{n}} words)",
+    "huntSetup": "Find a number",
+    "number": "Number",
+    "wholeQuran": "Whole Quran",
+    "inQuran": "in the whole Quran",
+    "inSurah": "in surah {{s}}",
+    "surah": "Surah",
+    "huntResult": "word pairs are exactly {{n}} ({{unit}}) apart {{scope}}, out of {{tokens}} words.",
+    "neighbours": "Nearby numbers {{from}}–{{to}}: {{mean}} pairs on average; {{k}} of {{total}} have at least one.",
+    "chartNote": "Gold bar: your number. Other bars: nearby numbers.",
+    "badNumber": "Enter a valid number.",
+    "examples": "Examples (first {{n}})",
+    "ratioSetup": "Target ratio",
+    "ratioTarget": "Value",
+    "tolerance": "Tolerance (%)",
+    "ratioSet": "Numbers compared",
+    "sets": {
+      "surah": "Surah numbers",
+      "ayahs": "Verse counts",
+      "words": "Word counts"
+    },
+    "ratioHelp": "Every pair of surahs A/B (A ≠ B) is tested: 114 × 113 = 12,882 ratios.",
+    "ratioResult": "of {{total}} ratios fall within ±{{tol}}% of {{x}}.",
+    "ratioRandom": "Baseline: {{p}}% of random values within ±20% of the target also find at least one match."
   }
 }

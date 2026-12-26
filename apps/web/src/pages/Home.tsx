@@ -9,6 +9,8 @@ const ENTRIES = [
   { key: 'map', to: 'tawafuq', ready: true },
   { key: 'ask', to: 'ask', ready: true },
   { key: 'discover', to: 'discover', ready: true },
+  { key: 'scan', to: 'scan', ready: true },
+  { key: 'signs', to: 'signs', ready: true },
 ] as const
 
 export function Home() {
@@ -33,7 +35,7 @@ export function Home() {
           {t('home.stats', { claims: CLAIMS.length, words: fmt(corpus.data.words.length, lang), ayahs: fmt(corpus.data.ayahs.length, lang) })}
         </p>
       )}
-      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {ENTRIES.map((e) => (
           <li key={e.key}>
             <Card className="h-full">

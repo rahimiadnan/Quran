@@ -1,6 +1,7 @@
+import { huntNeighbours, huntPairs, ratioHits, type RatioHit, type RatioSet } from './distance'
 import { gravity, lnDigits, q114Digits } from './formulas'
 import { runRecipe } from './recipe'
-import type { Chance, Corpus, Localized, Recipe } from './types'
+import type { Chance, Check, Corpus, Localized, Recipe } from './types'
 
 export interface ControlPair {
   a: string
@@ -19,6 +20,8 @@ export type ChanceResult =
     }
   | { type: 'recipe_spread'; values: number[]; distinct: number }
   | { type: 'sensitivity_g'; cases: { label: string; value: number; relChange: number }[] }
+  | { type: 'distance_hits'; value: number; scope: number | 'all'; count: number; tokens: number; neighbourMean: number }
+  | { type: 'ratio_hits'; target: number; relTolerance: number; set: RatioSet; hits: RatioHit[]; total: number; randomShare: number }
   | { type: 'none'; reason: Localized }
 
 export function divisibleChance(by: number, attempts?: number): ChanceResult {
@@ -52,8 +55,20 @@ export function gravitySensitivity(corpus: Corpus): ChanceResult {
   return { type: 'sensitivity_g', cases: cases.map((c) => ({ ...c, relChange: c.value / base - 1 })) }
 }
 
-export function computeChance(corpus: Corpus, chance: Chance, pairs: ControlPair[], spread: number[]): ChanceResult {
+export function computeChance(corpus: Corpus, chance: Chance, pairs: ControlPair[], spread: number[], checks: Check[] = []): ChanceResult {
   switch (chance.type) {
+    case 'distance_hits': {
+      const d = checks.find((c) => c.type === 'word_distance')
+      const unit = d?.type === 'word_distance' ? d.unit : 'letters'
+      const recipe = d?.type === 'word_distance' ? d : { position: 'start' as const, spaces: false, small: false, basmala: false }
+      const hunt = huntPairs(corpus, chance.value, unit, recipe, chance.scope)
+      const near = huntNeighbours(corpus, chance.value, unit, recipe, chance.scope)
+      return { type: 'distance_hits', value: chance.value, scope: chance.scope, count: hunt.count, tokens: hunt.tokens, neighbourMean: near.mean }
+    }
+    case 'ratio_hits': {
+      const r = ratioHits(corpus, chance.target, chance.relTolerance, chance.set)
+      return { type: 'ratio_hits', target: chance.target, relTolerance: chance.relTolerance, set: chance.set, hits: r.hits, total: r.total, randomShare: r.randomShare }
+    }
     case 'divisible':
       return divisibleChance(chance.by, chance.attempts)
     case 'pair_balance':

@@ -163,6 +163,9 @@ describe('claim registry', () => {
     'math-speed-of-light': 'reproduced',
     'twf-allah-2806': 'source_conflict',
     'twf-allah-alignment': 'needs_external_check',
+    'web-sirius-861': 'not_reproduced',
+    'web-sirius-radius': 'reproduced',
+    'web-tariq-root': 'reproduced',
   }
 
   it('has unique ids and covers every expected claim', () => {

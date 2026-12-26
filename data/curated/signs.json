@@ -1,0 +1,773 @@
+{
+  "$comment": "Ayat & Sains (Phase 7). One entry per sign, written in our own words: what is claimed today, and how the verse was read classically. 44 follow the cards of dailymuslim.org/quran-miracles (field, verse reference and link); 'tariq' follows questionsonislam.com. Verse text, translations and root statistics are computed live from data/build. label: descriptive = the verse describes something observable without new meanings for its words; interpretive = depends on a modern reading of a word or phrase; disputed = the reading conflicts with the grammar, the context or the science. Scientific statements are summaries [NEEDS EXTERNAL CHECK against the linked sources].",
+  "fields": ["astronomy", "physics", "mathematics", "geology", "meteorology", "chemistry", "biology", "zoology", "physiology", "embryology"],
+  "labels": ["descriptive", "interpretive", "disputed"],
+  "signs": [
+    {
+      "id": "stars",
+      "field": "astronomy",
+      "ref": "56:75-77",
+      "root": "نجم",
+      "label": "interpretive",
+      "title": { "ms": "Kedudukan bintang", "en": "Positions of the stars", "ar": "مواقع النجوم" },
+      "claim": {
+        "ms": "Allah bersumpah dengan \"tempat-tempat\" bintang, bukan bintang itu sendiri. Cahaya bintang mengambil masa bertahun-tahun untuk sampai, jadi kita melihat di mana bintang itu dahulu, bukan di mana ia sekarang.",
+        "en": "The oath is by the \"places\" of the stars, not the stars themselves. Starlight takes years to arrive, so we see where a star was, not where it is now."
+      },
+      "reading": {
+        "ms": "Mufassir klasik membaca mawāqiʿ sebagai tempat terbenam atau peredaran bintang. Ibn ʿAbbās juga meriwayatkan bahawa nujūm di sini ialah bahagian-bahagian Al-Quran yang diturunkan beransur-ansur.",
+        "en": "Classical exegetes read mawāqiʿ as where the stars set or their courses. Ibn ʿAbbās is also reported to read nujūm here as the instalments in which the Quran was revealed."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/stars-looking-back-in-time" }
+    },
+    {
+      "id": "red-giant",
+      "field": "astronomy",
+      "ref": "75:9",
+      "root": "شمس",
+      "label": "interpretive",
+      "title": { "ms": "Matahari menjadi gergasi merah", "en": "The Sun as a red giant", "ar": "الشمس عملاقًا أحمر" },
+      "claim": {
+        "ms": "Kira-kira 5 bilion tahun lagi Matahari akan mengembang menjadi gergasi merah dan mungkin menelan planet dalam. Ini dikaitkan dengan \"matahari dan bulan dihimpunkan\".",
+        "en": "In about 5 billion years the Sun will swell into a red giant and may engulf the inner planets. This is linked to \"the sun and the moon are joined\"."
+      },
+      "reading": {
+        "ms": "Ayat ini menggambarkan Hari Kiamat. Mufassir klasik memahaminya sebagai matahari dan bulan sama-sama hilang cahaya atau digulung (rujuk 81:1).",
+        "en": "The verse describes the Day of Resurrection. Classical exegetes understood it as both losing their light or being folded together (compare 81:1)."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/red-giant" }
+    },
+    {
+      "id": "axial-tilt",
+      "field": "astronomy",
+      "ref": "22:18",
+      "root": "سجد",
+      "label": "interpretive",
+      "title": { "ms": "Kecondongan paksi", "en": "Axial tilt", "ar": "ميل المحور" },
+      "claim": {
+        "ms": "Matahari, bulan dan bintang \"sujud\" dibaca sebagai jasad langit yang condong. Paksi Bumi condong kira-kira 23.4°.",
+        "en": "Sun, moon and stars \"prostrating\" is read as celestial bodies being tilted. Earth's axis is tilted about 23.4°."
+      },
+      "reading": {
+        "ms": "Sujud di sini difahami sebagai tunduk dan patuh kepada perintah Allah. Ia berlaku pada semua makhluk dalam ayat ini: gunung, pokok dan haiwan.",
+        "en": "Prostration here is understood as submission to God's command. It applies to everything listed in the verse: mountains, trees and animals."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/axial-tilt" }
+    },
+    {
+      "id": "tidal-locking",
+      "field": "astronomy",
+      "ref": "25:45",
+      "root": "ظلل",
+      "label": "interpretive",
+      "title": { "ms": "Kunci pasang surut", "en": "Tidal locking", "ar": "الانقفال المدّي" },
+      "claim": {
+        "ms": "\"Jika Dia mahu, Dia jadikan bayang-bayang itu tetap\" dikaitkan dengan planet yang terkunci pasang surut. Sebelah planet itu sentiasa menghadap bintangnya, jadi bayang-bayangnya tidak bergerak.",
+        "en": "\"Had He willed, He could have made the shadow still\" is linked to tidally locked planets. One side always faces the star, so shadows do not move."
+      },
+      "reading": {
+        "ms": "Ayat ini tentang bayang-bayang harian yang memanjang dan memendek dengan matahari sebagai penunjuknya. \"Tetap\" ialah gambaran kekuasaan Allah, bukan perihal planet lain.",
+        "en": "The verse is about the daily shadow lengthening and shrinking, with the sun as its guide. \"Still\" pictures God's power, not other planets."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/tidal-locking" }
+    },
+    {
+      "id": "stars-wobble",
+      "field": "astronomy",
+      "ref": "36:38",
+      "root": "جري",
+      "label": "interpretive",
+      "title": { "ms": "Matahari bergerak", "en": "The Sun moves", "ar": "الشمس تجري" },
+      "claim": {
+        "ms": "Matahari \"berjalan\". Ia mengorbit pusat galaksi dan bergoyang di sekitar pusat jisim Sistem Suria.",
+        "en": "The Sun \"runs\": it orbits the galactic centre and wobbles around the solar system's centre of mass."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahami mustaqarr sebagai tempoh yang ditetapkan atau tempat matahari berhenti. Ada hadis Abu Dharr tentang sujud matahari di bawah ʿArasy.",
+        "en": "Classical exegetes understood mustaqarr as its appointed term or resting place. There is a hadith of Abū Dharr about the sun prostrating beneath the Throne."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/stars-wobble" }
+    },
+    {
+      "id": "day-getting-longer",
+      "field": "astronomy",
+      "ref": "7:54",
+      "root": "حثث",
+      "label": "interpretive",
+      "title": { "ms": "Hari semakin panjang", "en": "Days getting longer", "ar": "اليوم يطول" },
+      "claim": {
+        "ms": "Malam dan siang yang \"mengejar dengan cepat\" dikaitkan dengan putaran Bumi yang semakin perlahan. Sehari bertambah kira-kira 2 milisaat setiap abad.",
+        "en": "Night and day \"pursuing swiftly\" is linked to Earth's slowing spin. The day lengthens by about 2 milliseconds per century."
+      },
+      "reading": {
+        "ms": "Ayat ini menggambarkan malam dan siang yang silih berganti dengan pantas. Ia tidak menyebut perubahan panjang hari.",
+        "en": "The verse describes night and day following each other quickly. It says nothing about the length of the day changing."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/day-getting-longer" }
+    },
+    {
+      "id": "moonlight",
+      "field": "astronomy",
+      "ref": "10:5",
+      "root": "نور",
+      "label": "descriptive",
+      "title": { "ms": "Cahaya bulan", "en": "Moonlight", "ar": "نور القمر" },
+      "claim": {
+        "ms": "Matahari disebut ḍiyāʾ (sinaran) dan bulan nūr (cahaya). Kini diketahui bulan memantulkan cahaya matahari.",
+        "en": "The sun is called ḍiyāʾ (radiance) and the moon nūr (light). We now know moonlight is reflected sunlight."
+      },
+      "reading": {
+        "ms": "Ahli bahasa klasik menyatakan ḍiyāʾ lebih kuat dan berhaba, nūr lebih lembut. Bahawa bulan memantulkan cahaya matahari sudah diketahui sebahagian ahli astronomi Yunani.",
+        "en": "Classical philologists said ḍiyāʾ is stronger and carries heat while nūr is gentler. That the moon reflects sunlight was already known to some Greek astronomers."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/moonlight-reflects-sunlight" }
+    },
+    {
+      "id": "planetary-orbits",
+      "field": "astronomy",
+      "ref": "39:5",
+      "root": "سخر",
+      "label": "descriptive",
+      "title": { "ms": "Orbit", "en": "Orbits", "ar": "المدارات" },
+      "claim": {
+        "ms": "\"Masing-masing berjalan hingga waktu yang ditetapkan\" selari dengan matahari dan bulan yang bergerak dalam orbit.",
+        "en": "\"Each runs for an appointed term\" fits the sun and moon moving in orbits."
+      },
+      "reading": {
+        "ms": "Mufassir klasik membacanya sebagai matahari dan bulan yang ditundukkan, bergerak mengikut ketentuan sehingga akhir zaman.",
+        "en": "Classical exegetes read it as the sun and moon made subservient, moving by decree until the end of time."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/planetary-orbits" }
+    },
+    {
+      "id": "meteorites",
+      "field": "astronomy",
+      "ref": "52:44",
+      "root": "كسف",
+      "label": "interpretive",
+      "title": { "ms": "Meteorit", "en": "Meteorites", "ar": "النيازك" },
+      "claim": {
+        "ms": "\"Kepingan dari langit yang jatuh\" dibaca sebagai meteorit yang sampai ke Bumi.",
+        "en": "\"A fragment of the sky falling\" is read as meteorites reaching the ground."
+      },
+      "reading": {
+        "ms": "Ayat ini tentang kedegilan orang yang ingkar. Jika azab jatuh dari langit pun, mereka akan berkata itu hanya awan bertindih.",
+        "en": "The verse is about the stubbornness of deniers: even if punishment fell from the sky, they would call it piled-up clouds."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/meteorites-burn-in-atmosphere" }
+    },
+    {
+      "id": "magnetosphere",
+      "field": "astronomy",
+      "ref": "21:32",
+      "root": "سقف",
+      "label": "interpretive",
+      "title": { "ms": "Atap yang terpelihara", "en": "A protected roof", "ar": "السقف المحفوظ" },
+      "claim": {
+        "ms": "\"Langit sebagai atap yang terpelihara\" dikaitkan dengan atmosfera dan magnetosfera yang melindungi Bumi daripada sinaran dan batu angkasa.",
+        "en": "\"The sky as a protected roof\" is linked to the atmosphere and magnetosphere shielding Earth from radiation and space rocks."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahaminya sebagai langit yang dipelihara daripada runtuh dan daripada syaitan yang mencuri dengar (rujuk 15:17).",
+        "en": "Classical exegetes understood it as the sky kept from falling and guarded from devils who eavesdrop (compare 15:17)."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/magnetosphere-protected-shield" }
+    },
+    {
+      "id": "tariq",
+      "field": "astronomy",
+      "ref": "86:1-3",
+      "root": "طرق",
+      "label": "interpretive",
+      "title": { "ms": "Aṭ-Ṭāriq: bintang yang mengetuk", "en": "Aṭ-Ṭāriq: the star that knocks", "ar": "الطارق" },
+      "claim": {
+        "ms": "Ṭāriq berasal daripada akar ط ر ق (mengetuk). Pulsar menghantar denyutan berkala; apabila denyutan radio itu ditukar kepada bunyi, ia kedengaran seperti ketukan pintu.",
+        "en": "Ṭāriq comes from the root ط ر ق (to knock). Pulsars send regular pulses; when their radio pulses are turned into audio they sound like knocking on a door."
+      },
+      "reading": {
+        "ms": "Akarnya betul. Dalam bahasa Arab klasik ṭāriq ialah \"tetamu yang datang pada waktu malam\" (yang mengetuk pintu). Ayat 3 sendiri menjelaskannya sebagai \"bintang yang menembus\". Angkasa tidak membawa bunyi; \"bunyi\" pulsar ialah isyarat radio yang ditukar oleh ahli sains.",
+        "en": "The root is correct. In classical Arabic ṭāriq is \"one who comes at night\" (and knocks). Verse 3 itself explains it as \"the piercing star\". Space carries no sound; a pulsar's \"sound\" is a radio signal converted by scientists."
+      },
+      "source": { "name": "Questions on Islam", "url": "https://questionsonislam.com/video/scientific-miracles-quran-20-star-knocks-door" },
+      "claimId": "web-tariq-root"
+    },
+    {
+      "id": "light",
+      "field": "physics",
+      "ref": "69:38-39",
+      "root": "بصر",
+      "label": "interpretive",
+      "title": { "ms": "Cahaya yang tidak kelihatan", "en": "Invisible light", "ar": "الضوء غير المرئي" },
+      "claim": {
+        "ms": "\"Apa yang kamu lihat dan apa yang tidak kamu lihat\" dikaitkan dengan spektrum elektromagnet. Cahaya nampak hanya sebahagian kecil daripadanya.",
+        "en": "\"What you see and what you do not see\" is linked to the electromagnetic spectrum, of which visible light is a small part."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahaminya sebagai seluruh ciptaan, yang nyata dan yang ghaib: dunia dan akhirat, jasad dan roh.",
+        "en": "Classical exegetes understood it as all of creation, seen and unseen: this world and the next, bodies and souls."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/invisible-light-spectrum" }
+    },
+    {
+      "id": "work",
+      "field": "physics",
+      "ref": "99:7-8",
+      "root": "ذرر",
+      "label": "interpretive",
+      "title": { "ms": "Kerja = daya × sesaran", "en": "Work = force × displacement", "ar": "الشغل" },
+      "claim": {
+        "ms": "\"Seberat zarah\" (mithqāl dharrah) dikaitkan dengan konsep kerja dalam fizik, iaitu daya didarab sesaran.",
+        "en": "\"An atom's weight\" (mithqāl dharrah) is linked to work in physics, force times displacement."
+      },
+      "reading": {
+        "ms": "Dharrah ialah semut terkecil atau habuk dalam sinar cahaya. Maksudnya tiada amal yang terlalu kecil untuk dihitung.",
+        "en": "Dharrah is the smallest ant or a speck of dust in a sunbeam. The point is that no deed is too small to count."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/work-force-times-displacement" }
+    },
+    {
+      "id": "pulsar-navigation",
+      "field": "mathematics",
+      "ref": "16:16",
+      "root": "نجم",
+      "label": "interpretive",
+      "title": { "ms": "Navigasi pulsar", "en": "Pulsar navigation", "ar": "الملاحة بالنجوم النابضة" },
+      "claim": {
+        "ms": "\"Dengan bintang mereka mendapat petunjuk\" dikaitkan dengan navigasi kapal angkasa menggunakan pulsar. NASA menguji kaedah ini dalam eksperimen SEXTANT (2018).",
+        "en": "\"By the star they are guided\" is linked to spacecraft navigating by pulsars. NASA tested this in its SEXTANT experiment (2018)."
+      },
+      "reading": {
+        "ms": "Orang Arab dan pelayar sejak dahulu berpandukan bintang, misalnya bintang kutub. Ayat ini mengingatkan nikmat itu.",
+        "en": "Arabs and sailors have always found their way by the stars, such as the pole star. The verse recalls that blessing."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/pulsar-navigation" }
+    },
+    {
+      "id": "encoding",
+      "field": "mathematics",
+      "ref": "27:93",
+      "root": "عرف",
+      "label": "interpretive",
+      "title": { "ms": "Pengekodan aksara", "en": "Character encoding", "ar": "ترميز الحروف" },
+      "claim": {
+        "ms": "\"Dia akan memperlihatkan tanda-tanda-Nya dan kamu akan mengenalinya\" dibaca sebagai janji bahawa corak dalam teks akan ditemui dengan alat moden seperti pengekodan aksara komputer.",
+        "en": "\"He will show you His signs and you will recognise them\" is read as a promise that patterns in the text would be found with modern tools such as computer character encoding."
+      },
+      "reading": {
+        "ms": "Mufassir klasik menyebut tanda-tanda yang dilihat di dunia (seperti di Badar) atau ketika mati dan di akhirat, sehingga kebenaran diakui.",
+        "en": "Classical exegetes mention signs seen in this world (such as at Badr) or at death and in the Hereafter, until the truth is acknowledged."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/encoding-character-encoding" }
+    },
+    {
+      "id": "landslides",
+      "field": "geology",
+      "ref": "17:68",
+      "root": "خسف",
+      "label": "descriptive",
+      "title": { "ms": "Tanah runtuh", "en": "Landslides", "ar": "الخسف" },
+      "claim": {
+        "ms": "\"Dia membenamkan kamu di sisi daratan\" selari dengan tanah runtuh dan tanah mendap.",
+        "en": "\"He causes a side of the land to swallow you\" fits landslides and ground collapse."
+      },
+      "reading": {
+        "ms": "Khasf, iaitu ditelan bumi, ialah azab yang disebut beberapa kali, misalnya kisah Qārūn (28:81). Ia fenomena yang diketahui sejak dahulu.",
+        "en": "Khasf, being swallowed by the earth, is a punishment mentioned several times, as with Qārūn (28:81). It was a known phenomenon then."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/landslides" }
+    },
+    {
+      "id": "volcano",
+      "field": "geology",
+      "ref": "99:1-2",
+      "root": "ثقل",
+      "label": "interpretive",
+      "title": { "ms": "Gunung berapi", "en": "Volcano", "ar": "البركان" },
+      "claim": {
+        "ms": "Bumi digoncang, kemudian \"mengeluarkan beban beratnya\". Ini dikaitkan dengan gempa yang berlaku sebelum letusan gunung berapi.",
+        "en": "The earth is shaken, then \"brings out its burdens\". This is linked to tremors that come before volcanic eruptions."
+      },
+      "reading": {
+        "ms": "Ayat ini tentang Hari Kiamat. Mufassir klasik menyatakan bumi mengeluarkan orang mati dan harta yang tertanam di dalamnya.",
+        "en": "The verse is about the Last Day. Classical exegetes say the earth casts out its dead and buried treasures."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/volcano" }
+    },
+    {
+      "id": "aftershocks",
+      "field": "geology",
+      "ref": "79:6-7",
+      "root": "ردف",
+      "label": "interpretive",
+      "title": { "ms": "Gegaran susulan", "en": "Aftershocks", "ar": "الهزات الارتدادية" },
+      "claim": {
+        "ms": "\"Gegaran pertama diikuti yang susulan\" selari dengan gempa utama yang diikuti gegaran susulan yang lebih lemah.",
+        "en": "\"The quake followed by the one that follows\" fits a main shock followed by weaker aftershocks."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahami ar-rājifah dan ar-rādifah sebagai tiupan sangkakala yang pertama dan kedua.",
+        "en": "Classical exegetes understood ar-rājifah and ar-rādifah as the first and second blasts of the Trumpet."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/aftershocks" }
+    },
+    {
+      "id": "hydrothermal-vents",
+      "field": "geology",
+      "ref": "81:6",
+      "root": "سجر",
+      "label": "interpretive",
+      "title": { "ms": "Lautan yang menyala", "en": "Seas set ablaze", "ar": "البحار المسجّرة" },
+      "claim": {
+        "ms": "\"Apabila lautan dinyalakan\" dikaitkan dengan lubang hidroterma dan magma di dasar laut, yang ditemui pada tahun 1977.",
+        "en": "\"When the seas are set ablaze\" is linked to hydrothermal vents and magma under the seabed, found in 1977."
+      },
+      "reading": {
+        "ms": "Ayat ini tentang tanda Kiamat. Sujjirat bermaksud dinyalakan, atau dipenuhkan hingga melimpah. Kedua-dua makna disebut oleh mufassir klasik.",
+        "en": "The verse is a sign of the Last Day. Sujjirat means set on fire or filled to overflowing; classical exegetes give both."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/hydrothermal-vents" }
+    },
+    {
+      "id": "dead-sea",
+      "field": "geology",
+      "ref": "30:2-3",
+      "root": "دنو",
+      "label": "interpretive",
+      "title": { "ms": "Laut Mati: tanah terendah", "en": "Dead Sea: the lowest land", "ar": "أدنى الأرض" },
+      "claim": {
+        "ms": "Adnā al-arḍ dibaca sebagai \"tanah paling rendah\". Kawasan Laut Mati kira-kira 430 m di bawah paras laut, titik daratan terendah di Bumi.",
+        "en": "Adnā al-arḍ is read as \"the lowest land\". The Dead Sea area, about 430 m below sea level, is the lowest land on Earth."
+      },
+      "reading": {
+        "ms": "Mufassir klasik membacanya sebagai \"tanah terdekat\" (dengan Arab). Makna \"terendah\" mungkin dari segi bahasa. Lokasi sebenar pertempuran Rom–Parsi masih dibincangkan.",
+        "en": "Classical exegetes read it as \"the nearest land\" (to Arabia); \"lowest\" is a possible meaning of the word. Which Roman–Persian battle is meant is still discussed."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/dead-sea-lowest-land" }
+    },
+    {
+      "id": "porous-rocks",
+      "field": "geology",
+      "ref": "2:74",
+      "root": "حجر",
+      "label": "descriptive",
+      "title": { "ms": "Batu berliang", "en": "Porous rocks", "ar": "الصخور المسامية" },
+      "claim": {
+        "ms": "Ada batu yang memancarkan sungai dan ada yang terbelah lalu keluar air. Ini selari dengan akuifer dan mata air dari batuan.",
+        "en": "Some stones gush rivers and some split so water comes out: aquifers and springs from rock."
+      },
+      "reading": {
+        "ms": "Mata air dari batu memang diketahui dan dilihat orang ketika itu. Ayat ini membandingkan hati yang keras dengan batu.",
+        "en": "Springs from rock were known and seen at the time. The verse compares hardened hearts with stone."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/porous-rocks" }
+    },
+    {
+      "id": "photic-zone",
+      "field": "geology",
+      "ref": "24:40",
+      "root": "ظلم",
+      "label": "descriptive",
+      "title": { "ms": "Zon fotik: gelap di laut dalam", "en": "Photic zone: darkness of the deep sea", "ar": "ظلمات البحر العميق" },
+      "claim": {
+        "ms": "\"Kegelapan berlapis-lapis\" di laut dalam selari dengan cahaya yang pudar mengikut kedalaman. Hampir tiada cahaya matahari di bawah kira-kira 200 m.",
+        "en": "\"Darknesses one above another\" in a deep sea fits light fading with depth; little sunlight reaches below about 200 m."
+      },
+      "reading": {
+        "ms": "Ini perumpamaan amalan orang kafir. Penyelam boleh melihat cahaya pudar apabila menyelam lebih dalam, tetapi kegelapan laut dalam baru diukur pada zaman moden.",
+        "en": "It is a parable of the deeds of disbelievers. Divers notice light fading with depth, but deep-sea darkness was only measured in modern times."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/photic-zone-ocean-darkness" }
+    },
+    {
+      "id": "internal-waves",
+      "field": "geology",
+      "ref": "24:40",
+      "root": "موج",
+      "label": "interpretive",
+      "title": { "ms": "Ombak dalaman", "en": "Internal waves", "ar": "الأمواج الداخلية" },
+      "claim": {
+        "ms": "\"Ombak di atasnya ombak\" dikaitkan dengan ombak dalaman antara lapisan air yang berbeza ketumpatan. Ia diterangkan sekitar 1900 (Nansen, Ekman).",
+        "en": "\"Waves above which are waves\" is linked to internal waves between water layers of different density, explained around 1900 (Nansen, Ekman)."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahaminya sebagai ombak yang bertindih-tindih di laut bergelora, dengan awan di atasnya.",
+        "en": "Classical exegetes understood it as waves piling on waves in a stormy sea, with clouds above."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/internal-waves-layered-ocean" }
+    },
+    {
+      "id": "wind",
+      "field": "meteorology",
+      "ref": "69:6-7",
+      "root": "نخل",
+      "label": "descriptive",
+      "title": { "ms": "Angin kencang", "en": "Violent wind", "ar": "الريح العاتية" },
+      "claim": {
+        "ms": "Angin yang membinasakan kaum ʿĀd sehingga mereka bergelimpangan seperti batang kurma yang kosong. Angin kencang memang boleh mematahkan pokok.",
+        "en": "The wind that destroyed ʿĀd left them fallen like hollow palm trunks. Strong winds can indeed snap trees."
+      },
+      "reading": {
+        "ms": "Kekuatan ribut sudah diketahui umum oleh orang Arab. Ayat ini menggambarkan azab, bukan memperkenalkan fakta baru.",
+        "en": "The power of storms was common knowledge to the Arabs. The verse describes a punishment rather than revealing a new fact."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/wind" }
+    },
+    {
+      "id": "freshwater",
+      "field": "meteorology",
+      "ref": "77:27",
+      "root": "فرت",
+      "label": "descriptive",
+      "title": { "ms": "Air tawar dari gunung", "en": "Fresh water from mountains", "ar": "الماء الفرات" },
+      "claim": {
+        "ms": "Gunung-ganang disebut bersama air yang tawar. Gunung menyebabkan hujan, menyimpan salji dan menyumber sungai serta mata air.",
+        "en": "Mountains are mentioned together with sweet water: mountains cause rain, store snow and feed rivers and springs."
+      },
+      "reading": {
+        "ms": "Hubungan gunung dengan sungai dan mata air dapat dilihat sendiri. Ayat ini menyebut kedua-duanya sebagai nikmat.",
+        "en": "The link between mountains and rivers and springs can be seen directly; the verse lists both as blessings."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/freshwater" }
+    },
+    {
+      "id": "fire-whirl",
+      "field": "meteorology",
+      "ref": "2:266",
+      "root": "عصر",
+      "label": "descriptive",
+      "title": { "ms": "Puting beliung api", "en": "Fire whirl", "ar": "الإعصار الناري" },
+      "claim": {
+        "ms": "\"Puting beliung (iʿṣār) yang ada api\" selari dengan pusaran api yang berlaku dalam kebakaran hutan.",
+        "en": "\"A whirlwind (iʿṣār) containing fire\" fits the fire whirls seen in wildfires."
+      },
+      "reading": {
+        "ms": "Ini perumpamaan amalan yang musnah. Iʿṣār ialah angin berpusar yang kuat, dan \"api\" mungkin angin yang membakar (samūm).",
+        "en": "It is a parable of deeds wiped out. Iʿṣār is a violent whirlwind, and the \"fire\" may be a scorching wind (samūm)."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/fire-whirl" }
+    },
+    {
+      "id": "sea-breeze",
+      "field": "meteorology",
+      "ref": "81:18",
+      "root": "نفس",
+      "label": "interpretive",
+      "title": { "ms": "Bayu laut", "en": "Sea breeze", "ar": "نسيم البحر" },
+      "claim": {
+        "ms": "\"Subuh apabila ia bernafas\" dikaitkan dengan bayu darat dan bayu laut yang bertukar arah pada waktu pagi.",
+        "en": "\"The dawn when it breathes\" is linked to land and sea breezes reversing direction in the morning."
+      },
+      "reading": {
+        "ms": "Ini kiasan biasa: fajar \"bernafas\" bermaksud cahaya dan angin pagi mula tiba.",
+        "en": "A common image: the dawn \"breathing\" means the arrival of light and the morning breeze."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/sea-breeze" }
+    },
+    {
+      "id": "weight-of-clouds",
+      "field": "meteorology",
+      "ref": "13:12",
+      "root": "سحب",
+      "label": "descriptive",
+      "title": { "ms": "Berat awan", "en": "Weight of clouds", "ar": "ثقل السحاب" },
+      "claim": {
+        "ms": "\"Awan yang berat\". Air dalam satu awan kumulus dianggarkan seberat kira-kira 500 tan.",
+        "en": "\"Heavy clouds\": the water in one cumulus cloud is estimated at about 500 tonnes."
+      },
+      "reading": {
+        "ms": "Awan yang tebal dan sarat dengan hujan dapat dilihat dengan mata. Orang Arab menyebut awan hujan sebagai berat.",
+        "en": "Thick clouds laden with rain can be seen; Arabs called rain clouds heavy."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/weight-of-clouds" }
+    },
+    {
+      "id": "atmospheric-pressure",
+      "field": "meteorology",
+      "ref": "6:125",
+      "root": "صعد",
+      "label": "interpretive",
+      "title": { "ms": "Tekanan udara", "en": "Air pressure", "ar": "الضغط الجوي" },
+      "claim": {
+        "ms": "Dada \"sempit dan sesak seolah-olah mendaki ke langit\" dikaitkan dengan kurang oksigen dan tekanan udara yang rendah di tempat tinggi.",
+        "en": "A chest \"tight and constricted as if climbing into the sky\" is linked to low oxygen and low air pressure at altitude."
+      },
+      "reading": {
+        "ms": "Ini perumpamaan kesempitan jiwa orang yang menolak petunjuk. Mufassir klasik menyebut ia seperti cuba melakukan perkara yang mustahil.",
+        "en": "It is a simile for the distress of one who refuses guidance; classical exegetes say it is like attempting the impossible."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/atmospheric-pressure-altitude" }
+    },
+    {
+      "id": "water-cycle",
+      "field": "meteorology",
+      "ref": "78:13-14",
+      "root": "سرج",
+      "label": "descriptive",
+      "title": { "ms": "Kitaran air", "en": "Water cycle", "ar": "دورة الماء" },
+      "claim": {
+        "ms": "\"Pelita yang menyala\" disebut sebelum \"awan yang mencurahkan air\". Matahari memang menggerakkan penyejatan dan hujan.",
+        "en": "\"A blazing lamp\" comes before \"water pouring from the rain clouds\": the sun drives evaporation and rain."
+      },
+      "reading": {
+        "ms": "Matahari dan hujan disebut sebagai nikmat berturut-turut. Al-muʿṣirāt ialah awan yang sarat dengan hujan, atau angin yang membawanya.",
+        "en": "Sun and rain are listed as blessings one after another; al-muʿṣirāt are rain-laden clouds, or the winds that bring them."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/water-cycle-sun" }
+    },
+    {
+      "id": "rust",
+      "field": "chemistry",
+      "ref": "18:96",
+      "root": "حدد",
+      "label": "descriptive",
+      "title": { "ms": "Besi dan tembaga", "en": "Iron and copper", "ar": "الحديد والقطر" },
+      "claim": {
+        "ms": "Dhul-Qarnayn menimbun kepingan besi lalu menuang tembaga cair ke atasnya. Ini dibaca sebagai teknik melindungi besi daripada karat.",
+        "en": "Dhul-Qarnayn piles iron blocks and pours molten copper over them, read as a way to protect iron from rust."
+      },
+      "reading": {
+        "ms": "Ayat ini menggambarkan teknik binaan: besi dan qiṭr (tembaga cair, ada yang kata timah). Bahawa ia mencegah karat ialah kesimpulan moden.",
+        "en": "The verse describes a building method: iron and qiṭr (molten copper, some say lead). That it prevents rust is a modern inference."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/rust-iron-coating" }
+    },
+    {
+      "id": "nitrogen-cycle",
+      "field": "chemistry",
+      "ref": "30:24",
+      "root": "برق",
+      "label": "interpretive",
+      "title": { "ms": "Kilat dan nitrogen", "en": "Lightning and nitrogen", "ar": "البرق والنيتروجين" },
+      "claim": {
+        "ms": "Kilat, hujan, kemudian bumi dihidupkan. Kilat mengikat nitrogen yang menyuburkan tanah.",
+        "en": "Lightning, then rain, then the earth revived: lightning fixes nitrogen that fertilises soil."
+      },
+      "reading": {
+        "ms": "Kilat membawa \"takut dan harapan\": takut disambar, harap akan hujan. Pengikatan nitrogen oleh kilat hanya sebahagian kecil daripada pengikatan semula jadi.",
+        "en": "Lightning brings \"fear and hope\": fear of being struck, hope of rain. Lightning fixes only a small share of natural nitrogen."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/nitrogen-cycle-lightning" }
+    },
+    {
+      "id": "nutrient-cycle",
+      "field": "biology",
+      "ref": "6:95",
+      "root": "حيي",
+      "label": "interpretive",
+      "title": { "ms": "Kitaran nutrien", "en": "Nutrient cycle", "ar": "دورة المغذيات" },
+      "claim": {
+        "ms": "\"Mengeluarkan yang hidup daripada yang mati\" dikaitkan dengan bahan reput yang dikitar semula menjadi kehidupan baru.",
+        "en": "\"Brings the living out of the dead\" is linked to decayed matter being recycled into new life."
+      },
+      "reading": {
+        "ms": "Contoh klasik: tumbuhan daripada biji, anak ayam daripada telur, dan orang beriman daripada orang yang ingkar.",
+        "en": "Classical examples: a plant from a seed, a chick from an egg, and a believer from a disbeliever."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/nutrient-cycle" }
+    },
+    {
+      "id": "bioluminescence",
+      "field": "biology",
+      "ref": "24:40",
+      "root": "نور",
+      "label": "interpretive",
+      "title": { "ms": "Bioluminesens", "en": "Bioluminescence", "ar": "التلألؤ الحيوي" },
+      "claim": {
+        "ms": "\"Sesiapa yang tidak diberi cahaya oleh Allah, tiadalah cahaya baginya\" dikaitkan dengan haiwan laut dalam yang menghasilkan cahaya sendiri.",
+        "en": "\"Whoever God gives no light has no light\" is linked to deep-sea creatures that make their own light."
+      },
+      "reading": {
+        "ms": "Penutup perumpamaan ini bermaksud petunjuk. Tanpa petunjuk Allah, tiada petunjuk.",
+        "en": "The end of the parable is about guidance: without God's guidance there is none."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/bioluminescence" }
+    },
+    {
+      "id": "keraunoparalysis",
+      "field": "biology",
+      "ref": "51:44-45",
+      "root": "صعق",
+      "label": "interpretive",
+      "title": { "ms": "Lumpuh akibat kilat", "en": "Lightning paralysis", "ar": "الشلل البرقي" },
+      "claim": {
+        "ms": "Kaum Thamūd disambar petir lalu \"tidak mampu berdiri\". Ini dikaitkan dengan keraunoparalisis, iaitu lumpuh sementara selepas disambar kilat.",
+        "en": "Thamūd were seized by the thunderbolt and \"could not rise\". This is linked to keraunoparalysis, a temporary paralysis after a lightning strike."
+      },
+      "reading": {
+        "ms": "Mufassir klasik memahaminya sebagai kebinasaan: mereka tidak dapat bangun atau melarikan diri.",
+        "en": "Classical exegetes understood it as destruction: they could neither get up nor escape."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/keraunoparalysis-lightning-paralysis" }
+    },
+    {
+      "id": "frost",
+      "field": "biology",
+      "ref": "3:117",
+      "root": "صرر",
+      "label": "descriptive",
+      "title": { "ms": "Fros", "en": "Frost", "ar": "الصقيع" },
+      "claim": {
+        "ms": "\"Angin yang mengandungi ṣirr (sejuk melampau)\" yang memusnahkan tanaman. Kristal ais memecahkan sel tumbuhan.",
+        "en": "\"A wind containing ṣirr (bitter cold)\" ruins a crop: ice crystals burst plant cells."
+      },
+      "reading": {
+        "ms": "Petani sejak dahulu tahu fros memusnahkan tanaman. Ini perumpamaan sedekah orang kafir yang sia-sia.",
+        "en": "Farmers have always known that frost destroys crops. The verse is a parable of wasted spending by disbelievers."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/frost-kills-plants" }
+    },
+    {
+      "id": "crow",
+      "field": "zoology",
+      "ref": "5:31",
+      "root": "غرب",
+      "label": "disputed",
+      "title": { "ms": "Burung gagak", "en": "Crow", "ar": "الغراب" },
+      "claim": {
+        "ms": "Seekor gagak menggali tanah untuk menunjukkan cara menguburkan mayat. Kajian (2015) mendapati gagak berkumpul di sekeliling gagak yang mati, yang digelar \"pengebumian gagak\".",
+        "en": "A crow scratches the ground to show how to bury a body. Research (2015) found crows gather around dead crows, so-called \"crow funerals\"."
+      },
+      "reading": {
+        "ms": "Gagak memang menggali untuk menyorok makanan, tetapi tidak menanam gagak yang mati. Kisah klasik menyebut seekor gagak menanam gagak lain atau menanam makanan.",
+        "en": "Crows do dig to hide food but do not bury their dead. Classical accounts say one crow buried another or buried food."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/crow" }
+    },
+    {
+      "id": "camels",
+      "field": "zoology",
+      "ref": "56:54-55",
+      "root": "هيم",
+      "label": "descriptive",
+      "title": { "ms": "Unta yang dahaga", "en": "Thirsty camels", "ar": "الإبل الهيم" },
+      "claim": {
+        "ms": "Minum \"seperti unta yang sangat dahaga\". Unta boleh minum kira-kira 100 liter dalam masa lebih kurang 10 minit.",
+        "en": "Drinking \"like thirsty camels\": a camel can drink around 100 litres in about ten minutes."
+      },
+      "reading": {
+        "ms": "Al-hīm ialah unta yang dihinggapi penyakit dahaga yang tidak terpuaskan. Orang Arab gurun sangat arif tentang unta.",
+        "en": "Al-hīm are camels with an illness of unquenchable thirst; desert Arabs knew camels intimately."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/camels" }
+    },
+    {
+      "id": "soaring",
+      "field": "zoology",
+      "ref": "67:19",
+      "root": "طير",
+      "label": "descriptive",
+      "title": { "ms": "Burung melayang", "en": "Soaring birds", "ar": "الطيور الصافّات" },
+      "claim": {
+        "ms": "Burung \"mengembang dan menguncupkan sayap\" di udara. Burung boleh melayang tanpa mengepak dengan memanfaatkan daya angkat dan arus udara panas.",
+        "en": "Birds \"spreading and folding their wings\": birds soar without flapping, using lift and rising warm air."
+      },
+      "reading": {
+        "ms": "Ini pemerhatian harian. Ayat ini menekankan bahawa hanya Allah yang menahan burung di udara.",
+        "en": "An everyday observation; the verse stresses that only God holds them up."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/soaring" }
+    },
+    {
+      "id": "ants",
+      "field": "zoology",
+      "ref": "27:18",
+      "root": "نمل",
+      "label": "disputed",
+      "title": { "ms": "Semut", "en": "Ants", "ar": "النمل" },
+      "claim": {
+        "ms": "Kata kerja feminin \"qālat namlah\" (berkata seekor semut betina) selari dengan semut pekerja yang semuanya betina.",
+        "en": "The feminine verb \"qālat namlah\" (a [female] ant said) fits worker ants all being female."
+      },
+      "reading": {
+        "ms": "Namlah ialah kata nama feminin dari segi tatabahasa bagi mana-mana seekor semut (seperti ḥamāmah). Kata kerja mengikut tatabahasa, bukan jantina. Ahli nahu klasik membincangkan perkara ini.",
+        "en": "Namlah is grammatically feminine for any single ant (like ḥamāmah); the verb follows grammar, not sex. Classical grammarians discussed exactly this."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/ants-worker-caste" }
+    },
+    {
+      "id": "housefly",
+      "field": "zoology",
+      "ref": "22:73",
+      "root": "ذبب",
+      "label": "interpretive",
+      "title": { "ms": "Lalat", "en": "Housefly", "ar": "الذباب" },
+      "claim": {
+        "ms": "\"Jika lalat merampas sesuatu, mereka tidak dapat mengambilnya semula.\" Lalat mencairkan makanan dengan air liur lalu menghisapnya, jadi makanan itu berubah.",
+        "en": "\"If the fly snatches something, they cannot take it back\": flies liquefy food with saliva and suck it up, so it is changed."
+      },
+      "reading": {
+        "ms": "Ini perumpamaan tentang lemahnya berhala: mereka tidak mampu mencipta seekor lalat pun, atau mengambil semula apa yang dirampas lalat.",
+        "en": "A parable of the weakness of idols: they cannot create a fly, nor recover what a fly takes."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/housefly" }
+    },
+    {
+      "id": "nocturnal",
+      "field": "zoology",
+      "ref": "6:13",
+      "root": "سكن",
+      "label": "interpretive",
+      "title": { "ms": "Haiwan nokturnal", "en": "Nocturnal animals", "ar": "الحيوانات الليلية" },
+      "claim": {
+        "ms": "\"Apa yang tinggal pada waktu malam dan siang\" dikaitkan dengan haiwan yang aktif pada waktu malam.",
+        "en": "\"Whatever dwells in the night and the day\" is linked to animals active at night."
+      },
+      "reading": {
+        "ms": "Sakana boleh bermaksud diam atau tinggal. Mufassir klasik memahaminya sebagai segala sesuatu yang wujud pada waktu malam dan siang.",
+        "en": "Sakana means to rest or to dwell; classical exegetes understood it as everything that exists in night and day."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/nocturnal-animals" }
+    },
+    {
+      "id": "neurons",
+      "field": "physiology",
+      "ref": "41:19-21",
+      "root": "جلد",
+      "label": "disputed",
+      "title": { "ms": "Ingatan di luar otak", "en": "Memory outside the brain", "ar": "الذاكرة خارج الدماغ" },
+      "claim": {
+        "ms": "Pendengaran, penglihatan dan kulit menjadi saksi. Ini dikaitkan dengan kajian (2024) yang menunjukkan sel bukan otak mempunyai tindak balas seperti ingatan.",
+        "en": "Hearing, sight and skin testify. This is linked to research (2024) showing non-brain cells with memory-like responses."
+      },
+      "reading": {
+        "ms": "Kajian itu tentang isyarat sel di makmal, bukan ingatan peristiwa. Ayat ini tentang Hari Pembalasan, apabila anggota bercakap dengan izin Allah.",
+        "en": "That research is about cell signalling in a dish, not stored experiences. The verse is about Judgement Day, when limbs speak by God's leave."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/neurons-memory-outside-brain" }
+    },
+    {
+      "id": "vagus-nerve",
+      "field": "physiology",
+      "ref": "50:16",
+      "root": "ورد",
+      "label": "interpretive",
+      "title": { "ms": "Saraf vagus", "en": "Vagus nerve", "ar": "العصب المبهم" },
+      "claim": {
+        "ms": "\"Lebih dekat daripada urat leher\" dikaitkan dengan saraf vagus yang terletak di sebelah vena jugular dalam sarung karotid.",
+        "en": "\"Closer than the jugular vein\" is linked to the vagus nerve, which runs beside the jugular vein in the carotid sheath."
+      },
+      "reading": {
+        "ms": "Ayat ini menyebut urat (al-warīd), bukan saraf. Maksudnya pengetahuan Allah meliputi manusia sepenuhnya.",
+        "en": "The verse names the vein (al-warīd), not a nerve; it means God's knowledge encompasses a person completely."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/vagus-nerve-jugular-vein" }
+    },
+    {
+      "id": "human-senses",
+      "field": "embryology",
+      "ref": "76:2",
+      "root": "سمع",
+      "label": "disputed",
+      "title": { "ms": "Pendengaran sebelum penglihatan", "en": "Hearing before sight", "ar": "السمع قبل البصر" },
+      "claim": {
+        "ms": "\"Mendengar, melihat\": janin boleh mendengar sekitar minggu ke-24 hingga 26, sebelum penglihatan berkembang.",
+        "en": "\"Hearing, seeing\": a foetus can hear from around week 24–26, before sight develops."
+      },
+      "reading": {
+        "ms": "Susunan \"dengar, lihat\" adalah kebiasaan, tetapi Al-Quran juga menyebut lihat dahulu (32:12 abṣarnā wa samiʿnā; 18:26). Jadi susunan perkataan bukan bukti yang kuat.",
+        "en": "\"Hearing, seeing\" is the usual order, but the Quran also puts sight first (32:12 abṣarnā wa samiʿnā; 18:26), so word order is weak evidence."
+      },
+      "source": { "name": "Daily Muslim", "url": "https://dailymuslim.org/quran-miracles/human-senses-hearing-before-vision" }
+    }
+  ]
+}

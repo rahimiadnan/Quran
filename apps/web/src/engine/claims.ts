@@ -71,6 +71,6 @@ export function evaluateClaim(
   const chance: ChanceResult =
     opts.chance === false
       ? { type: 'none', reason: { ms: '', en: '' } }
-      : computeChance(corpus, claim.chance, pairs, spread)
+      : computeChance(corpus, claim.chance, pairs, spread, claim.checks)
   return { id: claim.id, verdict, flags, checks, variants, chance }
 }

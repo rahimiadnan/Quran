@@ -1,5 +1,7 @@
+import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Layout } from './components/Layout'
+import { Loading } from './components/ui'
 import { useRoute } from './lib/router'
 import { Ask } from './pages/Ask'
 import { ClaimDetail } from './pages/ClaimDetail'
@@ -9,8 +11,12 @@ import { FormulaLab } from './pages/FormulaLab'
 import { Home } from './pages/Home'
 import { Kursi } from './pages/Kursi'
 import { Learn } from './pages/Learn'
+import { Scan } from './pages/Scan'
 import { Tawafuq } from './pages/Tawafuq'
 import { Timeline } from './pages/Timeline'
+
+// The signs text (45 entries in two languages) is only loaded when the page is opened.
+const Signs = lazy(() => import('./pages/Signs').then((m) => ({ default: m.Signs })))
 
 function Page() {
   const { t } = useTranslation()
@@ -28,6 +34,14 @@ function Page() {
       return <Ask />
     case 'discover':
       return <Discover />
+    case 'scan':
+      return <Scan />
+    case 'signs':
+      return (
+        <Suspense fallback={<Loading />}>
+          <Signs key={path[1]} id={path[1]} />
+        </Suspense>
+      )
     case 'lab':
       return <FormulaLab />
     case 'kursi':

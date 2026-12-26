@@ -7,7 +7,7 @@ import { loc, useLang } from '../lib/format'
 import { href } from '../lib/router'
 import { VERDICT_STYLE } from '../lib/verdicts'
 
-const SOURCES = ['ART', 'MATH', 'TWF'] as const
+const SOURCES = ['ART', 'MATH', 'TWF', 'WEB'] as const
 const VERDICTS = Object.keys(VERDICT_STYLE) as Verdict[]
 const FLAGS: Flag[] = ['overstated_precision', 'label_error', 'data_typo', 'free_parameter']
 const CATEGORIES = [...new Set(CLAIMS.map((c) => c.category))]

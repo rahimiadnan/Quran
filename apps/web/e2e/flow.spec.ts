@@ -127,7 +127,41 @@ test('discover: every module shows its result next to a baseline', async ({ page
   await expect(page.getByTestId('letters-table').locator('tbody tr')).toHaveCount(29)
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
+test('scan: Sirius distance under every recipe, then hunt the number and check a ratio', async ({ page }) => {
+  await page.goto('/#/scan')
+  await expect(page.getByTestId('scan-letters')).toHaveText('860')
+  await page.getByTestId('scan-target').fill('861')
+  await expect(page.getByTestId('scan-matches')).toHaveText(/^0 /)
+
+  await page.getByTestId('scan-b-verse').fill('53:49')
+  await page.getByRole('button', { name: /^53:49:4 / }).click()
+  await expect(page).toHaveURL(/b=53%3A49%3A4/)
+  await expect(page.getByTestId('scan-words')).not.toHaveText('223')
+
+  await page.goto('/#/scan?m=hunt&n=861&s=53')
+  await expect(page.getByTestId('hunt-count')).toHaveText('27')
+  await page.getByTestId('hunt-n').fill('860')
+  await expect(page.getByTestId('hunt-count')).toHaveText('40')
+
+  await page.getByTestId('scan-tab-ratio').click()
+  await expect(page.getByTestId('ratio-count')).toHaveText(/^\d\d$/)
+})
+
+test('signs: filter by field, open a sign with its live verse, root count and related claim', async ({ page }) => {
+  await page.goto('/#/signs')
+  const cards = page.locator('[data-testid^="sign-card-"]')
+  await expect(cards).toHaveCount(45)
+  await page.getByRole('button', { name: 'Astronomi (11)' }).click()
+  await expect(cards).toHaveCount(11)
+  await page.getByTestId('sign-card-tariq').click()
+  await expect(page).toHaveURL(/#\/signs\/tariq/)
+  await expect(page.getByTestId('sign-root')).toHaveText('ط ر ق')
+  await expect(page.getByTestId('sign-label').first()).toHaveAttribute('data-label', 'interpretive')
+  await page.getByRole('link', { name: /Dinding Dakwaan/ }).click()
+  await expect(page.getByTestId('verdict').first()).toHaveAttribute('data-verdict', 'reproduced')
+})
+
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'claim/web-sirius-861', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'scan', 'scan?m=hunt', 'scan?m=ratio', 'signs', 'signs/tariq', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)
