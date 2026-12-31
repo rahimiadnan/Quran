@@ -16,7 +16,8 @@
     "timeline": "History",
     "tawafuq": "Tawafuq Map",
     "scan": "Scanner",
-    "signs": "Signs & Science"
+    "signs": "Signs & Science",
+    "cerap": "Observatory"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -72,6 +73,10 @@
       "signs": {
         "title": "Signs & Science",
         "desc": "45 science claims, with honest labels and the classical reading."
+      },
+      "cerap": {
+        "title": "Observatory",
+        "desc": "Key numbers, a living dictionary, a surah star map and a forest of roots."
       }
     }
   },
@@ -429,7 +434,7 @@
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 7: Signs & Science, Scanner",
+    "phase": "Phase 8: Observatory",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   },
   "signs": {
@@ -546,5 +551,108 @@
     "ratioHelp": "Every pair of surahs A/B (A ≠ B) is tested: 114 × 113 = 12,882 ratios.",
     "ratioResult": "of {{total}} ratios fall within ±{{tol}}% of {{x}}.",
     "ratioRandom": "Baseline: {{p}}% of random values within ±20% of the target also find at least one match."
+  },
+  "cerap": {
+    "title": "Observatory",
+    "lead": "Looking at the Quran as data: every number is computed directly from the Tanzil text and the Quranic Arabic Corpus, and every pattern is shown next to what chance would give.",
+    "arcLegend": "Gold arcs = more often than chance predicts. Thicker = more often. Bar height = number of mentions. Click a point to focus.",
+    "tabs": {
+      "overview": "Overview",
+      "dictionary": "Living Dictionary",
+      "stars": "Star Map",
+      "roots": "Root Forest"
+    },
+    "tabsAr": {
+      "overview": "المنظر",
+      "dictionary": "المعجم",
+      "stars": "البروج",
+      "roots": "الجذور"
+    },
+    "leads": {
+      "overview": "The Quran's big numbers and the skyline of revelation.",
+      "dictionary": "The most frequent words and the gems that occur only once, with their spread across 114 surahs.",
+      "stars": "How names and surahs connect. Links are computed from the text, not drawn by hand, and compared with chance.",
+      "roots": "Arabic grows from three-letter roots. One root branches into many words: pick one and see its tree."
+    },
+    "ov": {
+      "surahs": "Surahs",
+      "ayahs": "Verses",
+      "words": "Words",
+      "letters": "Letters",
+      "lemmas": "Unique lemmas",
+      "roots": "Roots",
+      "hapax": "Lemmas used once",
+      "allah": "The name \"Allah\"",
+      "makki": "Makki (Makkah)",
+      "madani": "Madani (Madinah)",
+      "note": "Words as segmented by QAC (77,429). Letters are the written skeleton of the Tanzil Uthmani text without the Basmala at surah starts; other methods give slightly different totals."
+    },
+    "sky": {
+      "title": "The skyline of revelation",
+      "order": "Order",
+      "revelation": "Revelation order",
+      "mushaf": "Mushaf order",
+      "firstLast": "First: {{first}} → last: {{last}}",
+      "perVerse": "Each bar is one surah; height = number of words. Madani verses are longer: {{madani}} words per verse on average, against {{makki}} for Makki.",
+      "source": "Revelation order as in Tanzil (Egyptian standard edition, 1924). It is a traditional reconstruction; scholars differ on where some surahs belong.",
+      "muqattaat": "Mystery letters (al-muqaṭṭaʿāt) → Discover"
+    },
+    "dict": {
+      "search": "Search a word, meaning or root…",
+      "mode": "List",
+      "frequent": "Most frequent",
+      "rare": "Rare gems",
+      "rootOnly": "Only words that have a root",
+      "rootOnlyHelp": "Without a root: pronouns and particles such as مِن، ما، الَّذِي.",
+      "rareHelp": "Lemmas that occur only once in the whole Quran (hapax legomena), in mushaf order.",
+      "count": "{{n}} lemmas",
+      "spread": "{{count}} times in {{surahs}} surahs; most in {{top}} ({{n}}).",
+      "heatHelp": "Each cell = one surah (mushaf order, 19 per row). Brighter = more often.",
+      "inAsk": "Count and see the evidence in Ask →"
+    },
+    "root": {
+      "presets": "Featured roots",
+      "type": "Type a root",
+      "show": "Show",
+      "random": "Random root",
+      "missing": "This root is not in the Quran (or is spelled differently).",
+      "tree": "Tree of the root {{root}}",
+      "root": "root",
+      "occurrences": "occurrences · {{surahs}} surahs",
+      "lemmas": "derived lemmas",
+      "more": "The tree shows the 16 largest branches; {{n}} more in the list below.",
+      "help": "Click a branch to count it and see every verse in Ask. Roots follow the Quranic Arabic Corpus."
+    },
+    "star": {
+      "view": "View",
+      "tabs": {
+        "prophets": "Prophets",
+        "names": "Mentions",
+        "bridges": "Bridges",
+        "chrono": "Chronology"
+      },
+      "nodeTitle": "{{name}}: {{count}} times in {{surahs}} surahs",
+      "obsExp": "actual / expected {{o}}",
+      "prophetsSummary": "Arc = two prophets named in the same verse. {{linked}} of {{tested}} pairs ever appear together; {{notable}} far more often than chance (after allowing for every pair tested). Most are families (Ibrahim, Ishaq, Yaqub) and lists of prophets (e.g. 2:136, 6:84).",
+      "namesSummary": "Pick a name to see who it is named with in the same verse. {{linked}} pairs ever appear together; {{notable}} far more often than chance. For example, Allah is named with Musa less often than expected (narrative passages), but with Isa more often (passages on belief).",
+      "topPairs": "Most frequent pairs",
+      "partners": "{{name}}: {{n}} partners",
+      "pair": "Pair",
+      "observed": "Shared verses",
+      "expected": "Expected",
+      "notable": "Assessment",
+      "above": "far above chance",
+      "below": "below expected",
+      "chance": "within chance",
+      "coHelp": "Expected = (verses with name A × verses with name B) ÷ 6,236, as if the two names were placed in verses independently. Only names are counted, not titles (e.g. \"the Messenger\").",
+      "surahTitle": "{{n}}. {{name}}: {{words}} words, {{bridges}} bridges",
+      "bridgesSummary": "Bridge = a lemma found in exactly two surahs ({{total}} lemmas). Surahs next to each other in the mushaf share {{o}} bridges, against {{e}} at random ({{x}}×). In revelation order: {{o2}} against {{e2}} ({{x2}}×).",
+      "chronoSummary": "Surahs in revelation order. Surahs revealed one after another share {{o}} bridges, against {{e}} at random ({{x}}×), stronger than in mushaf order ({{o2}} against {{e2}}, {{x2}}×).",
+      "allBridges": "Show single bridges too",
+      "topBridges": "Strongest bridges",
+      "bridgesOf": "Bridges of surah {{n}} ({{name}})",
+      "bridgesHelp": "Expected from a random model that keeps each surah's number of bridges (long surahs share more). Gold = at least 3 lemmas and over 2× expected.",
+      "chronoHelp": "Caution: the traditional revelation order was partly reconstructed from the style and content of the surahs, so shared vocabulary between neighbours may partly reflect how the order was built."
+    }
   }
 }

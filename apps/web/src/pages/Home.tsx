@@ -6,6 +6,7 @@ import { href } from '../lib/router'
 
 const ENTRIES = [
   { key: 'verify', to: 'claims', ready: true },
+  { key: 'cerap', to: 'cerap', ready: true },
   { key: 'map', to: 'tawafuq', ready: true },
   { key: 'ask', to: 'ask', ready: true },
   { key: 'discover', to: 'discover', ready: true },

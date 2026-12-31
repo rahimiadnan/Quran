@@ -161,7 +161,30 @@ test('signs: filter by field, open a sign with its live verse, root count and re
   await expect(page.getByTestId('verdict').first()).toHaveAttribute('data-verdict', 'reproduced')
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'claim/web-sirius-861', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'scan', 'scan?m=hunt', 'scan?m=ratio', 'signs', 'signs/tariq', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
+test('observatory: overview numbers, dictionary heatmap, star map with baseline, root forest', async ({ page }) => {
+  await page.goto('/#/cerap')
+  await expect(page.getByTestId('ov-words')).toHaveText('77,429')
+  await expect(page.getByTestId('skyline').locator('div')).toHaveCount(114)
+
+  await page.getByTestId('cerap-tab-dictionary').click()
+  await expect(page.getByTestId('heatmap').locator('div')).toHaveCount(114)
+  await page.getByTestId('dict-search').fill('sabar')
+  await expect(page.getByTestId('dict-list').locator('li').first()).toBeVisible()
+
+  await page.getByTestId('cerap-tab-stars').click()
+  await expect(page.getByTestId('star-summary')).toContainText('2:136')
+  await page.getByRole('button', { name: 'Jambatan' }).click()
+  await expect(page).toHaveURL(/t=bridges/)
+  await expect(page.getByTestId('star-summary')).toContainText('720')
+
+  await page.getByTestId('cerap-tab-roots').click()
+  await expect(page.getByTestId('root-count')).toHaveText('854')
+  await page.getByTestId('root-input').fill('ص ب ر')
+  await page.getByTestId('root-input').press('Enter')
+  await expect(page.getByTestId('root-count')).toHaveText('103')
+})
+
+for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'claim/web-sirius-861', 'cerap', 'cerap?v=dictionary', 'cerap?v=stars', 'cerap?v=stars&t=bridges', 'cerap?v=roots', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'scan', 'scan?m=hunt', 'scan?m=ratio', 'signs', 'signs/tariq', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

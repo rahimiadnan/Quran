@@ -1,6 +1,15 @@
 # Changelog
 
 ## Unreleased
+### Phase 8 — Balai Cerap / Observatory (#9)
+- `#/cerap` with four views:
+  - **Tinjauan (Overview):** live totals (114 · 6,236 · 77,429 words · 325,386 letters · 4,763 lemmas · 1,651 roots · 1,958 lemmas used once · Allah 2,699 · 86 Makki / 28 Madani) and a revelation-order skyline (Madani verses average 18.5 words against 10.3 for Makki).
+  - **Kamus Hidup (Living Dictionary):** lemmas ranked by frequency (optionally only words with a root), rare gems (hapax), search in Malay/English/Arabic, and a 114-cell heatmap per lemma linking into Tanya.
+  - **Peta Bintang (Star Map):** arc maps for prophets named in the same verse, mentions around any name (default Allah), bridges (lemmas in exactly two surahs) in mushaf and revelation order. Every link is compared with chance: co-mentions with an independence baseline and a Bonferroni-corrected Poisson test; bridges with a configuration-model expectation.
+  - **Hutan Akar (Root Forest):** a radial tree for any of 1,651 roots (presets, typed or random), branches sized by count, each linking into Tanya.
+- Findings: 22 of 103 prophet/name pairs co-occur far above chance (families and lists of prophets); Allah is named with Musa less than expected and with Isa more; neighbouring surahs share rare vocabulary 1.35× chance in mushaf order and 2× in revelation order (with a circularity caution).
+- Data: `data/curated/revelation_order.json` (Tanzil, Egyptian standard edition) and `data/curated/names.json` (39 named figures; Ṣāliḥ and Dhul-Kifl pinned to their verses).
+
 ### Phase 7 — Ayat & Sains / Signs & Science, Pengimbas / Scanner (#8)
 - `data/curated/signs.json`: 45 signs (the 44 cards of dailymuslim.org/quran-miracles plus aṭ-Ṭāriq 86:1–3), written in our own words: the modern claim, the classical reading and a label (14 descriptive, 27 interpretive, 4 disputed). Each links to its source and to quran.com.
 - `#/signs` and `#/signs/<id>`: filters by field and label; the verse text (verbatim Tanzil) with the key root highlighted, the Malay/English translation, and live root statistics with links into Tanya.

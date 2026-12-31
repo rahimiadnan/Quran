@@ -16,7 +16,8 @@
     "timeline": "Sejarah",
     "tawafuq": "Peta Tawafuq",
     "scan": "Pengimbas",
-    "signs": "Ayat & Sains"
+    "signs": "Ayat & Sains",
+    "cerap": "Balai Cerap"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -72,6 +73,10 @@
       "signs": {
         "title": "Ayat & Sains",
         "desc": "45 dakwaan sains, dengan label jujur dan bacaan klasik."
+      },
+      "cerap": {
+        "title": "Balai Cerap",
+        "desc": "Angka utama, kamus hidup, peta bintang surah dan hutan akar kata."
       }
     }
   },
@@ -429,7 +434,7 @@
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 7: Ayat & Sains, Pengimbas",
+    "phase": "Fasa 8: Balai Cerap",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   },
   "signs": {
@@ -546,5 +551,108 @@
     "ratioHelp": "Setiap pasangan surah A/B (A ≠ B) diuji: 114 × 113 = 12,882 nisbah.",
     "ratioResult": "daripada {{total}} nisbah berada dalam ±{{tol}}% daripada {{x}}.",
     "ratioRandom": "Garis dasar: {{p}}% nilai rawak dalam ±20% di sekitar sasaran juga menemui sekurang-kurangnya satu padanan."
+  },
+  "cerap": {
+    "title": "Balai Cerap",
+    "lead": "Melihat Al-Quran sebagai data: setiap angka dikira terus daripada teks Tanzil dan Quranic Arabic Corpus, dan setiap corak diletakkan di sebelah apa yang dijangka secara kebetulan.",
+    "arcLegend": "Lengkungan emas = lebih kerap daripada dijangka secara kebetulan. Tebal = lebih kerap. Tinggi palang = bilangan sebutan. Klik titik untuk fokus.",
+    "tabs": {
+      "overview": "Tinjauan",
+      "dictionary": "Kamus Hidup",
+      "stars": "Peta Bintang",
+      "roots": "Hutan Akar"
+    },
+    "tabsAr": {
+      "overview": "المنظر",
+      "dictionary": "المعجم",
+      "stars": "البروج",
+      "roots": "الجذور"
+    },
+    "leads": {
+      "overview": "Angka besar Al-Quran dan garis langit wahyu.",
+      "dictionary": "Kata yang paling kerap dan permata yang muncul sekali sahaja, dengan taburan merentas 114 surah.",
+      "stars": "Bagaimana nama dan surah saling berkait. Sambungan dikira daripada teks, bukan dilukis dengan tangan, dan dibandingkan dengan kebetulan.",
+      "roots": "Bahasa Arab tumbuh daripada akar tiga huruf. Satu akar bercambah menjadi banyak perkataan: pilih satu dan lihat pohonnya."
+    },
+    "ov": {
+      "surahs": "Surah",
+      "ayahs": "Ayat",
+      "words": "Kalimah",
+      "letters": "Huruf",
+      "lemmas": "Kata dasar unik",
+      "roots": "Akar kata",
+      "hapax": "Kata sekali sahaja",
+      "allah": "Lafaz \"Allah\"",
+      "makki": "Makki (Makkah)",
+      "madani": "Madani (Madinah)",
+      "note": "Kalimah mengikut QAC (77,429). Huruf ialah rangka tulisan teks Tanzil Uthmani tanpa Basmalah awal surah; kaedah lain memberi jumlah yang sedikit berbeza."
+    },
+    "sky": {
+      "title": "Garis langit wahyu",
+      "order": "Susunan",
+      "revelation": "Tertib penurunan",
+      "mushaf": "Tertib mushaf",
+      "firstLast": "Mula-mula: {{first}} → terakhir: {{last}}",
+      "perVerse": "Setiap palang ialah satu surah; tinggi = bilangan kalimah. Ayat Madani lebih panjang: purata {{madani}} kalimah setiap ayat, berbanding {{makki}} bagi Makki.",
+      "source": "Tertib penurunan mengikut Tanzil (edisi standard Mesir, 1924). Ia rekonstruksi tradisional; ulama berbeza pendapat tentang kedudukan sebahagian surah.",
+      "muqattaat": "Huruf misteri (al-muqaṭṭaʿāt) → Teroka"
+    },
+    "dict": {
+      "search": "Cari perkataan, makna atau akar…",
+      "mode": "Senarai",
+      "frequent": "Paling kerap",
+      "rare": "Permata jarang",
+      "rootOnly": "Kata yang mempunyai akar sahaja",
+      "rootOnlyHelp": "Tanpa akar: kata ganti nama dan partikel seperti مِن، ما، الَّذِي.",
+      "rareHelp": "Kata dasar yang muncul sekali sahaja dalam seluruh Al-Quran (hapax legomena), mengikut tertib mushaf.",
+      "count": "{{n}} kata dasar",
+      "spread": "{{count}} kali dalam {{surahs}} surah; paling banyak dalam {{top}} ({{n}}).",
+      "heatHelp": "Setiap petak = satu surah (tertib mushaf, 19 setiap baris). Lebih terang = lebih kerap.",
+      "inAsk": "Kira dan lihat bukti dalam Tanya →"
+    },
+    "root": {
+      "presets": "Akar pilihan",
+      "type": "Taip akar",
+      "show": "Tunjuk",
+      "random": "Akar rawak",
+      "missing": "Akar ini tiada dalam Al-Quran (atau ejaan berbeza).",
+      "tree": "Pohon akar {{root}}",
+      "root": "akar",
+      "occurrences": "kemunculan · {{surahs}} surah",
+      "lemmas": "kata terbitan",
+      "more": "Pohon menunjukkan 16 cabang terbesar; {{n}} lagi dalam senarai di bawah.",
+      "help": "Klik cabang untuk mengira dan melihat setiap ayat dalam Tanya. Akar mengikut Quranic Arabic Corpus."
+    },
+    "star": {
+      "view": "Paparan",
+      "tabs": {
+        "prophets": "Para Nabi",
+        "names": "Sebutan",
+        "bridges": "Jambatan",
+        "chrono": "Kronologi"
+      },
+      "nodeTitle": "{{name}}: {{count}} kali dalam {{surahs}} surah",
+      "obsExp": "sebenar / dijangka {{o}}",
+      "prophetsSummary": "Lengkungan = dua nabi disebut dalam ayat yang sama. {{linked}} daripada {{tested}} pasangan pernah bersama; {{notable}} jauh lebih kerap daripada kebetulan (selepas mengambil kira semua pasangan yang diuji). Kebanyakannya keluarga (Ibrahim, Ishak, Yaakub) dan senarai nabi (cth. 2:136, 6:84).",
+      "namesSummary": "Pilih satu nama untuk melihat dengan siapa ia disebut dalam ayat yang sama. {{linked}} pasangan pernah bersama; {{notable}} jauh lebih kerap daripada kebetulan. Contoh: Allah disebut bersama Musa kurang daripada dijangka (kisah naratif), tetapi bersama Isa lebih (perbincangan akidah).",
+      "topPairs": "Pasangan paling kerap",
+      "partners": "{{name}}: {{n}} rakan",
+      "pair": "Pasangan",
+      "observed": "Ayat bersama",
+      "expected": "Dijangka",
+      "notable": "Penilaian",
+      "above": "jauh lebih kerap",
+      "below": "kurang daripada dijangka",
+      "chance": "dalam julat kebetulan",
+      "coHelp": "Dijangka = (ayat dengan nama A × ayat dengan nama B) ÷ 6,236, iaitu jika kedua-dua nama diletakkan dalam ayat secara bebas. Hanya nama dikira, bukan gelaran (cth. \"Rasul\").",
+      "surahTitle": "{{n}}. {{name}}: {{words}} kalimah, {{bridges}} jambatan",
+      "bridgesSummary": "Jambatan = kata dasar yang muncul dalam dua surah sahaja ({{total}} kata). Surah bersebelahan dalam mushaf berkongsi {{o}} jambatan, berbanding {{e}} jika rawak ({{x}}×). Dalam tertib penurunan: {{o2}} berbanding {{e2}} ({{x2}}×).",
+      "chronoSummary": "Surah disusun mengikut tertib penurunan. Surah yang turun berturutan berkongsi {{o}} jambatan, berbanding {{e}} jika rawak ({{x}}×), lebih kuat daripada tertib mushaf ({{o2}} berbanding {{e2}}, {{x2}}×).",
+      "allBridges": "Tunjuk jambatan tunggal juga",
+      "topBridges": "Jambatan terkuat",
+      "bridgesOf": "Jambatan surah {{n}} ({{name}})",
+      "bridgesHelp": "Dijangka mengikut model rawak yang mengekalkan bilangan jambatan setiap surah (surah panjang berkongsi lebih banyak). Emas = sekurang-kurangnya 3 kata dan lebih 2× dijangka.",
+      "chronoHelp": "Berhati-hati: sebahagian tertib penurunan tradisional disusun berdasarkan gaya dan kandungan surah, jadi persamaan kosa kata antara surah berturutan mungkin sebahagiannya kesan cara tertib itu dibina."
+    }
   }
 }

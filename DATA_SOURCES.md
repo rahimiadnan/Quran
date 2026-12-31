@@ -36,6 +36,8 @@ Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 | `data/curated/tawafuq_words.json` | Words analysed on the Tawafuq Map (exact QAC lemmas), tolerances and baseline settings |
 | `data/curated/ask_dictionary.json` | Everyday Malay/English keywords mapped to exact QAC lemmas for Tanya (Ask), with themes and usage notes; reviewed by the project owner, every lemma checked against the corpus by a test |
 | `data/curated/signs.json` | Ayat & Sains: 45 verses often linked to science. Field, verse reference and link follow the cards of dailymuslim.org/quran-miracles (and questionsonislam.com for aṭ-Ṭāriq); all wording (claim, classical reading, label) is this project's own summary. Scientific statements are summaries [NEEDS EXTERNAL CHECK against the linked sources]. A test checks every key root occurs in its passage |
+| `data/curated/revelation_order.json` | Order of revelation from Tanzil quran-data (Egyptian standard edition, CC BY 3.0); a test checks it is a permutation consistent with the Makki/Madani labels [NEEDS EXTERNAL CHECK against tanzil.net] |
+| `data/curated/names.json` | 39 named figures (Allah, 25 prophets, others) mapped to exact QAC lemmas for the Star Map; Ṣāliḥ and Dhul-Kifl are restricted to their verses because the same lemmas are also ordinary words |
 
 ## Evaluated, not used
 | Dataset | Reason |

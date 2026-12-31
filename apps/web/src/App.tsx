@@ -17,6 +17,7 @@ import { Timeline } from './pages/Timeline'
 
 // The signs text (45 entries in two languages) is only loaded when the page is opened.
 const Signs = lazy(() => import('./pages/Signs').then((m) => ({ default: m.Signs })))
+const Cerap = lazy(() => import('./pages/Cerap').then((m) => ({ default: m.Cerap })))
 
 function Page() {
   const { t } = useTranslation()
@@ -36,6 +37,12 @@ function Page() {
       return <Discover />
     case 'scan':
       return <Scan />
+    case 'cerap':
+      return (
+        <Suspense fallback={<Loading />}>
+          <Cerap />
+        </Suspense>
+      )
     case 'signs':
       return (
         <Suspense fallback={<Loading />}>
