@@ -5,6 +5,9 @@ import { fmt, useLang } from '../lib/format'
 import { href } from '../lib/router'
 
 const ENTRIES = [
+  { key: 'rasa', to: 'rasa', ready: true },
+  { key: 'hafazan', to: 'hafazan', ready: true },
+  { key: 'kosa', to: 'kosa', ready: true },
   { key: 'verify', to: 'claims', ready: true },
   { key: 'cerap', to: 'cerap', ready: true },
   { key: 'map', to: 'tawafuq', ready: true },

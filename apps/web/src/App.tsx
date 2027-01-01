@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Layout } from './components/Layout'
 import { Loading } from './components/ui'
@@ -18,6 +18,13 @@ import { Timeline } from './pages/Timeline'
 // The signs text (45 entries in two languages) is only loaded when the page is opened.
 const Signs = lazy(() => import('./pages/Signs').then((m) => ({ default: m.Signs })))
 const Cerap = lazy(() => import('./pages/Cerap').then((m) => ({ default: m.Cerap })))
+const Hafazan = lazy(() => import('./pages/Hafazan').then((m) => ({ default: m.Hafazan })))
+const Kosa = lazy(() => import('./pages/Kosa').then((m) => ({ default: m.Kosa })))
+const Rasa = lazy(() => import('./pages/Rasa').then((m) => ({ default: m.Rasa })))
+
+function Lazy({ children }: { children: ReactNode }) {
+  return <Suspense fallback={<Loading />}>{children}</Suspense>
+}
 
 function Page() {
   const { t } = useTranslation()
@@ -42,6 +49,24 @@ function Page() {
         <Suspense fallback={<Loading />}>
           <Cerap />
         </Suspense>
+      )
+    case 'hafazan':
+      return (
+        <Lazy>
+          <Hafazan />
+        </Lazy>
+      )
+    case 'kosa':
+      return (
+        <Lazy>
+          <Kosa />
+        </Lazy>
+      )
+    case 'rasa':
+      return (
+        <Lazy>
+          <Rasa />
+        </Lazy>
       )
     case 'signs':
       return (

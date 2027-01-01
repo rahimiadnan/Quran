@@ -38,6 +38,9 @@ Malay surah names use the Tanzil transliteration (`name_translit`) for now.
 | `data/curated/signs.json` | Ayat & Sains: 45 verses often linked to science. Field, verse reference and link follow the cards of dailymuslim.org/quran-miracles (and questionsonislam.com for aṭ-Ṭāriq); all wording (claim, classical reading, label) is this project's own summary. Scientific statements are summaries [NEEDS EXTERNAL CHECK against the linked sources]. A test checks every key root occurs in its passage |
 | `data/curated/revelation_order.json` | Order of revelation from Tanzil quran-data (Egyptian standard edition, CC BY 3.0); a test checks it is a permutation consistent with the Makki/Madani labels [NEEDS EXTERNAL CHECK against tanzil.net] |
 | `data/curated/names.json` | 39 named figures (Allah, 25 prophets, others) mapped to exact QAC lemmas for the Star Map; Ṣāliḥ and Dhul-Kifl are restricted to their verses because the same lemmas are also ordinary words |
+| `data/curated/vocab500.json` | Short Malay/English glosses for the 500 most frequent QAC lemmas (order checked against the corpus by a test). Written by this project; the ranking idea follows hafiz-quran.com/top-500-words-in-the-quran, but no text was copied [NEEDS EXTERNAL CHECK by an Arabic teacher] |
+| `data/curated/moods.json` | Verse references for 12 moods and 29 Quranic duas, with short labels; verse text and translations come from data/build. A test checks every reference [NEEDS EXTERNAL CHECK by an ustaz] |
+| `data/curated/mushaf_index.json` | First verse and number of text lines on each Layout B page, and the 30 juz starts; derived from `data/build/layout_b.json` |
 
 ## Evaluated, not used
 | Dataset | Reason |

@@ -17,7 +17,10 @@
     "tawafuq": "Tawafuq Map",
     "scan": "Scanner",
     "signs": "Signs & Science",
-    "cerap": "Observatory"
+    "cerap": "Observatory",
+    "hafazan": "Memorise",
+    "kosa": "Vocabulary",
+    "rasa": "Verses for You"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -77,6 +80,18 @@
       "cerap": {
         "title": "Observatory",
         "desc": "Key numbers, a living dictionary, a surah star map and a forest of roots."
+      },
+      "hafazan": {
+        "title": "Memorise",
+        "desc": "A daily plan: new lesson, recent review, long revision."
+      },
+      "kosa": {
+        "title": "Vocabulary 500",
+        "desc": "Flashcards for the 500 most frequent words, about 78% of the text."
+      },
+      "rasa": {
+        "title": "Verses for You",
+        "desc": "Pick how you feel today, or find a Quranic dua."
       }
     }
   },
@@ -434,7 +449,7 @@
   },
   "footer": {
     "nonCommercial": "Non-commercial project.",
-    "phase": "Phase 8: Observatory",
+    "phase": "Phase 9: Memorise, Vocabulary, Verses for You",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   },
   "signs": {
@@ -654,5 +669,145 @@
       "bridgesHelp": "Expected from a random model that keeps each surah's number of bridges (long surahs share more). Gold = at least 3 lemmas and over 2× expected.",
       "chronoHelp": "Caution: the traditional revelation order was partly reconstructed from the style and content of the surahs, so shared vocabulary between neighbours may partly reflect how the order was built."
     }
+  },
+  "verse": {
+    "listen": "Listen on quran.com ↗"
+  },
+  "hafazan": {
+    "title": "Memorise the Quran",
+    "lead": "The key is a three-part daily loop: a new lesson (sabaq), review of recent lessons (sabqi) and revision of older ones (manzil). A little every day beats a lot now and then. Progress is saved on this device only.",
+    "tabs": {
+      "today": "Today",
+      "practice": "Practise",
+      "plan": "Plan",
+      "guide": "Guide"
+    },
+    "where": "page {{page}}, juz {{juz}}, ≈{{lines}} lines",
+    "practice": "Practise →",
+    "nothingYet": "Nothing yet. This fills up after a few days.",
+    "progress": "Lessons done",
+    "estimate": "Estimated time left: {{weeks}} weeks (≈{{years}} years) at {{perWeek}} days a week.",
+    "sabaq": "1 · New lesson (sabaq)",
+    "sabaqDesc": "Memorise this first, when your mind is freshest.",
+    "startPractice": "Start practice",
+    "complete": "Congratulations! Every lesson in this plan is done. Keep revising.",
+    "sabqi": "2 · Recent review (sabqi)",
+    "sabqiDesc": "Your last {{n}} lessons. Recite from memory; they are still fragile.",
+    "manzil": "3 · Long revision (manzil / dor)",
+    "manzilDesc": "Part {{part}} of {{parts}}: all older lessons come round once per cycle.",
+    "finish": "Mark today's session done",
+    "finished": "Done for today ✓",
+    "undo": "Undo last session",
+    "deviceNote": "Stored in this browser only; no account and nothing is sent anywhere.",
+    "badRange": "Invalid verse range. Example: 67:1-5",
+    "passage": "Passage",
+    "load": "Open",
+    "pattern": "Repetition pattern",
+    "patterns": {
+      "10-5-3": "10 look · 5 recall · 3 link",
+      "20-20": "20 look · 20 recall · 5 link",
+      "5-3-1": "5 look · 3 recall · 1 link (light)"
+    },
+    "memoryMode": "When reciting from memory",
+    "modes": {
+      "hint": "Show first letters",
+      "hide": "Hide everything"
+    },
+    "stepOf": "Step {{n}} / {{total}}",
+    "phases": {
+      "look": "Read verse {{v}} while looking",
+      "recall": "Recite verse {{v}} from memory",
+      "link": "Link: recite verses {{from}} to {{v}} from memory"
+    },
+    "tapReveal": "Stuck? Tap a word to reveal it.",
+    "back": "Back",
+    "skip": "Skip",
+    "practiceDone": "Done! Recite the whole passage once more without looking.",
+    "again": "Practise again",
+    "settingsTitle": "Settings",
+    "order": "Start from",
+    "orders": {
+      "juz30": "Juz 30 first",
+      "mushaf": "Al-Fatihah, in mushaf order"
+    },
+    "ordersHelp": {
+      "juz30": "An-Nas → An-Naba' (short surahs, quick wins), then Juz 29, then from Al-Fatihah.",
+      "mushaf": "In mushaf order from beginning to end."
+    },
+    "settings": {
+      "lines": "New lines per day",
+      "perWeek": "Study days per week",
+      "recent": "Lessons in recent review",
+      "cycle": "Long revision cycle (days)"
+    },
+    "linesNote": "Lines are estimated for the Madani 15-line mushaf (604 pages). A lesson never splits a verse or crosses a surah. Use the same physical mushaf every day.",
+    "planTitle": "Your plan",
+    "planSummary": "{{lessons}} lessons of about {{lines}} lines. At {{perWeek}} days a week: ≈{{weeks}} weeks (≈{{years}} years).",
+    "more": "… and {{n}} more",
+    "reset": "Reset progress",
+    "resetConfirm": "Reset memorisation progress on this device?",
+    "guide": {
+      "loop": {
+        "title": "1. The daily triple dose",
+        "body": "Every day: (a) a small new lesson; (b) recite last week's lessons from memory; (c) revise a slice of older material so everything comes round in one cycle. Never sacrifice review to add new lines: without review, old memorisation fades."
+      },
+      "pattern": {
+        "title": "2. A fixed repetition pattern",
+        "body": "For each verse: read it while looking several times, then recite it from memory, then link it to the verses before. Pick one pattern (e.g. 10-5-3 or 20-20) and stick to it. The Practise tab counts for you."
+      },
+      "anchors": {
+        "title": "3. Visual and tajwid anchors",
+        "body": "Use one physical mushaf so you remember where each verse sits on its page (this app shows the Madani mushaf page). Fix pronunciation and tajwid with a teacher before memorising; memorised mistakes are hard to remove. Listen to a reciter and recite aloud."
+      },
+      "order": {
+        "title": "4. Choose a starting order",
+        "body": "Many start with Juz 30 (short surahs, quick wins), then go in order from Juz 1. Others follow the mushaf from the start. Both work; consistency matters most."
+      },
+      "consistency": {
+        "title": "5. Consistency beats bursts",
+        "body": "Even 3–5 lines a day, 5 days a week, adds up to the whole Quran in a few years. Keep the same time each day (e.g. after Fajr) and protect your review time."
+      },
+      "sources": "Further reading (external sources)"
+    }
+  },
+  "kosa": {
+    "title": "Vocabulary 500",
+    "lead": "The 500 most frequent lemmas cover about 78% of all the words in the Quran. The list and counts come straight from the Quranic Arabic Corpus. Cards follow a spaced schedule (Leitner): the ones you know come back less and less often.",
+    "tabs": {
+      "learn": "Learn",
+      "list": "All 500"
+    },
+    "times": "{{n}} times",
+    "root": "Root:",
+    "show": "Show meaning",
+    "again": "Not yet",
+    "know": "I know it",
+    "knownWords": "words known",
+    "coverage": "of Quran words you recognise",
+    "seen": "cards seen",
+    "coverageHelp": "Known = answered right 3 times in a row. Percentage = occurrences of those words ÷ {{total}} words.",
+    "newPerDay": "New cards per day",
+    "left": "{{n}} cards left today",
+    "doneToday": "All done for today. Come back tomorrow!",
+    "search": "Search a word or meaning…",
+    "pages": "Ranks",
+    "status": {
+      "known": "known",
+      "learning": "learning",
+      "new": "new"
+    },
+    "listNote": "Short glosses written by this project; the exact sense depends on the verse. Click a word to see every occurrence in Ask."
+  },
+  "rasa": {
+    "title": "Verses for How You Feel",
+    "lead": "Pick how you feel today. You get one verse for today (it changes daily) and a list of related verses, with translation.",
+    "question": "How do you feel today?",
+    "dua": "Find a dua",
+    "note": "These verses are a starting point for reflection, not a fatwa or a substitute for a teacher or counsellor. If you are in serious distress, reach out to someone you trust or a helpline (Malaysia: Befrienders 03-7627 2929).",
+    "forYou": "Today's verse when you feel {{mood}}",
+    "another": "Another verse",
+    "all": "All verses ({{n}})",
+    "searchDua": "Search duas: parents, knowledge, patience…",
+    "duaHelp": "{{n}} duas from the Quran, with the full verse and translation."
   }
 }

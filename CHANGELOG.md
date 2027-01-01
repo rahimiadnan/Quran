@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+### Phase 9 — Hafazan, Kosa Kata 500, Ayat Ikut Rasa (#10)
+- `#/hafazan` (Memorise): a daily triple dose — new lesson (sabaq), recent review (sabqi, last N lessons) and long revision (manzil/dor, all older lessons rotated over a cycle). Lessons of about N lines (estimated from the text lines of each Madani page), never splitting a verse or crossing a surah; Juz 30-first or mushaf order; completion estimate; page and juz for each lesson. Practice mode with repetition patterns (10-5-3, 20-20, 5-3-1): look → recall (first-letter hints or hidden, tap to reveal) → link, with a tap counter. Guide tab summarising the method with links to the sources. Progress is stored in the browser only.
+- `#/kosa` (Vocabulary 500): flashcards for the 500 most frequent QAC lemmas (77.6% of all words), ranked live; Leitner spaced repetition (1/2/4/8/16 days), new cards per day, coverage of the Quran's words by the words you know; each card shows the root and a short example verse with translation; searchable list of all 500.
+- `#/rasa` (Verses for how you feel): 12 moods, each with a verse of the day (changes daily, "another verse") and its full list; 29 Quranic duas with occasions and search. Verse text and translations are live; a note and a helpline are shown.
+- Data: `data/curated/vocab500.json` (own glosses), `data/curated/moods.json` (verse references and labels), `data/curated/mushaf_index.json` (first verse and text lines per page, juz starts; derived from Layout B).
+
 ### Phase 8 — Balai Cerap / Observatory (#9)
 - `#/cerap` with four views:
   - **Tinjauan (Overview):** live totals (114 · 6,236 · 77,429 words · 325,386 letters · 4,763 lemmas · 1,651 roots · 1,958 lemmas used once · Allah 2,699 · 86 Makki / 28 Madani) and a revelation-order skyline (Madani verses average 18.5 words against 10.3 for Makki).

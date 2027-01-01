@@ -184,7 +184,50 @@ test('observatory: overview numbers, dictionary heatmap, star map with baseline,
   await expect(page.getByTestId('root-count')).toHaveText('103')
 })
 
-for (const path of ['', 'claims', 'claim/art-pair-man-woman', 'claim/web-sirius-861', 'cerap', 'cerap?v=dictionary', 'cerap?v=stars', 'cerap?v=stars&t=bridges', 'cerap?v=roots', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'scan', 'scan?m=hunt', 'scan?m=ratio', 'signs', 'signs/tariq', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
+test('hafazan: today shows the first lesson, practice counts reps to the end, finishing the day advances progress', async ({ page }) => {
+  await page.goto('/#/hafazan')
+  await expect(page.getByTestId('hafazan-done')).toContainText(/^0 \//)
+  await page.getByTestId('hafazan-start').click()
+  await expect(page).toHaveURL(/v=practice&r=114%3A1-6/)
+  await page.getByTestId('practice-range').fill('114:1')
+  await page.getByTestId('practice-range').press('Enter')
+  await expect(page).toHaveURL(/r=114%3A1$/)
+  for (let i = 0; i < 15; i++) await page.getByTestId('practice-tap').click()
+  await expect(page.getByTestId('practice-done')).toBeVisible()
+  await page.getByTestId('hafazan-tab-today').click()
+  await page.getByTestId('hafazan-finish').click()
+  await expect(page.getByTestId('hafazan-done')).toContainText(/^1 \//)
+  await expect(page.getByTestId('hafazan-finish')).toBeDisabled()
+})
+
+test('kosa: flashcards start with the most frequent word, flip to the meaning, and the list searches glosses', async ({ page }) => {
+  await page.goto('/#/kosa')
+  await expect(page.getByTestId('flashcard-word')).toHaveText('مِن')
+  await page.getByTestId('flashcard-flip').click()
+  await expect(page.getByTestId('flashcard-gloss')).toHaveText('daripada')
+  await page.getByTestId('flashcard-know').click()
+  await expect(page.getByTestId('flashcard-word')).not.toHaveText('مِن')
+  await page.getByTestId('kosa-tab-list').click()
+  await expect(page.getByTestId('kosa-list').locator('li')).toHaveCount(100)
+  await page.getByTestId('kosa-search').fill('bersabar')
+  await expect(page.getByTestId('kosa-list').locator('li').first()).toBeVisible()
+})
+
+test('rasa: pick a mood for a verse of the day, ask for another, and browse duas', async ({ page }) => {
+  await page.goto('/#/rasa')
+  await page.getByTestId('mood-sad').click()
+  await expect(page).toHaveURL(/m=sad/)
+  const today = page.getByTestId('rasa-today')
+  const first = await today.getAttribute('data-ref')
+  await page.getByTestId('rasa-another').click()
+  await expect(today).not.toHaveAttribute('data-ref', first ?? '')
+  await page.getByTestId('mood-doa').click()
+  await expect(page.getByTestId('dua-list').locator(':scope > li')).toHaveCount(29)
+  await page.getByTestId('dua-search').fill('ibu bapa')
+  await expect(page.getByTestId('dua-list').locator(':scope > li')).toHaveCount(3)
+})
+
+for (const path of ['', 'hafazan', 'hafazan?v=practice', 'hafazan?v=plan', 'hafazan?v=guide', 'kosa', 'kosa?v=list', 'rasa?m=sad', 'rasa?m=doa', 'claims', 'claim/art-pair-man-woman', 'claim/web-sirius-861', 'cerap', 'cerap?v=dictionary', 'cerap?v=stars', 'cerap?v=stars&t=bridges', 'cerap?v=roots', 'ask', `ask?l=${encodeURIComponent('صَبْر')}&u=root`, 'discover', 'discover?m=rhyme', 'discover?m=ring', 'discover?m=letters', 'scan', 'scan?m=hunt', 'scan?m=ratio', 'signs', 'signs/tariq', 'lab', 'kursi', 'timeline', 'tawafuq', 'tawafuq?v=stats', 'tawafuq?v=stack', 'learn/2']) {
   test(`no horizontal page scroll at 360px: /${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(`/#/${path}`)

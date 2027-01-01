@@ -17,7 +17,10 @@
     "tawafuq": "Peta Tawafuq",
     "scan": "Pengimbas",
     "signs": "Ayat & Sains",
-    "cerap": "Balai Cerap"
+    "cerap": "Balai Cerap",
+    "hafazan": "Hafazan",
+    "kosa": "Kosa Kata",
+    "rasa": "Ayat Ikut Rasa"
   },
   "languages": {
     "ms": "Bahasa Melayu",
@@ -77,6 +80,18 @@
       "cerap": {
         "title": "Balai Cerap",
         "desc": "Angka utama, kamus hidup, peta bintang surah dan hutan akar kata."
+      },
+      "hafazan": {
+        "title": "Hafazan",
+        "desc": "Pelan harian: hafazan baru, ulang dekat, ulang jauh."
+      },
+      "kosa": {
+        "title": "Kosa Kata 500",
+        "desc": "Kad imbas 500 kata paling kerap, kira-kira 78% teks."
+      },
+      "rasa": {
+        "title": "Ayat Ikut Rasa",
+        "desc": "Pilih perasaan anda hari ini, atau cari doa al-Quran."
       }
     }
   },
@@ -434,7 +449,7 @@
   },
   "footer": {
     "nonCommercial": "Projek bukan komersial.",
-    "phase": "Fasa 8: Balai Cerap",
+    "phase": "Fasa 9: Hafazan, Kosa Kata, Ayat Ikut Rasa",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   },
   "signs": {
@@ -654,5 +669,145 @@
       "bridgesHelp": "Dijangka mengikut model rawak yang mengekalkan bilangan jambatan setiap surah (surah panjang berkongsi lebih banyak). Emas = sekurang-kurangnya 3 kata dan lebih 2× dijangka.",
       "chronoHelp": "Berhati-hati: sebahagian tertib penurunan tradisional disusun berdasarkan gaya dan kandungan surah, jadi persamaan kosa kata antara surah berturutan mungkin sebahagiannya kesan cara tertib itu dibina."
     }
+  },
+  "verse": {
+    "listen": "Dengar di quran.com ↗"
+  },
+  "hafazan": {
+    "title": "Hafazan",
+    "lead": "Kunci hafazan ialah gelung harian tiga bahagian: hafazan baru (sabaq), ulang yang baru dihafaz (sabqi) dan ulang yang lama (manzil). Sedikit setiap hari lebih baik daripada banyak sekali-sekala. Kemajuan disimpan dalam peranti ini sahaja.",
+    "tabs": {
+      "today": "Hari ini",
+      "practice": "Latih",
+      "plan": "Pelan",
+      "guide": "Panduan"
+    },
+    "where": "halaman {{page}}, juzuk {{juz}}, ≈{{lines}} baris",
+    "practice": "Latih →",
+    "nothingYet": "Belum ada. Ia akan muncul selepas beberapa hari.",
+    "progress": "Pelajaran selesai",
+    "estimate": "Anggaran masa tinggal: {{weeks}} minggu (≈{{years}} tahun) pada {{perWeek}} hari seminggu.",
+    "sabaq": "1 · Hafazan baru (sabaq)",
+    "sabaqDesc": "Hafaz ini dahulu, ketika fikiran paling segar.",
+    "startPractice": "Mula latihan",
+    "complete": "Tahniah! Semua pelajaran dalam pelan ini selesai. Teruskan ulangan.",
+    "sabqi": "2 · Ulang dekat (sabqi)",
+    "sabqiDesc": "{{n}} pelajaran terakhir. Baca dari ingatan; ia masih rapuh.",
+    "manzil": "3 · Ulang jauh (manzil / dor)",
+    "manzilDesc": "Bahagian {{part}} daripada {{parts}}: semua hafazan lama diulang sekali setiap kitaran.",
+    "finish": "Tanda sesi hari ini selesai",
+    "finished": "Selesai untuk hari ini ✓",
+    "undo": "Batal sesi terakhir",
+    "deviceNote": "Disimpan dalam pelayar ini sahaja; tiada akaun dan tiada data dihantar.",
+    "badRange": "Julat ayat tidak sah. Contoh: 67:1-5",
+    "passage": "Petikan",
+    "load": "Buka",
+    "pattern": "Corak ulangan",
+    "patterns": {
+      "10-5-3": "10 lihat · 5 hafaz · 3 sambung",
+      "20-20": "20 lihat · 20 hafaz · 5 sambung",
+      "5-3-1": "5 lihat · 3 hafaz · 1 sambung (ringan)"
+    },
+    "memoryMode": "Ketika menghafaz",
+    "modes": {
+      "hint": "Tunjuk huruf pertama",
+      "hide": "Sembunyi semua"
+    },
+    "stepOf": "Langkah {{n}} / {{total}}",
+    "phases": {
+      "look": "Baca ayat {{v}} sambil melihat",
+      "recall": "Baca ayat {{v}} dari ingatan",
+      "link": "Sambung: baca ayat {{from}} hingga {{v}} dari ingatan"
+    },
+    "tapReveal": "Tersekat? Ketik perkataan untuk melihatnya.",
+    "back": "Kembali",
+    "skip": "Langkau",
+    "practiceDone": "Selesai! Baca sekali lagi keseluruhan petikan tanpa melihat.",
+    "again": "Ulang latihan",
+    "settingsTitle": "Tetapan",
+    "order": "Mula dari",
+    "orders": {
+      "juz30": "Juzuk 30 dahulu",
+      "mushaf": "Al-Fatihah, ikut mushaf"
+    },
+    "ordersHelp": {
+      "juz30": "An-Nas → An-Naba' (surah pendek, cepat rasa berjaya), kemudian Juzuk 29, kemudian dari Al-Fatihah.",
+      "mushaf": "Ikut susunan mushaf dari awal hingga akhir."
+    },
+    "settings": {
+      "lines": "Baris baru sehari",
+      "perWeek": "Hari belajar seminggu",
+      "recent": "Pelajaran dalam ulang dekat",
+      "cycle": "Kitaran ulang jauh (hari)"
+    },
+    "linesNote": "Baris dianggarkan untuk mushaf Madani 15 baris (604 halaman). Pelajaran tidak memotong ayat atau melintasi surah. Gunakan satu mushaf fizikal yang sama setiap hari.",
+    "planTitle": "Pelan anda",
+    "planSummary": "{{lessons}} pelajaran kira-kira {{lines}} baris. Pada {{perWeek}} hari seminggu: ≈{{weeks}} minggu (≈{{years}} tahun).",
+    "more": "… dan {{n}} lagi",
+    "reset": "Set semula kemajuan",
+    "resetConfirm": "Set semula kemajuan hafazan pada peranti ini?",
+    "guide": {
+      "loop": {
+        "title": "1. Dos tiga kali sehari",
+        "body": "Setiap hari: (a) hafazan baru, sedikit sahaja; (b) ulang pelajaran minggu lepas dari ingatan; (c) ulang sebahagian hafazan lama supaya semuanya diulang dalam satu kitaran. Jangan korbankan ulangan untuk menambah hafazan baru: tanpa ulangan, hafazan lama akan hilang."
+      },
+      "pattern": {
+        "title": "2. Corak ulangan yang tetap",
+        "body": "Untuk setiap ayat: baca sambil melihat beberapa kali, kemudian baca dari ingatan, kemudian sambung dengan ayat-ayat sebelumnya. Pilih satu corak (cth. 10-5-3 atau 20-20) dan kekalkan. Tab Latih mengira untuk anda."
+      },
+      "anchors": {
+        "title": "3. Sauh visual dan tajwid",
+        "body": "Gunakan satu mushaf fizikal yang sama supaya anda ingat kedudukan ayat pada halaman (aplikasi ini menunjukkan halaman mushaf Madani). Betulkan bacaan dan tajwid dengan guru sebelum menghafaz; kesilapan yang dihafaz sukar dibuang. Dengar bacaan qari dan baca dengan suara."
+      },
+      "order": {
+        "title": "4. Pilih susunan mula",
+        "body": "Ramai bermula dengan Juzuk 30 (surah pendek, cepat rasa berjaya), kemudian dari Juzuk 1 ikut susunan. Ada juga yang terus ikut mushaf dari awal. Kedua-duanya baik; yang penting konsisten."
+      },
+      "consistency": {
+        "title": "5. Konsisten mengatasi semangat",
+        "body": "Walaupun 3–5 baris sehari, dalam 5 hari seminggu ia menjadi seluruh al-Quran dalam beberapa tahun. Tetapkan masa yang sama setiap hari (cth. selepas Subuh) dan lindungi masa ulangan."
+      },
+      "sources": "Bacaan lanjut (sumber luar)"
+    }
+  },
+  "kosa": {
+    "title": "Kosa Kata 500",
+    "lead": "500 kata dasar paling kerap dalam al-Quran merangkumi kira-kira 78% daripada semua perkataan. Senarai dan bilangan dikira terus daripada Quranic Arabic Corpus. Kad diulang mengikut jadual (Leitner): yang anda tahu muncul semakin jarang.",
+    "tabs": {
+      "learn": "Belajar",
+      "list": "Senarai 500"
+    },
+    "times": "{{n}} kali",
+    "root": "Akar:",
+    "show": "Tunjuk makna",
+    "again": "Belum ingat",
+    "know": "Ingat",
+    "knownWords": "kata dikuasai",
+    "coverage": "perkataan al-Quran yang anda kenal",
+    "seen": "kad pernah dilihat",
+    "coverageHelp": "Dikuasai = dijawab betul 3 kali berturut-turut. Peratus = kemunculan kata-kata itu ÷ {{total}} perkataan.",
+    "newPerDay": "Kad baru sehari",
+    "left": "{{n}} kad lagi hari ini",
+    "doneToday": "Selesai untuk hari ini. Datang lagi esok!",
+    "search": "Cari perkataan atau makna…",
+    "pages": "Kedudukan",
+    "status": {
+      "known": "dikuasai",
+      "learning": "sedang belajar",
+      "new": "baru"
+    },
+    "listNote": "Makna ringkas ditulis oleh projek ini; makna sebenar bergantung pada ayat. Klik perkataan untuk melihat setiap kemunculannya dalam Tanya."
+  },
+  "rasa": {
+    "title": "Ayat Ikut Rasa",
+    "lead": "Pilih perasaan anda hari ini. Anda akan mendapat satu ayat untuk hari ini (berubah setiap hari) dan senarai ayat lain yang berkaitan, bersama terjemahannya.",
+    "question": "Bagaimana perasaan anda hari ini?",
+    "dua": "Cari doa",
+    "note": "Pilihan ayat ialah titik mula untuk renungan, bukan fatwa atau ganti kepada guru atau kaunselor. Jika anda dalam kesusahan yang berat, hubungi orang yang dipercayai atau talian bantuan (Malaysia: Befrienders 03-7627 2929).",
+    "forYou": "Ayat hari ini untuk hati yang {{mood}}",
+    "another": "Ayat lain",
+    "all": "Semua ayat ({{n}})",
+    "searchDua": "Cari doa: ibu bapa, ilmu, sabar…",
+    "duaHelp": "{{n}} doa daripada al-Quran, dengan ayat penuh dan terjemahan."
   }
 }

@@ -1,0 +1,2505 @@
+{
+ "$comment": "Kosa Kata 500: glosses for the 500 most frequent QAC lemmas (ranked live from data/build/word.json; ties at 20 occurrences follow mushaf order of first occurrence). Short glosses written by this project, not copied; a word's sense varies by context, so each card also shows a verse. [NEEDS EXTERNAL CHECK by an Arabic teacher]",
+ "words": [
+  {
+   "lemma": "مِن",
+   "en": "from",
+   "ms": "daripada"
+  },
+  {
+   "lemma": "اللَّه",
+   "en": "Allah",
+   "ms": "Allah"
+  },
+  {
+   "lemma": "ما",
+   "en": "what; not",
+   "ms": "apa; tidak"
+  },
+  {
+   "lemma": "فِي",
+   "en": "in",
+   "ms": "di dalam"
+  },
+  {
+   "lemma": "لا",
+   "en": "no; not",
+   "ms": "tidak; jangan"
+  },
+  {
+   "lemma": "إِنّ",
+   "en": "indeed",
+   "ms": "sesungguhnya"
+  },
+  {
+   "lemma": "قالَ",
+   "en": "he said",
+   "ms": "berkata"
+  },
+  {
+   "lemma": "الَّذِي",
+   "en": "who, which (the one)",
+   "ms": "yang"
+  },
+  {
+   "lemma": "عَلَى",
+   "en": "on, upon",
+   "ms": "di atas, ke atas"
+  },
+  {
+   "lemma": "كانَ",
+   "en": "was, to be",
+   "ms": "adalah, telah"
+  },
+  {
+   "lemma": "ذا",
+   "en": "this, that",
+   "ms": "ini, itu"
+  },
+  {
+   "lemma": "رَبّ",
+   "en": "Lord",
+   "ms": "Tuhan"
+  },
+  {
+   "lemma": "مَن",
+   "en": "who, whoever",
+   "ms": "sesiapa"
+  },
+  {
+   "lemma": "إِلَى",
+   "en": "to, towards",
+   "ms": "kepada, ke"
+  },
+  {
+   "lemma": "إِن",
+   "en": "if",
+   "ms": "jika"
+  },
+  {
+   "lemma": "إِلّا",
+   "en": "except, but",
+   "ms": "kecuali, melainkan"
+  },
+  {
+   "lemma": "أَن",
+   "en": "that, to",
+   "ms": "bahawa, untuk"
+  },
+  {
+   "lemma": "آمَنَ",
+   "en": "believed",
+   "ms": "beriman"
+  },
+  {
+   "lemma": "يَوْم",
+   "en": "day",
+   "ms": "hari"
+  },
+  {
+   "lemma": "عَن",
+   "en": "from, about",
+   "ms": "dari, tentang"
+  },
+  {
+   "lemma": "أَرْض",
+   "en": "earth, land",
+   "ms": "bumi"
+  },
+  {
+   "lemma": "إِذا",
+   "en": "when",
+   "ms": "apabila"
+  },
+  {
+   "lemma": "قَد",
+   "en": "indeed, already",
+   "ms": "sesungguhnya, telah"
+  },
+  {
+   "lemma": "قَوْم",
+   "en": "people, nation",
+   "ms": "kaum"
+  },
+  {
+   "lemma": "عَلِمَ",
+   "en": "knew",
+   "ms": "mengetahui"
+  },
+  {
+   "lemma": "آيَة",
+   "en": "sign, verse",
+   "ms": "tanda, ayat"
+  },
+  {
+   "lemma": "أَنّ",
+   "en": "that",
+   "ms": "bahawa"
+  },
+  {
+   "lemma": "كُلّ",
+   "en": "every, all",
+   "ms": "setiap, semua"
+  },
+  {
+   "lemma": "لَم",
+   "en": "did not",
+   "ms": "tidak (lampau)"
+  },
+  {
+   "lemma": "جَعَلَ",
+   "en": "made",
+   "ms": "menjadikan"
+  },
+  {
+   "lemma": "ثُمّ",
+   "en": "then",
+   "ms": "kemudian"
+  },
+  {
+   "lemma": "رَسُول",
+   "en": "messenger",
+   "ms": "rasul, utusan"
+  },
+  {
+   "lemma": "عَذاب",
+   "en": "punishment",
+   "ms": "azab, seksaan"
+  },
+  {
+   "lemma": "سَماء",
+   "en": "sky, heaven",
+   "ms": "langit"
+  },
+  {
+   "lemma": "نَفْس",
+   "en": "soul, self",
+   "ms": "jiwa, diri"
+  },
+  {
+   "lemma": "كَفَرَ",
+   "en": "disbelieved",
+   "ms": "kufur, ingkar"
+  },
+  {
+   "lemma": "شَىْء",
+   "en": "thing",
+   "ms": "sesuatu"
+  },
+  {
+   "lemma": "أَو",
+   "en": "or",
+   "ms": "atau"
+  },
+  {
+   "lemma": "جاءَ",
+   "en": "came",
+   "ms": "datang"
+  },
+  {
+   "lemma": "عَمِلَ",
+   "en": "did, worked",
+   "ms": "beramal, berbuat"
+  },
+  {
+   "lemma": "آتَى",
+   "en": "gave",
+   "ms": "memberi"
+  },
+  {
+   "lemma": "رَأَى",
+   "en": "saw",
+   "ms": "melihat"
+  },
+  {
+   "lemma": "بَيْن",
+   "en": "between",
+   "ms": "di antara"
+  },
+  {
+   "lemma": "أَتَى",
+   "en": "came, brought",
+   "ms": "datang, membawa"
+  },
+  {
+   "lemma": "كِتاب",
+   "en": "book",
+   "ms": "kitab"
+  },
+  {
+   "lemma": "حَقّ",
+   "en": "truth, right",
+   "ms": "kebenaran, hak"
+  },
+  {
+   "lemma": "قَبْل",
+   "en": "before",
+   "ms": "sebelum"
+  },
+  {
+   "lemma": "ناس",
+   "en": "people, mankind",
+   "ms": "manusia"
+  },
+  {
+   "lemma": "إِذ",
+   "en": "when (then)",
+   "ms": "ketika"
+  },
+  {
+   "lemma": "شاءَ",
+   "en": "willed",
+   "ms": "menghendaki"
+  },
+  {
+   "lemma": "أَيّ",
+   "en": "which, any",
+   "ms": "yang mana"
+  },
+  {
+   "lemma": "مُؤْمِن",
+   "en": "believer",
+   "ms": "orang beriman"
+  },
+  {
+   "lemma": "لَو",
+   "en": "if only",
+   "ms": "kalau, sekiranya"
+  },
+  {
+   "lemma": "بَعْد",
+   "en": "after",
+   "ms": "selepas"
+  },
+  {
+   "lemma": "عِند",
+   "en": "with, near",
+   "ms": "di sisi"
+  },
+  {
+   "lemma": "خَلَقَ",
+   "en": "created",
+   "ms": "mencipta"
+  },
+  {
+   "lemma": "أَنزَلَ",
+   "en": "sent down",
+   "ms": "menurunkan"
+  },
+  {
+   "lemma": "خَيْر",
+   "en": "good, better",
+   "ms": "kebaikan, lebih baik"
+  },
+  {
+   "lemma": "كَذَّبَ",
+   "en": "denied",
+   "ms": "mendustakan"
+  },
+  {
+   "lemma": "سَبِيل",
+   "en": "way, path",
+   "ms": "jalan"
+  },
+  {
+   "lemma": "دَعا",
+   "en": "called, prayed",
+   "ms": "menyeru, berdoa"
+  },
+  {
+   "lemma": "اتَّقَى",
+   "en": "feared (God), was mindful",
+   "ms": "bertakwa"
+  },
+  {
+   "lemma": "أَمْر",
+   "en": "command, matter",
+   "ms": "urusan, perintah"
+  },
+  {
+   "lemma": "لَمّا",
+   "en": "when; not yet",
+   "ms": "apabila; belum"
+  },
+  {
+   "lemma": "مَع",
+   "en": "with",
+   "ms": "bersama"
+  },
+  {
+   "lemma": "عَلِيم",
+   "en": "all-knowing",
+   "ms": "Maha Mengetahui"
+  },
+  {
+   "lemma": "بَعْض",
+   "en": "some",
+   "ms": "sebahagian"
+  },
+  {
+   "lemma": "كافِر",
+   "en": "disbeliever",
+   "ms": "orang kafir"
+  },
+  {
+   "lemma": "ذُو",
+   "en": "possessor of",
+   "ms": "yang mempunyai"
+  },
+  {
+   "lemma": "آخِر",
+   "en": "last; the Hereafter",
+   "ms": "akhir; akhirat"
+  },
+  {
+   "lemma": "غَيْر",
+   "en": "other than",
+   "ms": "selain"
+  },
+  {
+   "lemma": "جَنَّة",
+   "en": "garden, Paradise",
+   "ms": "taman, syurga"
+  },
+  {
+   "lemma": "إِلٰه",
+   "en": "god",
+   "ms": "tuhan, ilah"
+  },
+  {
+   "lemma": "نار",
+   "en": "fire",
+   "ms": "api, neraka"
+  },
+  {
+   "lemma": "هَدَى",
+   "en": "guided",
+   "ms": "memberi petunjuk"
+  },
+  {
+   "lemma": "دُون",
+   "en": "besides, other than",
+   "ms": "selain"
+  },
+  {
+   "lemma": "حَتَّى",
+   "en": "until",
+   "ms": "sehingga"
+  },
+  {
+   "lemma": "أَرادَ",
+   "en": "wanted, intended",
+   "ms": "mahu, berkehendak"
+  },
+  {
+   "lemma": "أَم",
+   "en": "or (is it)",
+   "ms": "atau adakah"
+  },
+  {
+   "lemma": "مُوسَى",
+   "en": "Musa (Moses)",
+   "ms": "Musa"
+  },
+  {
+   "lemma": "اتَّبَعَ",
+   "en": "followed",
+   "ms": "mengikut"
+  },
+  {
+   "lemma": "قَلْب",
+   "en": "heart",
+   "ms": "hati"
+  },
+  {
+   "lemma": "عَبْد",
+   "en": "servant",
+   "ms": "hamba"
+  },
+  {
+   "lemma": "أَرْسَلَ",
+   "en": "sent",
+   "ms": "mengutus"
+  },
+  {
+   "lemma": "لَعَلّ",
+   "en": "perhaps, so that",
+   "ms": "semoga, supaya"
+  },
+  {
+   "lemma": "ظالِم",
+   "en": "wrongdoer",
+   "ms": "orang zalim"
+  },
+  {
+   "lemma": "أَخَذَ",
+   "en": "took",
+   "ms": "mengambil"
+  },
+  {
+   "lemma": "بَل",
+   "en": "rather, nay",
+   "ms": "bahkan"
+  },
+  {
+   "lemma": "أَهْل",
+   "en": "family, people of",
+   "ms": "ahli, penduduk"
+  },
+  {
+   "lemma": "اتَّخَذَ",
+   "en": "took (as)",
+   "ms": "mengambil (sebagai)"
+  },
+  {
+   "lemma": "عَبَدَ",
+   "en": "worshipped",
+   "ms": "menyembah"
+  },
+  {
+   "lemma": "يَد",
+   "en": "hand",
+   "ms": "tangan"
+  },
+  {
+   "lemma": "مُبِين",
+   "en": "clear",
+   "ms": "yang nyata"
+  },
+  {
+   "lemma": "رَحِيم",
+   "en": "most merciful",
+   "ms": "Maha Penyayang"
+  },
+  {
+   "lemma": "دُنْيا",
+   "en": "world (this life)",
+   "ms": "dunia"
+  },
+  {
+   "lemma": "رَحْمَة",
+   "en": "mercy",
+   "ms": "rahmat"
+  },
+  {
+   "lemma": "ظَلَمَ",
+   "en": "wronged",
+   "ms": "menzalimi"
+  },
+  {
+   "lemma": "عَظِيم",
+   "en": "great",
+   "ms": "besar, agung"
+  },
+  {
+   "lemma": "سَأَلَ",
+   "en": "asked",
+   "ms": "bertanya, meminta"
+  },
+  {
+   "lemma": "وَجَدَ",
+   "en": "found",
+   "ms": "mendapati"
+  },
+  {
+   "lemma": "عِلْم",
+   "en": "knowledge",
+   "ms": "ilmu"
+  },
+  {
+   "lemma": "أَجْر",
+   "en": "reward",
+   "ms": "pahala, ganjaran"
+  },
+  {
+   "lemma": "لَن",
+   "en": "will never",
+   "ms": "tidak akan"
+  },
+  {
+   "lemma": "عَزِيز",
+   "en": "all-mighty",
+   "ms": "Maha Perkasa"
+  },
+  {
+   "lemma": "أَخْرَجَ",
+   "en": "brought out",
+   "ms": "mengeluarkan"
+  },
+  {
+   "lemma": "حَكِيم",
+   "en": "all-wise",
+   "ms": "Maha Bijaksana"
+  },
+  {
+   "lemma": "أَكَلَ",
+   "en": "ate",
+   "ms": "makan"
+  },
+  {
+   "lemma": "هَل",
+   "en": "is? (question)",
+   "ms": "adakah"
+  },
+  {
+   "lemma": "دِين",
+   "en": "religion; judgement",
+   "ms": "agama; pembalasan"
+  },
+  {
+   "lemma": "قَوْل",
+   "en": "word, saying",
+   "ms": "perkataan"
+  },
+  {
+   "lemma": "غَفُور",
+   "en": "oft-forgiving",
+   "ms": "Maha Pengampun"
+  },
+  {
+   "lemma": "لَيْسَ",
+   "en": "is not",
+   "ms": "bukanlah"
+  },
+  {
+   "lemma": "شَيْطان",
+   "en": "Satan",
+   "ms": "syaitan"
+  },
+  {
+   "lemma": "مَثَل",
+   "en": "example, parable",
+   "ms": "perumpamaan"
+  },
+  {
+   "lemma": "فَعَلَ",
+   "en": "did",
+   "ms": "melakukan"
+  },
+  {
+   "lemma": "مَلَك",
+   "en": "angel",
+   "ms": "malaikat"
+  },
+  {
+   "lemma": "نَظَرَ",
+   "en": "looked",
+   "ms": "melihat, memerhati"
+  },
+  {
+   "lemma": "وَلِيّ",
+   "en": "protector, ally",
+   "ms": "pelindung, wali"
+  },
+  {
+   "lemma": "مال",
+   "en": "wealth",
+   "ms": "harta"
+  },
+  {
+   "lemma": "هُدًى",
+   "en": "guidance",
+   "ms": "petunjuk"
+  },
+  {
+   "lemma": "ذَكَرَ",
+   "en": "remembered, mentioned",
+   "ms": "mengingati, menyebut"
+  },
+  {
+   "lemma": "فَضْل",
+   "en": "grace, bounty",
+   "ms": "kurnia"
+  },
+  {
+   "lemma": "لَيْل",
+   "en": "night",
+   "ms": "malam"
+  },
+  {
+   "lemma": "صَلاة",
+   "en": "prayer",
+   "ms": "solat"
+  },
+  {
+   "lemma": "كَيْف",
+   "en": "how",
+   "ms": "bagaimana"
+  },
+  {
+   "lemma": "قَتَلَ",
+   "en": "killed",
+   "ms": "membunuh"
+  },
+  {
+   "lemma": "خافَ",
+   "en": "feared",
+   "ms": "takut"
+  },
+  {
+   "lemma": "أَوَّل",
+   "en": "first",
+   "ms": "pertama"
+  },
+  {
+   "lemma": "بُنَىّ",
+   "en": "children of",
+   "ms": "anak-anak (keturunan)"
+  },
+  {
+   "lemma": "أَكْثَر",
+   "en": "most",
+   "ms": "kebanyakan, lebih banyak"
+  },
+  {
+   "lemma": "رَجَعَ",
+   "en": "returned",
+   "ms": "kembali"
+  },
+  {
+   "lemma": "أَصْحاب",
+   "en": "companions",
+   "ms": "sahabat, penghuni"
+  },
+  {
+   "lemma": "تَوَلَّى",
+   "en": "turned away",
+   "ms": "berpaling"
+  },
+  {
+   "lemma": "سَمِعَ",
+   "en": "heard",
+   "ms": "mendengar"
+  },
+  {
+   "lemma": "أَمَرَ",
+   "en": "commanded",
+   "ms": "memerintah"
+  },
+  {
+   "lemma": "جَهَنَّم",
+   "en": "Hell",
+   "ms": "neraka Jahanam"
+  },
+  {
+   "lemma": "زَوْج",
+   "en": "spouse, pair",
+   "ms": "pasangan"
+  },
+  {
+   "lemma": "دَخَلَ",
+   "en": "entered",
+   "ms": "masuk"
+  },
+  {
+   "lemma": "حَياة",
+   "en": "life",
+   "ms": "kehidupan"
+  },
+  {
+   "lemma": "ذِكْر",
+   "en": "remembrance, reminder",
+   "ms": "zikir, peringatan"
+  },
+  {
+   "lemma": "مِثْل",
+   "en": "like, similar",
+   "ms": "seperti, sama"
+  },
+  {
+   "lemma": "نَبِيّ",
+   "en": "prophet",
+   "ms": "nabi"
+  },
+  {
+   "lemma": "لَوْلا",
+   "en": "if not for",
+   "ms": "kalau tidak kerana"
+  },
+  {
+   "lemma": "أَخ",
+   "en": "brother",
+   "ms": "saudara"
+  },
+  {
+   "lemma": "خالِد",
+   "en": "abiding forever",
+   "ms": "kekal"
+  },
+  {
+   "lemma": "فِرْعَوْن",
+   "en": "Pharaoh",
+   "ms": "Firaun"
+  },
+  {
+   "lemma": "صالِح",
+   "en": "righteous",
+   "ms": "orang soleh"
+  },
+  {
+   "lemma": "أَحَد",
+   "en": "one, anyone",
+   "ms": "satu, seseorang"
+  },
+  {
+   "lemma": "عالَم",
+   "en": "world(s)",
+   "ms": "alam"
+  },
+  {
+   "lemma": "جَزَى",
+   "en": "rewarded, repaid",
+   "ms": "membalas"
+  },
+  {
+   "lemma": "أَلِيم",
+   "en": "painful",
+   "ms": "pedih"
+  },
+  {
+   "lemma": "وَجْه",
+   "en": "face",
+   "ms": "wajah"
+  },
+  {
+   "lemma": "أَطاعَ",
+   "en": "obeyed",
+   "ms": "taat"
+  },
+  {
+   "lemma": "أَوْحَى",
+   "en": "revealed, inspired",
+   "ms": "mewahyukan"
+  },
+  {
+   "lemma": "إِنسان",
+   "en": "human being",
+   "ms": "manusia, insan"
+  },
+  {
+   "lemma": "بَيِّنَة",
+   "en": "clear proof",
+   "ms": "bukti nyata"
+  },
+  {
+   "lemma": "أَشْرَكَ",
+   "en": "associated partners",
+   "ms": "mensyirikkan"
+  },
+  {
+   "lemma": "عَمَل",
+   "en": "deed",
+   "ms": "amalan"
+  },
+  {
+   "lemma": "أَلْقَى",
+   "en": "threw, cast",
+   "ms": "mencampakkan"
+  },
+  {
+   "lemma": "قَلِيل",
+   "en": "few, little",
+   "ms": "sedikit"
+  },
+  {
+   "lemma": "قِيامَة",
+   "en": "Resurrection",
+   "ms": "kiamat"
+  },
+  {
+   "lemma": "آخَر",
+   "en": "another",
+   "ms": "yang lain"
+  },
+  {
+   "lemma": "قُرْءان",
+   "en": "Quran",
+   "ms": "al-Quran"
+  },
+  {
+   "lemma": "وَعَدَ",
+   "en": "promised",
+   "ms": "menjanjikan"
+  },
+  {
+   "lemma": "إِبْراهِيم",
+   "en": "Ibrahim (Abraham)",
+   "ms": "Ibrahim"
+  },
+  {
+   "lemma": "أَنفَقَ",
+   "en": "spent",
+   "ms": "membelanjakan, menginfak"
+  },
+  {
+   "lemma": "لٰكِن",
+   "en": "but",
+   "ms": "tetapi"
+  },
+  {
+   "lemma": "غَفَرَ",
+   "en": "forgave",
+   "ms": "mengampunkan"
+  },
+  {
+   "lemma": "لٰكِنّ",
+   "en": "but (indeed)",
+   "ms": "akan tetapi"
+  },
+  {
+   "lemma": "بَيْت",
+   "en": "house",
+   "ms": "rumah"
+  },
+  {
+   "lemma": "يَمِين",
+   "en": "right hand; oath",
+   "ms": "tangan kanan; sumpah"
+  },
+  {
+   "lemma": "أَضَلَّ",
+   "en": "led astray",
+   "ms": "menyesatkan"
+  },
+  {
+   "lemma": "أُمَّة",
+   "en": "community, nation",
+   "ms": "umat"
+  },
+  {
+   "lemma": "آباء",
+   "en": "forefathers",
+   "ms": "bapa-bapa, nenek moyang"
+  },
+  {
+   "lemma": "أَصابَ",
+   "en": "struck, befell",
+   "ms": "menimpa"
+  },
+  {
+   "lemma": "أَحْبَبْ",
+   "en": "loved",
+   "ms": "mencintai"
+  },
+  {
+   "lemma": "ماء",
+   "en": "water",
+   "ms": "air"
+  },
+  {
+   "lemma": "كَثِير",
+   "en": "many, much",
+   "ms": "banyak"
+  },
+  {
+   "lemma": "تابَ",
+   "en": "repented",
+   "ms": "bertaubat"
+  },
+  {
+   "lemma": "ابْن",
+   "en": "son",
+   "ms": "anak lelaki"
+  },
+  {
+   "lemma": "نَزَّلَ",
+   "en": "sent down (gradually)",
+   "ms": "menurunkan (beransur)"
+  },
+  {
+   "lemma": "صالِحَة",
+   "en": "righteous deed",
+   "ms": "amal soleh"
+  },
+  {
+   "lemma": "كَسَبَ",
+   "en": "earned",
+   "ms": "mengusahakan"
+  },
+  {
+   "lemma": "رَزَقَ",
+   "en": "provided",
+   "ms": "memberi rezeki"
+  },
+  {
+   "lemma": "تَلَى",
+   "en": "recited",
+   "ms": "membaca"
+  },
+  {
+   "lemma": "صادِق",
+   "en": "truthful",
+   "ms": "benar, jujur"
+  },
+  {
+   "lemma": "نَصَرَ",
+   "en": "helped",
+   "ms": "menolong"
+  },
+  {
+   "lemma": "نِساء",
+   "en": "women",
+   "ms": "wanita"
+  },
+  {
+   "lemma": "قَضَى",
+   "en": "decreed, fulfilled",
+   "ms": "menetapkan, memutuskan"
+  },
+  {
+   "lemma": "صَبَرَ",
+   "en": "was patient",
+   "ms": "bersabar"
+  },
+  {
+   "lemma": "سَيِّئَة",
+   "en": "evil deed",
+   "ms": "kejahatan"
+  },
+  {
+   "lemma": "نَذِير",
+   "en": "warner",
+   "ms": "pemberi peringatan"
+  },
+  {
+   "lemma": "رَحْمٰن",
+   "en": "Most Gracious",
+   "ms": "Maha Pemurah"
+  },
+  {
+   "lemma": "جَرَيْ",
+   "en": "flowed, ran",
+   "ms": "mengalir"
+  },
+  {
+   "lemma": "قَرْيَة",
+   "en": "town",
+   "ms": "negeri, kampung"
+  },
+  {
+   "lemma": "عَيْن",
+   "en": "eye; spring",
+   "ms": "mata; mata air"
+  },
+  {
+   "lemma": "نَهار",
+   "en": "day (daytime)",
+   "ms": "siang"
+  },
+  {
+   "lemma": "شَهِيد",
+   "en": "witness",
+   "ms": "saksi"
+  },
+  {
+   "lemma": "مَسَّ",
+   "en": "touched",
+   "ms": "menyentuh, menimpa"
+  },
+  {
+   "lemma": "وَلَد",
+   "en": "child",
+   "ms": "anak"
+  },
+  {
+   "lemma": "شَدِيد",
+   "en": "severe",
+   "ms": "keras, dahsyat"
+  },
+  {
+   "lemma": "رِزْق",
+   "en": "provision",
+   "ms": "rezeki"
+  },
+  {
+   "lemma": "ضَرَبَ",
+   "en": "struck; set forth (example)",
+   "ms": "memukul; membuat (perumpamaan)"
+  },
+  {
+   "lemma": "أَمّا",
+   "en": "as for",
+   "ms": "adapun"
+  },
+  {
+   "lemma": "أَقامَ",
+   "en": "established",
+   "ms": "mendirikan"
+  },
+  {
+   "lemma": "نَهَر",
+   "en": "river",
+   "ms": "sungai"
+  },
+  {
+   "lemma": "قاتَلَ",
+   "en": "fought",
+   "ms": "memerangi"
+  },
+  {
+   "lemma": "جَمِيع",
+   "en": "all, together",
+   "ms": "semua"
+  },
+  {
+   "lemma": "خَرَجَ",
+   "en": "went out",
+   "ms": "keluar"
+  },
+  {
+   "lemma": "ضَلَّ",
+   "en": "went astray",
+   "ms": "sesat"
+  },
+  {
+   "lemma": "بَعَثَ",
+   "en": "raised, sent",
+   "ms": "membangkitkan, mengutus"
+  },
+  {
+   "lemma": "خَلْق",
+   "en": "creation",
+   "ms": "ciptaan"
+  },
+  {
+   "lemma": "أَجَل",
+   "en": "term, appointed time",
+   "ms": "ajal, tempoh"
+  },
+  {
+   "lemma": "مُجْرِم",
+   "en": "criminal",
+   "ms": "orang berdosa"
+  },
+  {
+   "lemma": "تَحْت",
+   "en": "beneath",
+   "ms": "di bawah"
+  },
+  {
+   "lemma": "أَحْيا",
+   "en": "gave life",
+   "ms": "menghidupkan"
+  },
+  {
+   "lemma": "بَصِير",
+   "en": "all-seeing",
+   "ms": "Maha Melihat"
+  },
+  {
+   "lemma": "أَهْلَكَ",
+   "en": "destroyed",
+   "ms": "membinasakan"
+  },
+  {
+   "lemma": "تَذَكَّرَ",
+   "en": "took heed",
+   "ms": "mengambil pelajaran"
+  },
+  {
+   "lemma": "مَوْت",
+   "en": "death",
+   "ms": "kematian"
+  },
+  {
+   "lemma": "عَدُوّ",
+   "en": "enemy",
+   "ms": "musuh"
+  },
+  {
+   "lemma": "نِعْمَة",
+   "en": "blessing, favour",
+   "ms": "nikmat"
+  },
+  {
+   "lemma": "سُوء",
+   "en": "evil, harm",
+   "ms": "keburukan"
+  },
+  {
+   "lemma": "افْتَرَى",
+   "en": "invented (a lie)",
+   "ms": "mengada-adakan"
+  },
+  {
+   "lemma": "مُتَّقي",
+   "en": "God-fearing",
+   "ms": "orang bertakwa"
+  },
+  {
+   "lemma": "غَيْب",
+   "en": "the unseen",
+   "ms": "alam ghaib"
+  },
+  {
+   "lemma": "زادَ",
+   "en": "increased",
+   "ms": "menambah"
+  },
+  {
+   "lemma": "عَقَلُ",
+   "en": "understood, reasoned",
+   "ms": "berfikir, memahami"
+  },
+  {
+   "lemma": "كَتَبَ",
+   "en": "wrote, prescribed",
+   "ms": "menulis, mewajibkan"
+  },
+  {
+   "lemma": "أَعْلَم",
+   "en": "most knowing",
+   "ms": "lebih mengetahui"
+  },
+  {
+   "lemma": "وَعْد",
+   "en": "promise",
+   "ms": "janji"
+  },
+  {
+   "lemma": "بَصَر",
+   "en": "sight",
+   "ms": "penglihatan"
+  },
+  {
+   "lemma": "دار",
+   "en": "home, abode",
+   "ms": "negeri, tempat tinggal"
+  },
+  {
+   "lemma": "مُلْك",
+   "en": "kingdom, dominion",
+   "ms": "kerajaan"
+  },
+  {
+   "lemma": "ساعَة",
+   "en": "the Hour",
+   "ms": "hari kiamat, saat"
+  },
+  {
+   "lemma": "ظَنَّ",
+   "en": "thought, assumed",
+   "ms": "menyangka"
+  },
+  {
+   "lemma": "سَمِيع",
+   "en": "all-hearing",
+   "ms": "Maha Mendengar"
+  },
+  {
+   "lemma": "شَكَرَ",
+   "en": "thanked",
+   "ms": "bersyukur"
+  },
+  {
+   "lemma": "نَبَّأَ",
+   "en": "informed",
+   "ms": "memberitahu"
+  },
+  {
+   "lemma": "أَب",
+   "en": "father",
+   "ms": "bapa"
+  },
+  {
+   "lemma": "صِراط",
+   "en": "path",
+   "ms": "jalan"
+  },
+  {
+   "lemma": "قَدِير",
+   "en": "all-powerful",
+   "ms": "Maha Berkuasa"
+  },
+  {
+   "lemma": "إِيمان",
+   "en": "faith",
+   "ms": "iman"
+  },
+  {
+   "lemma": "حَكَمَ",
+   "en": "judged",
+   "ms": "menghukum"
+  },
+  {
+   "lemma": "يَذَرَ",
+   "en": "left alone",
+   "ms": "membiarkan"
+  },
+  {
+   "lemma": "خَبِير",
+   "en": "all-aware",
+   "ms": "Maha Mengetahui (terperinci)"
+  },
+  {
+   "lemma": "أَنذَرَ",
+   "en": "warned",
+   "ms": "memberi amaran"
+  },
+  {
+   "lemma": "شَهِدَ",
+   "en": "witnessed, testified",
+   "ms": "menyaksikan"
+  },
+  {
+   "lemma": "مُشْرِك",
+   "en": "idolater",
+   "ms": "orang musyrik"
+  },
+  {
+   "lemma": "حَسِبَ",
+   "en": "reckoned, thought",
+   "ms": "mengira, menyangka"
+  },
+  {
+   "lemma": "صَدْر",
+   "en": "chest, breast",
+   "ms": "dada"
+  },
+  {
+   "lemma": "نادَى",
+   "en": "called out",
+   "ms": "menyeru"
+  },
+  {
+   "lemma": "مَلَكَتْ",
+   "en": "possessed (right hand)",
+   "ms": "dimiliki"
+  },
+  {
+   "lemma": "حَمْد",
+   "en": "praise",
+   "ms": "pujian"
+  },
+  {
+   "lemma": "نُور",
+   "en": "light",
+   "ms": "cahaya"
+  },
+  {
+   "lemma": "إِسْرائِيل",
+   "en": "Israel",
+   "ms": "Israil"
+  },
+  {
+   "lemma": "نُوح",
+   "en": "Nuh (Noah)",
+   "ms": "Nuh"
+  },
+  {
+   "lemma": "سَبَّحَ",
+   "en": "glorified",
+   "ms": "bertasbih"
+  },
+  {
+   "lemma": "كَلِمَة",
+   "en": "word",
+   "ms": "kalimah"
+  },
+  {
+   "lemma": "جَزاء",
+   "en": "recompense",
+   "ms": "balasan"
+  },
+  {
+   "lemma": "اسْتَطاعَ",
+   "en": "was able",
+   "ms": "mampu"
+  },
+  {
+   "lemma": "أُدْخِلَ",
+   "en": "was admitted",
+   "ms": "dimasukkan"
+  },
+  {
+   "lemma": "سَوْف",
+   "en": "will (future)",
+   "ms": "akan"
+  },
+  {
+   "lemma": "سَلام",
+   "en": "peace",
+   "ms": "kesejahteraan, salam"
+  },
+  {
+   "lemma": "فَوْق",
+   "en": "above",
+   "ms": "di atas"
+  },
+  {
+   "lemma": "عَلَّمَ",
+   "en": "taught",
+   "ms": "mengajar"
+  },
+  {
+   "lemma": "سُبْحان",
+   "en": "glory be",
+   "ms": "Maha Suci"
+  },
+  {
+   "lemma": "بَحْر",
+   "en": "sea",
+   "ms": "laut"
+  },
+  {
+   "lemma": "حَمَلَ",
+   "en": "carried",
+   "ms": "membawa, memikul"
+  },
+  {
+   "lemma": "عَذَّبَ",
+   "en": "punished",
+   "ms": "menyeksa"
+  },
+  {
+   "lemma": "تَرَكَ",
+   "en": "left",
+   "ms": "meninggalkan"
+  },
+  {
+   "lemma": "اسْتَكْبَرَ",
+   "en": "was arrogant",
+   "ms": "menyombong"
+  },
+  {
+   "lemma": "اهْتَدَى",
+   "en": "was guided",
+   "ms": "mendapat petunjuk"
+  },
+  {
+   "lemma": "أَرَيْ",
+   "en": "showed",
+   "ms": "memperlihatkan"
+  },
+  {
+   "lemma": "وَيْل",
+   "en": "woe",
+   "ms": "celaka"
+  },
+  {
+   "lemma": "بِئْسَ",
+   "en": "how evil",
+   "ms": "amat buruk"
+  },
+  {
+   "lemma": "خَشِيَ",
+   "en": "feared (in awe)",
+   "ms": "takut (dengan hormat)"
+  },
+  {
+   "lemma": "بَلَغَ",
+   "en": "reached",
+   "ms": "sampai"
+  },
+  {
+   "lemma": "اسْتَغْفَرَ",
+   "en": "asked forgiveness",
+   "ms": "memohon ampun"
+  },
+  {
+   "lemma": "كَبِير",
+   "en": "great, big",
+   "ms": "besar"
+  },
+  {
+   "lemma": "تَوَكَّلْ",
+   "en": "put trust",
+   "ms": "bertawakal"
+  },
+  {
+   "lemma": "شَرِيك",
+   "en": "partner",
+   "ms": "sekutu"
+  },
+  {
+   "lemma": "اسْم",
+   "en": "name",
+   "ms": "nama"
+  },
+  {
+   "lemma": "أَلا",
+   "en": "behold!",
+   "ms": "ketahuilah"
+  },
+  {
+   "lemma": "إِذْن",
+   "en": "permission",
+   "ms": "izin"
+  },
+  {
+   "lemma": "مُسْلِم",
+   "en": "Muslim, one who submits",
+   "ms": "orang Islam"
+  },
+  {
+   "lemma": "ماتَ",
+   "en": "died",
+   "ms": "mati"
+  },
+  {
+   "lemma": "حَرَّمَ",
+   "en": "made unlawful",
+   "ms": "mengharamkan"
+  },
+  {
+   "lemma": "حِساب",
+   "en": "account, reckoning",
+   "ms": "hisab, perhitungan"
+  },
+  {
+   "lemma": "جَبَل",
+   "en": "mountain",
+   "ms": "gunung"
+  },
+  {
+   "lemma": "بُشِّرَ",
+   "en": "was given glad tidings",
+   "ms": "diberi khabar gembira"
+  },
+  {
+   "lemma": "مَيِّت",
+   "en": "dead",
+   "ms": "mati (yang mati)"
+  },
+  {
+   "lemma": "مُحْسِن",
+   "en": "doer of good",
+   "ms": "orang yang berbuat baik"
+  },
+  {
+   "lemma": "رَضِيَ",
+   "en": "was pleased",
+   "ms": "reda"
+  },
+  {
+   "lemma": "مَعْرُوف",
+   "en": "what is right, customary",
+   "ms": "yang makruf"
+  },
+  {
+   "lemma": "ضَلال",
+   "en": "error, misguidance",
+   "ms": "kesesatan"
+  },
+  {
+   "lemma": "مُسْتَقِيم",
+   "en": "straight",
+   "ms": "lurus"
+  },
+  {
+   "lemma": "فاسِق",
+   "en": "defiantly disobedient",
+   "ms": "orang fasik"
+  },
+  {
+   "lemma": "يَحْزُن",
+   "en": "grieved",
+   "ms": "bersedih"
+  },
+  {
+   "lemma": "نَجَّى",
+   "en": "saved",
+   "ms": "menyelamatkan"
+  },
+  {
+   "lemma": "عَصا",
+   "en": "staff",
+   "ms": "tongkat"
+  },
+  {
+   "lemma": "كُفْر",
+   "en": "disbelief",
+   "ms": "kekufuran"
+  },
+  {
+   "lemma": "حَشَرَ",
+   "en": "gathered",
+   "ms": "menghimpunkan"
+  },
+  {
+   "lemma": "ذَنب",
+   "en": "sin",
+   "ms": "dosa"
+  },
+  {
+   "lemma": "نَعَم",
+   "en": "livestock",
+   "ms": "binatang ternak"
+  },
+  {
+   "lemma": "بَشَر",
+   "en": "human being",
+   "ms": "manusia"
+  },
+  {
+   "lemma": "صَدَّ",
+   "en": "hindered, turned away",
+   "ms": "menghalangi"
+  },
+  {
+   "lemma": "سُلْطان",
+   "en": "authority, proof",
+   "ms": "kuasa, hujah"
+  },
+  {
+   "lemma": "رَدَّ",
+   "en": "turned back",
+   "ms": "mengembalikan"
+  },
+  {
+   "lemma": "أَحْسَن",
+   "en": "best",
+   "ms": "terbaik"
+  },
+  {
+   "lemma": "ذاقُ",
+   "en": "tasted",
+   "ms": "merasa"
+  },
+  {
+   "lemma": "ذَهَبَ",
+   "en": "went",
+   "ms": "pergi"
+  },
+  {
+   "lemma": "اسْتَوَى",
+   "en": "rose over; was equal",
+   "ms": "bersemayam; sama"
+  },
+  {
+   "lemma": "سَجَدَ",
+   "en": "prostrated",
+   "ms": "sujud"
+  },
+  {
+   "lemma": "مَتاع",
+   "en": "enjoyment, provision",
+   "ms": "kesenangan"
+  },
+  {
+   "lemma": "حِين",
+   "en": "time, a while",
+   "ms": "waktu"
+  },
+  {
+   "lemma": "نَسِيَ",
+   "en": "forgot",
+   "ms": "lupa"
+  },
+  {
+   "lemma": "بَيَّنُ",
+   "en": "made clear",
+   "ms": "menjelaskan"
+  },
+  {
+   "lemma": "إِثْم",
+   "en": "sin",
+   "ms": "dosa"
+  },
+  {
+   "lemma": "نَصِير",
+   "en": "helper",
+   "ms": "penolong"
+  },
+  {
+   "lemma": "اخْتَلَفَ",
+   "en": "differed",
+   "ms": "berselisih"
+  },
+  {
+   "lemma": "مُرْسَل",
+   "en": "one sent, messenger",
+   "ms": "utusan"
+  },
+  {
+   "lemma": "مَرْيَم",
+   "en": "Maryam (Mary)",
+   "ms": "Maryam"
+  },
+  {
+   "lemma": "فِتْنَة",
+   "en": "trial, temptation",
+   "ms": "ujian, fitnah"
+  },
+  {
+   "lemma": "ابْتَغَى",
+   "en": "sought",
+   "ms": "mencari"
+  },
+  {
+   "lemma": "أُمّ",
+   "en": "mother",
+   "ms": "ibu"
+  },
+  {
+   "lemma": "آلاء",
+   "en": "favours",
+   "ms": "nikmat-nikmat"
+  },
+  {
+   "lemma": "قامَ",
+   "en": "stood",
+   "ms": "berdiri"
+  },
+  {
+   "lemma": "فَرِيق",
+   "en": "group, party",
+   "ms": "golongan"
+  },
+  {
+   "lemma": "حَرام",
+   "en": "sacred; unlawful",
+   "ms": "suci; haram"
+  },
+  {
+   "lemma": "شَمْس",
+   "en": "sun",
+   "ms": "matahari"
+  },
+  {
+   "lemma": "كَذِب",
+   "en": "lie",
+   "ms": "dusta"
+  },
+  {
+   "lemma": "كَلّا",
+   "en": "by no means!",
+   "ms": "sekali-kali tidak"
+  },
+  {
+   "lemma": "خاسِر",
+   "en": "loser",
+   "ms": "orang rugi"
+  },
+  {
+   "lemma": "زَكاة",
+   "en": "zakah, purification",
+   "ms": "zakat"
+  },
+  {
+   "lemma": "ذُرِّيَّة",
+   "en": "offspring",
+   "ms": "zuriat"
+  },
+  {
+   "lemma": "كَفَى",
+   "en": "sufficed",
+   "ms": "mencukupi"
+  },
+  {
+   "lemma": "كاذِب",
+   "en": "liar",
+   "ms": "pendusta"
+  },
+  {
+   "lemma": "نَهَى",
+   "en": "forbade",
+   "ms": "melarang"
+  },
+  {
+   "lemma": "عاقِبَة",
+   "en": "end, outcome",
+   "ms": "kesudahan"
+  },
+  {
+   "lemma": "أَعْرَضَ",
+   "en": "turned away",
+   "ms": "berpaling"
+  },
+  {
+   "lemma": "حَيْث",
+   "en": "where, wherever",
+   "ms": "di mana"
+  },
+  {
+   "lemma": "أَشَدّ",
+   "en": "stronger, more severe",
+   "ms": "lebih kuat, lebih keras"
+  },
+  {
+   "lemma": "نَفَعَ",
+   "en": "benefited",
+   "ms": "memberi manfaat"
+  },
+  {
+   "lemma": "إِذًا",
+   "en": "then, in that case",
+   "ms": "jika begitu"
+  },
+  {
+   "lemma": "حَسَنَة",
+   "en": "good deed",
+   "ms": "kebaikan"
+  },
+  {
+   "lemma": "واحِدَة",
+   "en": "one (fem.)",
+   "ms": "satu"
+  },
+  {
+   "lemma": "طَيِّبَة",
+   "en": "good, pure (thing)",
+   "ms": "yang baik"
+  },
+  {
+   "lemma": "واحِد",
+   "en": "one",
+   "ms": "satu, Esa"
+  },
+  {
+   "lemma": "قُوَّة",
+   "en": "strength",
+   "ms": "kekuatan"
+  },
+  {
+   "lemma": "وَلَّى",
+   "en": "turned away",
+   "ms": "berpaling"
+  },
+  {
+   "lemma": "عاد",
+   "en": "'Ad (people)",
+   "ms": "kaum Ad"
+  },
+  {
+   "lemma": "عَسَى",
+   "en": "perhaps",
+   "ms": "mudah-mudahan"
+  },
+  {
+   "lemma": "شَرّ",
+   "en": "evil",
+   "ms": "kejahatan"
+  },
+  {
+   "lemma": "مَلَأ",
+   "en": "chiefs, assembly",
+   "ms": "pembesar"
+  },
+  {
+   "lemma": "لَبِثَ",
+   "en": "stayed, remained",
+   "ms": "tinggal"
+  },
+  {
+   "lemma": "حُكْم",
+   "en": "judgement, wisdom",
+   "ms": "hukum, hikmah"
+  },
+  {
+   "lemma": "ساءَ",
+   "en": "was evil",
+   "ms": "buruk"
+  },
+  {
+   "lemma": "كَرِيم",
+   "en": "noble, generous",
+   "ms": "mulia"
+  },
+  {
+   "lemma": "أَبْصَرَ",
+   "en": "saw, perceived",
+   "ms": "melihat"
+  },
+  {
+   "lemma": "عَهْد",
+   "en": "covenant",
+   "ms": "perjanjian"
+  },
+  {
+   "lemma": "كَأَنّ",
+   "en": "as if",
+   "ms": "seolah-olah"
+  },
+  {
+   "lemma": "رِيح",
+   "en": "wind",
+   "ms": "angin"
+  },
+  {
+   "lemma": "جُند",
+   "en": "soldiers, host",
+   "ms": "tentera"
+  },
+  {
+   "lemma": "عَرْش",
+   "en": "throne",
+   "ms": "Arasy"
+  },
+  {
+   "lemma": "رَجُل",
+   "en": "man",
+   "ms": "lelaki"
+  },
+  {
+   "lemma": "نَبَأ",
+   "en": "news",
+   "ms": "berita"
+  },
+  {
+   "lemma": "أَبَدًا",
+   "en": "ever",
+   "ms": "selama-lamanya"
+  },
+  {
+   "lemma": "سِحْر",
+   "en": "magic",
+   "ms": "sihir"
+  },
+  {
+   "lemma": "مَسْجِد",
+   "en": "mosque",
+   "ms": "masjid"
+  },
+  {
+   "lemma": "مَصِير",
+   "en": "destination",
+   "ms": "tempat kembali"
+  },
+  {
+   "lemma": "أَصْلَحَ",
+   "en": "set right, reconciled",
+   "ms": "memperbaiki"
+  },
+  {
+   "lemma": "مَغْفِرَة",
+   "en": "forgiveness",
+   "ms": "keampunan"
+  },
+  {
+   "lemma": "اسْتَجابَ",
+   "en": "answered",
+   "ms": "memperkenankan"
+  },
+  {
+   "lemma": "مُؤْمِنَة",
+   "en": "believing woman",
+   "ms": "wanita beriman"
+  },
+  {
+   "lemma": "أَنَّى",
+   "en": "how, from where",
+   "ms": "bagaimana, dari mana"
+  },
+  {
+   "lemma": "رِجال",
+   "en": "men",
+   "ms": "lelaki (ramai)"
+  },
+  {
+   "lemma": "رَحِمَ",
+   "en": "had mercy",
+   "ms": "merahmati"
+  },
+  {
+   "lemma": "أَغْنَتْ",
+   "en": "availed",
+   "ms": "memberi faedah"
+  },
+  {
+   "lemma": "أَصْبَحَ",
+   "en": "became (by morning)",
+   "ms": "menjadi"
+  },
+  {
+   "lemma": "حَدِيث",
+   "en": "speech, story",
+   "ms": "perkataan, cerita"
+  },
+  {
+   "lemma": "سَواء",
+   "en": "equal, same",
+   "ms": "sama"
+  },
+  {
+   "lemma": "عَفا",
+   "en": "pardoned",
+   "ms": "memaafkan"
+  },
+  {
+   "lemma": "باب",
+   "en": "door, gate",
+   "ms": "pintu"
+  },
+  {
+   "lemma": "غافِل",
+   "en": "heedless",
+   "ms": "lalai"
+  },
+  {
+   "lemma": "قَدَّمَ",
+   "en": "sent ahead",
+   "ms": "mendahulukan"
+  },
+  {
+   "lemma": "أَفْلَحَ",
+   "en": "succeeded",
+   "ms": "berjaya"
+  },
+  {
+   "lemma": "جاهَدَ",
+   "en": "strove",
+   "ms": "berjihad, berusaha"
+  },
+  {
+   "lemma": "مَكان",
+   "en": "place",
+   "ms": "tempat"
+  },
+  {
+   "lemma": "مُنافِق",
+   "en": "hypocrite",
+   "ms": "orang munafik"
+  },
+  {
+   "lemma": "قَمَر",
+   "en": "moon",
+   "ms": "bulan"
+  },
+  {
+   "lemma": "يُوسُف",
+   "en": "Yusuf (Joseph)",
+   "ms": "Yusuf"
+  },
+  {
+   "lemma": "لُوط",
+   "en": "Lut (Lot)",
+   "ms": "Lut"
+  },
+  {
+   "lemma": "ماذا",
+   "en": "what?",
+   "ms": "apakah"
+  },
+  {
+   "lemma": "خَوْف",
+   "en": "fear",
+   "ms": "ketakutan"
+  },
+  {
+   "lemma": "باطِل",
+   "en": "falsehood",
+   "ms": "kebatilan"
+  },
+  {
+   "lemma": "آل",
+   "en": "family (of)",
+   "ms": "keluarga"
+  },
+  {
+   "lemma": "جَحِيم",
+   "en": "blazing fire",
+   "ms": "neraka Jahim"
+  },
+  {
+   "lemma": "شَهادَة",
+   "en": "the witnessed (seen)",
+   "ms": "alam nyata, kesaksian"
+  },
+  {
+   "lemma": "أَجْمَع",
+   "en": "all (together)",
+   "ms": "semuanya"
+  },
+  {
+   "lemma": "قَرِيب",
+   "en": "near",
+   "ms": "dekat"
+  },
+  {
+   "lemma": "زَيَّنَ",
+   "en": "beautified",
+   "ms": "menghiasi"
+  },
+  {
+   "lemma": "امْرَأَت",
+   "en": "wife, woman",
+   "ms": "isteri, wanita"
+  },
+  {
+   "lemma": "كَيْد",
+   "en": "plot",
+   "ms": "tipu daya"
+  },
+  {
+   "lemma": "ثَمُود",
+   "en": "Thamud (people)",
+   "ms": "kaum Thamud"
+  },
+  {
+   "lemma": "يَشْعُرُ",
+   "en": "perceive",
+   "ms": "menyedari"
+  },
+  {
+   "lemma": "خَلا",
+   "en": "passed away",
+   "ms": "berlalu"
+  },
+  {
+   "lemma": "مِيثاق",
+   "en": "covenant",
+   "ms": "perjanjian teguh"
+  },
+  {
+   "lemma": "آدَم",
+   "en": "Adam",
+   "ms": "Adam"
+  },
+  {
+   "lemma": "عِيسَى",
+   "en": "Isa (Jesus)",
+   "ms": "Isa"
+  },
+  {
+   "lemma": "جُناح",
+   "en": "blame, sin",
+   "ms": "dosa, salah"
+  },
+  {
+   "lemma": "بَعِيد",
+   "en": "far",
+   "ms": "jauh"
+  },
+  {
+   "lemma": "بَأْس",
+   "en": "might; harm",
+   "ms": "kekuatan; kesusahan"
+  },
+  {
+   "lemma": "قَدَرَ",
+   "en": "measured, had power",
+   "ms": "menentukan, berkuasa"
+  },
+  {
+   "lemma": "لِسان",
+   "en": "tongue, language",
+   "ms": "lidah, bahasa"
+  },
+  {
+   "lemma": "بَغَى",
+   "en": "transgressed; sought",
+   "ms": "melampaui batas; mencari"
+  },
+  {
+   "lemma": "جادَلُ",
+   "en": "argued",
+   "ms": "berbantah"
+  },
+  {
+   "lemma": "إِيّا",
+   "en": "(object marker) you/him",
+   "ms": "(penanda objek) engkau"
+  },
+  {
+   "lemma": "كادَ",
+   "en": "almost",
+   "ms": "hampir"
+  },
+  {
+   "lemma": "طَعام",
+   "en": "food",
+   "ms": "makanan"
+  },
+  {
+   "lemma": "وَراء",
+   "en": "behind",
+   "ms": "di belakang"
+  },
+  {
+   "lemma": "حَيّ",
+   "en": "living",
+   "ms": "yang hidup"
+  },
+  {
+   "lemma": "أُنثَى",
+   "en": "female",
+   "ms": "perempuan"
+  },
+  {
+   "lemma": "أَكْبَر",
+   "en": "greater, greatest",
+   "ms": "lebih besar"
+  },
+  {
+   "lemma": "تَوَفَّى",
+   "en": "took (in death)",
+   "ms": "mewafatkan"
+  },
+  {
+   "lemma": "غَنِيّ",
+   "en": "self-sufficient",
+   "ms": "Maha Kaya"
+  },
+  {
+   "lemma": "طائِفَة",
+   "en": "group",
+   "ms": "kumpulan"
+  },
+  {
+   "lemma": "وَكِيل",
+   "en": "guardian, trustee",
+   "ms": "pemelihara, wakil"
+  },
+  {
+   "lemma": "لِقاء",
+   "en": "meeting",
+   "ms": "pertemuan"
+  },
+  {
+   "lemma": "ظُلُمَة",
+   "en": "darkness",
+   "ms": "kegelapan"
+  },
+  {
+   "lemma": "سَبْع",
+   "en": "seven",
+   "ms": "tujuh"
+  },
+  {
+   "lemma": "إِمّا",
+   "en": "either, whether",
+   "ms": "sama ada"
+  },
+  {
+   "lemma": "أَنجَى",
+   "en": "saved",
+   "ms": "menyelamatkan"
+  },
+  {
+   "lemma": "ساجِد",
+   "en": "one who prostrates",
+   "ms": "orang yang sujud"
+  },
+  {
+   "lemma": "بَدَّلَ",
+   "en": "changed",
+   "ms": "menukar"
+  },
+  {
+   "lemma": "يَتِيم",
+   "en": "orphan",
+   "ms": "anak yatim"
+  },
+  {
+   "lemma": "مِسْكِين",
+   "en": "poor, needy",
+   "ms": "orang miskin"
+  },
+  {
+   "lemma": "لَعَنَ",
+   "en": "cursed",
+   "ms": "melaknat"
+  },
+  {
+   "lemma": "فُلْك",
+   "en": "ship",
+   "ms": "bahtera, kapal"
+  },
+  {
+   "lemma": "أَذِنَ",
+   "en": "permitted",
+   "ms": "mengizinkan"
+  },
+  {
+   "lemma": "فَتَنُ",
+   "en": "tested, tempted",
+   "ms": "menguji"
+  },
+  {
+   "lemma": "قَرْن",
+   "en": "generation",
+   "ms": "kurun, generasi"
+  },
+  {
+   "lemma": "ذِكْرَى",
+   "en": "reminder",
+   "ms": "peringatan"
+  },
+  {
+   "lemma": "سَمْع",
+   "en": "hearing",
+   "ms": "pendengaran"
+  },
+  {
+   "lemma": "رَفَعَ",
+   "en": "raised",
+   "ms": "mengangkat"
+  },
+  {
+   "lemma": "خَلْف",
+   "en": "behind; after",
+   "ms": "di belakang; selepas"
+  },
+  {
+   "lemma": "بَلَى",
+   "en": "yes indeed",
+   "ms": "bahkan, ya"
+  },
+  {
+   "lemma": "أَسْلَمَ",
+   "en": "submitted",
+   "ms": "berserah diri"
+  },
+  {
+   "lemma": "دُعاء",
+   "en": "call, supplication",
+   "ms": "doa, seruan"
+  },
+  {
+   "lemma": "نَصْر",
+   "en": "help, victory",
+   "ms": "pertolongan"
+  },
+  {
+   "lemma": "يَرْجُوا۟",
+   "en": "hope",
+   "ms": "mengharap"
+  },
+  {
+   "lemma": "وَهَبَ",
+   "en": "granted",
+   "ms": "mengurniakan"
+  },
+  {
+   "lemma": "جَمَعَ",
+   "en": "gathered",
+   "ms": "mengumpulkan"
+  },
+  {
+   "lemma": "لَدَى",
+   "en": "with, at",
+   "ms": "di sisi"
+  },
+  {
+   "lemma": "مَكَرَ",
+   "en": "plotted",
+   "ms": "merancang tipu"
+  },
+  {
+   "lemma": "مَأْوَى",
+   "en": "refuge, abode",
+   "ms": "tempat kembali"
+  },
+  {
+   "lemma": "بَرّ",
+   "en": "land; righteousness",
+   "ms": "darat; kebajikan"
+  },
+  {
+   "lemma": "أَذاقَ",
+   "en": "made taste",
+   "ms": "merasakan"
+  },
+  {
+   "lemma": "جِنّ",
+   "en": "jinn",
+   "ms": "jin"
+  },
+  {
+   "lemma": "ساحِر",
+   "en": "magician",
+   "ms": "ahli sihir"
+  },
+  {
+   "lemma": "سَخَّرَ",
+   "en": "subjected",
+   "ms": "menundukkan"
+  },
+  {
+   "lemma": "مُفْسِد",
+   "en": "corrupter",
+   "ms": "perosak"
+  },
+  {
+   "lemma": "اسْتُهْزِئَ",
+   "en": "was mocked",
+   "ms": "diejek"
+  },
+  {
+   "lemma": "اشْتَرَى",
+   "en": "bought, exchanged",
+   "ms": "membeli, menukar"
+  },
+  {
+   "lemma": "أَعْمَى",
+   "en": "blind",
+   "ms": "buta"
+  },
+  {
+   "lemma": "مَشَ",
+   "en": "walked",
+   "ms": "berjalan"
+  },
+  {
+   "lemma": "أَماتَ",
+   "en": "caused to die",
+   "ms": "mematikan"
+  },
+  {
+   "lemma": "كَتَمَ",
+   "en": "concealed",
+   "ms": "menyembunyikan"
+  },
+  {
+   "lemma": "رُوح",
+   "en": "spirit",
+   "ms": "roh"
+  },
+  {
+   "lemma": "شَهْر",
+   "en": "month",
+   "ms": "bulan"
+  },
+  {
+   "lemma": "أَحْسَنَ",
+   "en": "did good",
+   "ms": "berbuat baik"
+  },
+  {
+   "lemma": "نَصِيب",
+   "en": "share, portion",
+   "ms": "bahagian"
+  },
+  {
+   "lemma": "كَم",
+   "en": "how many",
+   "ms": "berapa banyak"
+  },
+  {
+   "lemma": "حَسَن",
+   "en": "good, beautiful",
+   "ms": "baik, elok"
+  },
+  {
+   "lemma": "مُسَمًّى",
+   "en": "appointed, named",
+   "ms": "yang ditentukan"
+  },
+  {
+   "lemma": "وَضَعَ",
+   "en": "placed; gave birth",
+   "ms": "meletakkan; melahirkan"
+  },
+  {
+   "lemma": "شاهِد",
+   "en": "witness",
+   "ms": "saksi"
+  },
+  {
+   "lemma": "مُكَذِّب",
+   "en": "denier",
+   "ms": "pendusta"
+  },
+  {
+   "lemma": "ظَنّ",
+   "en": "assumption",
+   "ms": "sangkaan"
+  },
+  {
+   "lemma": "أَعَدَّ",
+   "en": "prepared",
+   "ms": "menyediakan"
+  },
+  {
+   "lemma": "أَوْفَى",
+   "en": "fulfilled",
+   "ms": "menyempurnakan"
+  },
+  {
+   "lemma": "عَرَفَ",
+   "en": "recognised",
+   "ms": "mengenal"
+  },
+  {
+   "lemma": "سَعَى",
+   "en": "strove, hastened",
+   "ms": "berusaha"
+  },
+  {
+   "lemma": "كَلَّمَ",
+   "en": "spoke to",
+   "ms": "berkata-kata"
+  },
+  {
+   "lemma": "حِكْمَة",
+   "en": "wisdom",
+   "ms": "hikmah"
+  },
+  {
+   "lemma": "صابِر",
+   "en": "patient one",
+   "ms": "orang sabar"
+  },
+  {
+   "lemma": "بَلَوْ",
+   "en": "tested",
+   "ms": "menguji"
+  },
+  {
+   "lemma": "أَحَلَّ",
+   "en": "made lawful",
+   "ms": "menghalalkan"
+  },
+  {
+   "lemma": "أَمِنَ",
+   "en": "felt secure",
+   "ms": "merasa aman"
+  },
+  {
+   "lemma": "عِقاب",
+   "en": "penalty",
+   "ms": "balasan seksa"
+  },
+  {
+   "lemma": "مَرَّة",
+   "en": "time, occasion",
+   "ms": "kali"
+  },
+  {
+   "lemma": "هارُون",
+   "en": "Harun (Aaron)",
+   "ms": "Harun"
+  },
+  {
+   "lemma": "ظُلْم",
+   "en": "injustice",
+   "ms": "kezaliman"
+  },
+  {
+   "lemma": "قَصَّ",
+   "en": "narrated",
+   "ms": "menceritakan"
+  },
+  {
+   "lemma": "أَقْسَمُ",
+   "en": "swore",
+   "ms": "bersumpah"
+  },
+  {
+   "lemma": "حِزْب",
+   "en": "party",
+   "ms": "golongan, parti"
+  },
+  {
+   "lemma": "أَنشَأَ",
+   "en": "produced, raised",
+   "ms": "menjadikan, menumbuhkan"
+  },
+  {
+   "lemma": "حَمِيم",
+   "en": "boiling water; close friend",
+   "ms": "air panas; teman rapat"
+  },
+  {
+   "lemma": "حَقَّ",
+   "en": "became due, was true",
+   "ms": "pasti, benar"
+  },
+  {
+   "lemma": "سَبَقَ",
+   "en": "preceded",
+   "ms": "mendahului"
+  }
+ ]
+}
