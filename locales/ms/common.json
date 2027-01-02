@@ -452,6 +452,14 @@
     "phase": "Fasa 9: Hafazan, Kosa Kata, Ayat Ikut Rasa",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, terjemahan Basmeih dan Saheeh International."
   },
+  "backup": {
+    "title": "Kemajuan saya:",
+    "hint": "Kemajuan anda disimpan dalam pelayar ini sahaja. Muat turun fail sandaran untuk menyimpannya atau memindahkannya ke peranti lain.",
+    "download": "Muat turun",
+    "restore": "Pulihkan",
+    "confirm": "Gantikan kemajuan pada peranti ini dengan fail sandaran?",
+    "invalid": "Fail ini bukan sandaran kemajuan yang sah."
+  },
   "signs": {
     "title": "Ayat & Sains",
     "lead": "Ayat-ayat yang sering dikaitkan dengan penemuan sains. Setiap kad menunjukkan teks ayat dan statistik akar secara langsung daripada data, dakwaan moden dalam kata-kata kami sendiri, bacaan klasik dan label yang jujur.",

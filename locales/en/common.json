@@ -452,6 +452,14 @@
     "phase": "Phase 9: Memorise, Vocabulary, Verses for You",
     "data": "Data: Tanzil, Quranic Arabic Corpus, quran.com, Basmeih and Saheeh International translations."
   },
+  "backup": {
+    "title": "My progress:",
+    "hint": "Your progress is saved only in this browser. Download a backup file to keep it or move it to another device.",
+    "download": "Download",
+    "restore": "Restore",
+    "confirm": "Replace the progress on this device with the backup file?",
+    "invalid": "This file is not a valid progress backup."
+  },
   "signs": {
     "title": "Signs & Science",
     "lead": "Verses often linked to scientific discoveries. Each card shows the verse text and root statistics live from the data, the modern claim in our own words, the classical reading and an honest label.",

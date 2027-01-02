@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { LANGUAGES } from '../i18n'
 import { href, useRoute } from '../lib/router'
+import { ProgressBackup } from './ProgressBackup'
 
 const NAV = ['learn', 'rasa', 'hafazan', 'kosa', 'claims', 'cerap', 'ask', 'discover', 'scan', 'signs', 'lab', 'kursi', 'tawafuq', 'timeline'] as const
 
@@ -54,6 +55,7 @@ export function Layout({ children }: { children: ReactNode }) {
         </main>
         <footer className="flex flex-wrap justify-between gap-2 border-t border-white/10 pt-4 text-xs text-muted">
           <span>{t('footer.nonCommercial')} {t('footer.data')}</span>
+          <ProgressBackup />
           <span>{t('footer.phase')}</span>
         </footer>
       </div>

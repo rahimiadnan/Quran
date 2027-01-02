@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+### Progress backup
+- Footer "My progress: Download / Restore" saves this browser's progress (language, Learn badge, Hafazan and Kosa Kata) to a JSON file and restores it on another device. No account or server; the file is validated and replaces the progress on the device after confirmation. Keys are listed in `apps/web/src/lib/backup.ts`, and a test fails if a page stores a new key with `useStored` without adding it there.
+
 ### Phase 9 — Hafazan, Kosa Kata 500, Ayat Ikut Rasa (#10)
 - `#/hafazan` (Memorise): a daily triple dose — new lesson (sabaq), recent review (sabqi, last N lessons) and long revision (manzil/dor, all older lessons rotated over a cycle). Lessons of about N lines (estimated from the text lines of each Madani page), never splitting a verse or crossing a surah; Juz 30-first or mushaf order; completion estimate; page and juz for each lesson. Practice mode with repetition patterns (10-5-3, 20-20, 5-3-1): look → recall (first-letter hints or hidden, tap to reveal) → link, with a tap counter. Guide tab summarising the method with links to the sources. Progress is stored in the browser only.
 - `#/kosa` (Vocabulary 500): flashcards for the 500 most frequent QAC lemmas (77.6% of all words), ranked live; Leitner spaced repetition (1/2/4/8/16 days), new cards per day, coverage of the Quran's words by the words you know; each card shows the root and a short example verse with translation; searchable list of all 500.

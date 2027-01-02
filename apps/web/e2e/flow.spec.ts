@@ -236,3 +236,28 @@ for (const path of ['', 'hafazan', 'hafazan?v=practice', 'hafazan?v=plan', 'hafa
     expect(overflow).toBeLessThanOrEqual(0)
   })
 }
+
+test('downloads progress and restores it after the browser is cleared', async ({ page }) => {
+  await page.goto('/')
+  await page.evaluate(() => {
+    localStorage.setItem('kosa.newPerDay', '25')
+    localStorage.setItem('lang', 'en')
+  })
+  await page.reload()
+
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download' }).click()])
+  expect(download.suggestedFilename()).toMatch(/^quran-explorer-progress-\d{4}-\d{2}-\d{2}\.json$/)
+  const file = await download.path()
+
+  await page.evaluate(() => localStorage.clear())
+  await page.reload()
+  await expect(page.getByRole('button', { name: 'Muat turun' })).toBeVisible()
+
+  page.once('dialog', (d) => void d.accept())
+  await page.getByTestId('backup-file').setInputFiles(file)
+  await expect(page.getByRole('button', { name: 'Download' })).toBeVisible()
+  expect(await page.evaluate(() => localStorage.getItem('kosa.newPerDay'))).toBe('25')
+
+  await page.getByTestId('backup-file').setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{"app":"other"}') })
+  await expect(page.getByRole('alert')).toHaveText('This file is not a valid progress backup.')
+})
