@@ -43,7 +43,7 @@ function HitList({ hits, selected, onPick }: { hits: (Hit | (LemmaInfo & { entry
   const { t } = useTranslation()
   const lang = useLang()
   return (
-    <ul className="grid gap-2 sm:grid-cols-2" data-testid="ask-hits">
+    <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2" data-testid="ask-hits">
       {hits.map((h) => (
         <li key={h.lemma}>
           <button
